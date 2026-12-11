@@ -50,7 +50,7 @@ cookbook_for_lxs/
 
 确认仓库已公开且你同意发布，再把站点文件提交并推送到 `main`。在 GitHub 仓库 **Settings → Pages → Build and deployment** 选 **Deploy from a branch → main → /docs → Save**。无需自定义域名、工作流或 API 密钥；仓库其他目录不作为网页发布。GitHub Free 的私有仓库不能用此配置免费托管；不要仅为上线自动改为公开。
 
-预期默认网址：`https://clay121380.github.io/cookbook_for_lxs/`。GitHub 显示部署完成后，用这个带项目名的地址检查图片、推荐、滚轮和刷新。不需要把任何设备的食材或偏好提交到 Git。
+预期默认网址：`https://clay121380.github.io/cookbook-for-lxs/`。GitHub 显示部署完成后，用这个带项目名的地址检查图片、推荐、滚轮和刷新。不需要把任何设备的食材或偏好提交到 Git。
 
 ## 内容维护
 
