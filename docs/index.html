@@ -1,0 +1,434 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+    <meta name="theme-color" content="#fafaf7">
+    <meta name="description" content="记下手边食材，看看今天适合做什么，搜索今天想吃的菜，或从家常菜里随机抽一道。">
+    <title>张罗儿点啥 · 你的家常菜谱</title>
+    <link rel="icon" href="./bowl.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="./style.css">
+    <script type="module" src="./app.mjs"></script>
+    <noscript>
+        <style>nav a:not([href="#book"]), .brand {
+            display: none
+        }
+
+        #book {
+            margin-top: 24px
+        }</style>
+    </noscript>
+</head>
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" class="symbols" aria-hidden="true">
+    <defs>
+        <symbol id="i-home" viewBox="0 0 24 24">
+            <path d="m3 11 9-8 9 8M6 9v12h12V9M10 21v-7h4v7"/>
+        </symbol>
+        <symbol id="i-recipe" viewBox="0 0 24 24">
+            <path d="M3 4c4-1 6 0 9 2 3-2 5-3 9-2v15c-4-1-6 0-9 2-3-2-5-3-9-2V4Zm9 2v15"/>
+        </symbol>
+        <symbol id="i-basket" viewBox="0 0 24 24">
+            <path d="m7 9 4-6m6 6-4-6M2 10h20l-3 10H5L2 10Zm7 4v3m6-3v3"/>
+        </symbol>
+        <symbol id="i-wheel" viewBox="0 0 24 24">
+            <rect x="3" y="3" width="18" height="18" rx="4"/><path d="M6 9h12M6 15h12m-9-3h6"/>
+        </symbol>
+        <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10" cy="10" r="6.5"/><path d="m15 15 6 6"/></symbol>
+        <symbol id="i-time" viewBox="0 0 24 24">
+            <circle cx="12" cy="12" r="8.5"/>
+            <path d="M12 7v5l3 2"/>
+        </symbol>
+        <symbol id="i-sun" viewBox="0 0 24 24">
+            <circle cx="12" cy="12" r="4"/>
+            <path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l2 2m10 10 2 2M19 5l-2 2M7 17l-2 2"/>
+        </symbol>
+        <symbol id="i-ban" viewBox="0 0 24 24">
+            <circle cx="12" cy="12" r="8"/>
+            <path d="m7 7 10 10"/>
+        </symbol>
+        <symbol id="i-next" viewBox="0 0 24 24">
+            <path d="M4 12h15m-6-6 6 6-6 6"/>
+        </symbol>
+    </defs>
+</svg>
+<a class="skip" href="#book">跳到全部菜谱</a>
+<header>
+    <div class="bar frame"><a class="brand" href="#today"><img src="./bowl.svg" width="42" height="42"
+                                                               alt=""><span>张罗儿点啥</span></a>
+        <nav aria-label="主导航"><a href="#today" aria-current="location">
+            <svg>
+                <use href="#i-home"/>
+            </svg>
+            今日推荐</a><a href="#book">
+            <svg>
+                <use href="#i-recipe"/>
+            </svg>
+            搜菜谱</a><a href="#pantry">
+            <svg>
+                <use href="#i-basket"/>
+            </svg>
+            我的食材</a><a href="#wheel">
+            <svg>
+                <use href="#i-wheel"/>
+            </svg>
+            随机抽菜</a></nav>
+        <time id="today-date" class="today-date"></time>
+    </div>
+</header>
+<main class="frame">
+    <section id="today" hidden>
+        <div class="section-head intro">
+            <div><h1>今天整点啥呢<span class="question">？</span></h1>
+                <p>从手边的食材，选一道想吃的家常菜。</p></div>
+            <div class="weather">
+                <svg aria-hidden="true">
+                    <use href="#i-sun"/>
+                </svg>
+                <select id="city" aria-label="选择天气城市">
+                    <option value="">选择城市看天气</option>
+                </select></div>
+        </div>
+        <p id="weather-note" class="weather-note" role="status" hidden></p>
+        <div id="picks"></div>
+        <div class="undo" id="undo-row" hidden><span id="notice" role="status"></span>
+            <button class="text-button" id="undo" type="button">撤销</button>
+        </div>
+    </section>
+    <section id="book">
+        <div class="section-head">
+            <div><h2>家常菜谱本</h2>
+                <p>有想吃的就搜菜名，还没想好就翻翻菜谱。</p></div>
+            <button id="change-batch" class="primary batch-button" type="button" aria-controls="recipes" disabled>换一批</button></div>
+        <p id="interactive-help" class="search-note">通过网站地址打开才能换批；直接预览 HTML 文件只显示默认六道。</p>
+        <div id="dish-search-ui" hidden>
+            <label class="dish-search"><svg aria-hidden="true"><use href="#i-search"/></svg>
+                <input id="dish-search" type="search" aria-label="搜索菜名或别名" placeholder="今天想吃什么？搜菜名，如番茄、排骨" autocomplete="off" maxlength="80" enterkeyhint="search">
+            </label>
+            <p id="dish-count" class="search-note" role="status"></p>
+            <ul id="dish-matches" class="dish-list" hidden></ul>
+            <button id="clear-search" class="text-button" type="button" hidden>清空搜索</button>
+        </div>
+        <p id="batch-note" class="search-note" role="status" hidden></p>
+        <div class="recipes" id="recipes">
+            <details class="recipe" id="tomato-eggs" data-aliases="番茄炒鸡蛋,西红柿炒蛋,鸡蛋炒番茄,鸡蛋炒西红柿" data-main="番茄,鸡蛋" data-weather="neutral" data-minutes="15"
+                     data-type="蛋类">
+                <summary>
+                    <img src="images/tomato-eggs.jpg" width="1040" height="780"
+                         alt="白盘里盛着红色番茄块、金黄炒蛋和一汪番茄汁">
+                    <span class="recipe-copy"><span class="recipe-name">番茄炒蛋</span><span class="recipe-meta">15 分钟 · 蛋类 · 2 人份</span></span>
+                </summary>
+                <div><h3>用料 · 2 人份</h3>
+                    <p>熟番茄 2 个（约 350 克），鸡蛋 3 个，葱 1 根，食用油 12 毫升，盐 2 克，清水 30 毫升。番茄偏酸时另备白糖 2
+                        克。</p>
+                    <h3>做法</h3>
+                    <ol>
+                        <li>番茄去蒂，一个切小丁，另一个切成一口大的块。葱白切碎，葱绿切圈。鸡蛋用 1
+                            克盐打散，搅到看不见成股的蛋白。
+                        </li>
+                        <li>
+                            平底锅中火加热，用一半油铺满锅底。倒进蛋液，等边缘凝结再从外往里轻推，炒成几块嫩蛋；刚没有流动蛋液就盛出。
+                        </li>
+                        <li>加剩下的油炒香葱白。先下番茄丁和余下的盐，边炒边用锅铲压出汁，再加大块番茄和清水。盖上盖子焖 2
+                            分钟，尝一口，按酸度决定是否加糖。
+                        </li>
+                        <li>蛋块倒回锅，翻两三下，让汤汁裹住表面。蛋熟透、锅底还留些汁时关火，撒葱绿装盘。</li>
+                    </ol>
+                    <p>做法参考：Sarah Leung，<a href="https://thewoksoflife.com/stir-fried-tomato-and-egg/">The Woks of
+                        Life · Chinese Tomato Egg Stir-fry</a>。这里把两个番茄分开切，既有汤汁，也留得住大块。</p>
+                    <p>照片：Huangdan2060，<a
+                            href="https://commons.wikimedia.org/wiki/File:Hunan_cuisine,_stir-fried_tomato_with_eggs.jpg">原图《Hunan
+                        cuisine, stir-fried tomato with eggs》</a>。本页仅缩放、压缩，沿用 <a
+                            href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>。</p></div>
+            </details>
+
+            <details class="recipe" id="smashed-cucumber" data-aliases="凉拌黄瓜,拍黄瓜,蒜泥黄瓜" data-main="黄瓜,蒜" data-weather="hot" data-minutes="15"
+                     data-type="素菜">
+                <summary>
+                    <img src="images/smashed-cucumber.jpg" width="780" height="586" loading="lazy"
+                         alt="带皮黄瓜拍成不规则的小块，拌有蒜和红油">
+                    <span class="recipe-copy"><span class="recipe-name">凉拌拍黄瓜</span><span class="recipe-meta">15 分钟 · 素菜 · 2 人份</span></span>
+                </summary>
+                <div><h3>用料 · 2 人份</h3>
+                    <p>黄瓜 2 根（约 350 克），蒜 3 瓣，盐 1 克，白糖 2 克，米醋 12 毫升，生抽 8 毫升，香油 3 毫升。喜欢辣味可加辣椒油
+                        3 毫升。</p>
+                    <h3>做法</h3>
+                    <ol>
+                        <li>
+                            黄瓜洗净擦干，切掉两端，放在干净的食品袋里，用擀面杖轻拍至裂开。取出后掰成约一口大的块，不必切齐。
+                        </li>
+                        <li>拌上盐，静置 8 分钟。趁这段时间把蒜切细，与糖、醋、生抽调成汁，搅到糖化开。</li>
+                        <li>
+                            倒掉黄瓜渗出的水，临上桌再加调好的汁、香油和可选的辣椒油，轻轻拌匀。裂开的瓜瓤容易挂汁，不用久泡。
+                        </li>
+                    </ol>
+                    <p>做法参考：<a
+                            href="https://github.com/Anduin2017/HowToCook/blob/master/dishes/vegetable_dish/凉拌黄瓜.md">HowToCook
+                        · 凉拌黄瓜</a>。此版用盐短腌，不放蚝油。</p>
+                    <p>照片：Benoît Prieur，<a
+                            href="https://commons.wikimedia.org/wiki/File:Pine_and_Crane_DTLA_-_smashed_cucumber_salad.jpg">原图《Pine
+                        and Crane DTLA - smashed cucumber salad》</a>，作者以 <a
+                            href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a> 公开；本页仅缩放、压缩。
+                    </p></div>
+            </details>
+
+            <details class="recipe" id="cola-wings" data-main="鸡翅,可乐" data-weather="cold" data-minutes="35"
+                     data-type="荤菜">
+                <summary>
+                    <img src="images/cola-wings.jpg" width="780" height="585" loading="lazy"
+                         alt="一盘煮至金棕色的鸡翅，翅间夹着软洋葱">
+                    <span class="recipe-copy"><span class="recipe-name">可乐鸡翅</span><span class="recipe-meta">35 分钟 · 荤菜 · 2 人份</span></span>
+                </summary>
+                <div><h3>用料 · 2 人份</h3>
+                    <p>鸡翅中 8 个（约 400 克），含糖可乐 250 毫升，姜 3 片，生抽 15 毫升，食用油 5 毫升。喜欢洋葱可加半个（约
+                        70 克），切成小瓣。</p>
+                    <h3>做法</h3>
+                    <ol>
+                        <li>鸡翅若冷冻，先在冰箱冷藏解冻（不计入 35 分钟）。用厨房纸吸干表面水分。锅里放油，中火将翅皮朝下摆好，先别移动，约
+                            3 分钟后翻面，再煎 2 分钟。
+                        </li>
+                        <li>把姜片和可选的洋葱拨入锅边炒香，沿锅边倒生抽，再倒可乐。煮开后盖上盖，小火保持轻微冒泡，焖 15
+                            分钟，中途翻一次面。
+                        </li>
+                        <li>检查最厚一只的中心，温度至少达到
+                            74°C，探针不要碰骨头；还没达到就继续焖。开盖调中火，一边翻翅一边收汁，汁能挂住翅皮就盛出，不要等糖汁烧干。
+                        </li>
+                    </ol>
+                    <p>做法参考：<a
+                            href="https://github.com/Anduin2017/HowToCook/blob/master/dishes/meat_dish/可乐鸡翅.md">HowToCook
+                        · 可乐鸡翅</a>。这份用可乐本身的甜味，不额外炒糖。</p>
+                    <p>照片：Pauloleong2002，<a
+                            href="https://commons.wikimedia.org/wiki/File:Home_made_chicken_wings_with_coca_cola.jpg">原图《Home
+                        made chicken wings with coca cola》</a>。本页仅缩放、压缩，沿用 <a
+                            href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>。</p></div>
+            </details>
+
+            <details class="recipe" id="three-delights" data-main="茄子,土豆,青椒" data-weather="neutral"
+                     data-minutes="35" data-type="素菜">
+                <summary>
+                    <img src="images/three-delights.jpg" width="780" height="585" loading="lazy"
+                         alt="两碗地三鲜，酱色茄块、金黄土豆和青椒拌在一起">
+                    <span class="recipe-copy"><span class="recipe-name">地三鲜</span><span class="recipe-meta">35 分钟 · 素菜 · 2 人份</span></span>
+                </summary>
+                <div><h3>用料 · 2 人份</h3>
+                    <p>长茄子 1 根（约 200 克），土豆 1 个（约 180 克），青椒 1 个（约 80 克），蒜 3 瓣，食用油 25 毫升，生抽 12
+                        毫升，糖 3 克，玉米淀粉 4 克，清水 80 毫升。</p>
+                    <h3>做法</h3>
+                    <ol>
+                        <li>土豆削皮切成 1 厘米厚的小块；茄子切成略大的滚刀块；青椒去蒂去籽，掰成方片。蒜切末。把生抽、糖、淀粉和
+                            50 毫升清水先调成碗汁。
+                        </li>
+                        <li>平底锅中火放 10 毫升油，铺开土豆煎 4 分钟，翻面后加余下的 30 毫升水，盖盖焖约 5
+                            分钟。筷子能扎进中心时揭盖，让水汽蒸干，再将土豆盛出。
+                        </li>
+                        <li>锅内加余油，放茄块摊开，先煎切面，再翻炒至变软。倒入青椒，翻炒约 1 分钟，放蒜末炒出香味。</li>
+                        <li>
+                            把土豆倒回锅。碗汁再搅一遍，从锅边倒入，翻到薄薄一层亮汁挂在菜上就关火。淀粉汁容易沉底，倒之前再搅是关键。
+                        </li>
+                    </ol>
+                    <p>做法参考：<a
+                            href="https://github.com/Anduin2017/HowToCook/blob/master/dishes/vegetable_dish/地三鲜/地三鲜.md">HowToCook
+                        · 地三鲜</a>。用平底锅分次煎，省去一锅炸油。</p>
+                    <p>照片：Riverhugger，<a
+                            href="https://commons.wikimedia.org/wiki/File:Disanxian.jpg">原图《Disanxian》</a>。本页仅缩放、压缩，沿用
+                        <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>。</p></div>
+            </details>
+
+            <details class="recipe" id="egg-fried-rice" data-aliases="鸡蛋炒饭" data-main="米饭,鸡蛋" data-weather="neutral" data-minutes="12"
+                     data-type="主食">
+                <summary>
+                    <img src="images/egg-fried-rice.jpg" width="675" height="900" loading="lazy"
+                         alt="炒散的米饭里可以看见细小金黄蛋块">
+                    <span class="recipe-copy"><span class="recipe-name">蛋炒饭</span><span class="recipe-meta">12 分钟 · 主食 · 1 人份</span></span>
+                </summary>
+                <div><h3>用料 · 1 人份</h3>
+                    <p>熟米饭 1 大碗（约 220 克），鸡蛋 1 个，葱 1 根，食用油 10 毫升，生抽 5 毫升，白胡椒粉 1 小撮（约 0.2
+                        克）。用剩米饭时，选煮好后及时冷藏的一份，不用在室温下放了一夜的饭。</p>
+                    <h3>做法</h3>
+                    <ol>
+                        <li>用勺背轻压大饭团，先在碗里把米饭拨散。鸡蛋打匀；葱白和葱绿分别切成小圈。</li>
+                        <li>锅烧热后加一半油，倒入蛋液。蛋开始凝固就用锅铲划成小块，刚熟便盛出，别一直留在锅里炒。</li>
+                        <li>
+                            下剩下的油和葱白，闻到葱香便倒入米饭，摊成一层再翻动，把饭团全部拨开。炒到米饭从里到外都滚烫冒热气，再加生抽和白胡椒。
+                        </li>
+                        <li>蛋块回锅，撒葱绿，翻匀马上盛碗。若锅小，别一次加倍：饭堆得太厚会闷成一团。</li>
+                    </ol>
+                    <p>做法参考：<a href="https://github.com/Anduin2017/HowToCook/blob/master/dishes/staple/蛋炒饭.md">HowToCook
+                        · 蛋炒饭</a>。这份是只用全蛋、葱和米饭的快手版。</p>
+                    <p>照片：Gaurav Dhwaj Khadka，<a href="https://commons.wikimedia.org/wiki/File:Egg_Fried_Rice.jpg">原图《Egg
+                        Fried Rice》</a>。本页仅缩放、压缩，沿用 <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC
+                        BY-SA 4.0</a>。</p></div>
+            </details>
+
+            <details class="recipe" id="braised-pork" data-aliases="红烧肉,红烧五花肉" data-main="五花肉" data-weather="cold" data-minutes="80"
+                     data-type="荤菜">
+                <summary>
+                    <img src="images/braised-pork.jpg" width="780" height="585" loading="lazy"
+                         alt="砂锅中摆着切成方块、外层裹有浓酱的红烧五花肉">
+                    <span class="recipe-copy"><span class="recipe-name">家常红烧肉</span><span class="recipe-meta">80 分钟 · 荤菜 · 2 人份</span></span>
+                </summary>
+                <div><h3>用料 · 2 人份</h3>
+                    <p>五花肉 400 克，姜 4 片，葱 1 根，冰糖 10 克，生抽 15 毫升，老抽 3 毫升，料酒 10 毫升，八角 1 颗，热水约
+                        450 毫升，另备焯肉用冷水约 700 毫升。</p>
+                    <h3>做法</h3>
+                    <ol>
+                        <li>五花肉切成约 3 厘米的方块，连同 2 片姜、料酒放进冷水里。水开后再煮 2
+                            分钟，捞出沥干，用厨房纸吸干表面。
+                        </li>
+                        <li>
+                            肉铺在没放油的厚底锅里，中小火把两三个面煎黄。若锅底积油多，用勺舀出，只留一层薄油。放剩下的姜片、打结的葱和冰糖，轻轻翻动，等冰糖开始融化。
+                        </li>
+                        <li>加生抽和老抽炒匀，倒入热水到刚好没过肉块的位置，放入八角。煮开后盖盖，小火慢炖约 50
+                            分钟；中途检查一次，别让汤烧干。
+                        </li>
+                        <li>
+                            用筷子试最厚的一块，能轻松扎透就捞掉葱姜和八角；还硬就补少量热水再炖。揭盖中火收浓汤汁，边收边翻，让每块肉都沾到酱汁。
+                        </li>
+                    </ol>
+                    <p>做法参考：<a
+                            href="https://github.com/Anduin2017/HowToCook/blob/master/dishes/meat_dish/红烧肉/简易红烧肉.md">HowToCook
+                        · 简易红烧肉</a>。这里按两人份缩量，不加蛋或豆皮。</p>
+                    <p>照片：lazy fri13th，<a href="https://flickr.com/photos/fri13th/49115286182/">摄影者原图</a>；<a
+                            href="https://commons.wikimedia.org/wiki/File:Red_braised_pork_belly.jpg">共享资源文件《Red
+                        braised pork belly》</a>。本页仅缩放、压缩，沿用 <a
+                            href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>。</p></div>
+            </details>
+
+            <details class="recipe" id="steamed-eggs" hidden data-source-id="htc:鸡蛋羹" data-aliases="蒸蛋羹,蒸水蛋,水蒸蛋,蒸鸡蛋" data-main="鸡蛋" data-weather="neutral" data-minutes="20" data-type="蛋类">
+                <summary>
+                    <img src="images/steamed-eggs.jpg" width="960" height="608" loading="lazy" alt="浅碗里盛着嫩黄色蒸蛋羹，表面淋有酱汁">
+                    <span class="recipe-copy"><span class="recipe-name">鸡蛋羹</span><span class="recipe-meta">20 分钟 · 蛋类 · 2 人份</span></span>
+                </summary>
+                <div><h3>用料 · 2 人份</h3>
+                    <p>鸡蛋 3 个，温水约 220 毫升（蛋液体积的 1.5 倍），盐 1 克，生抽 5 毫升，香油 2 毫升。另备蒸锅用水。</p>
+                    <h3>做法</h3><ol>
+                        <li>鸡蛋加盐打匀，边搅拌边加入不烫手的温水。过筛到耐热浅碗，撇掉浮沫，用耐热盘盖住碗口，防止蒸汽水滴入。</li>
+                        <li>蒸锅水烧开后放入蛋碗，转中小火，让水保持轻沸。盖锅盖蒸约 12 分钟，再关火焖 3 分钟；中途注意锅里不能烧干。</li>
+                        <li>轻晃碗，中心应已凝固、不再流动。中心仍是液体就继续蒸，每次加 2 分钟检查一次。熟后淋上生抽和香油，用勺舀着吃。</li>
+                    </ol>
+                    <p>做法参考：<a href="https://github.com/Anduin2017/HowToCook/blob/master/dishes/vegetable_dish/鸡蛋羹/鸡蛋羹.md">HowToCook · 鸡蛋羹</a>。这里按两人分食、少盐版本整理；碗的深浅会影响蒸制时间，以中心凝固为准。</p>
+                    <p>照片：Tam3415，<a href="https://commons.wikimedia.org/wiki/File:Chinese_steamed_eggs_(cropped).jpg">原图《Chinese steamed eggs (cropped)》</a>。本页仅缩放、压缩，沿用 <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>。</p>
+                </div>
+            </details>
+
+            <details class="recipe" id="braised-eggplant" hidden data-source-id="htc:红烧茄子" data-main="茄子,青椒,番茄" data-weather="neutral" data-minutes="30" data-type="素菜">
+                <summary>
+                    <img src="images/braised-eggplant.jpg" width="960" height="720" loading="lazy" alt="白盘里的红烧茄块裹着亮色酱汁，配有青椒">
+                    <span class="recipe-copy"><span class="recipe-name">红烧茄子</span><span class="recipe-meta">30 分钟 · 素菜 · 2 人份</span></span>
+                </summary>
+                <div><h3>用料 · 2 人份</h3>
+                    <p>茄子 2 根（约 350 克），青椒半个（约 50 克），番茄 1 个（约 150 克），蒜 3 瓣，葱 1 根，油 20 毫升，生抽 12 毫升，糖 3 克，玉米淀粉 4 克，清水 100 毫升。</p>
+                    <h3>做法</h3><ol>
+                        <li>茄子去蒂切滚刀块；青椒去籽切块，番茄切丁，葱蒜切碎。生抽、糖、淀粉和清水先搅成碗汁。</li>
+                        <li>平底锅放油，中火铺入茄块，翻动着煎到切面微黄、茄子变软，约 8 分钟。锅底太干时加一两勺水，别用大火把茄皮烧焦。</li>
+                        <li>拨开茄子，炒香葱蒜；加入番茄丁炒出汁，再下青椒翻匀。碗汁重新搅匀倒入锅里，盖上盖子，小火烧约 4 分钟。</li>
+                        <li>揭盖检查茄子中心已软透，转中火轻推收汁，汤汁能薄薄挂住茄块就关火。尝过再决定是否加盐。</li>
+                    </ol>
+                    <p>做法参考：<a href="https://github.com/Anduin2017/HowToCook/blob/master/dishes/vegetable_dish/红烧茄子.md">HowToCook · 红烧茄子</a>。本页独立整理为不挂糊、不深炸的家常版本，先煎软再烧。</p>
+                    <p>照片：tak.wing，<a href="https://commons.wikimedia.org/wiki/File:红烧茄子-云南昆明.jpg">原图《红烧茄子-云南昆明》</a>。本页仅缩放、压缩，沿用 <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a>。</p>
+                </div>
+            </details>
+
+            <details class="recipe" id="sweet-sour-ribs" hidden data-source-id="htc:糖醋排骨" data-main="排骨" data-weather="cold" data-minutes="60" data-type="荤菜">
+                <summary>
+                    <img src="images/sweet-sour-ribs.jpg" width="960" height="717" loading="lazy" alt="盘中排骨表面裹着红棕色糖醋汁">
+                    <span class="recipe-copy"><span class="recipe-name">糖醋排骨</span><span class="recipe-meta">60 分钟 · 荤菜 · 2 人份</span></span>
+                </summary>
+                <div><h3>用料 · 2 人份</h3>
+                    <p>猪排骨 450 克，姜 4 片，料酒 10 毫升，生抽 15 毫升，老抽 3 毫升，糖 20 克，香醋 25 毫升，油 8 毫升，热水约 500 毫升。另备焯水用冷水。</p>
+                    <h3>做法</h3><ol>
+                        <li>排骨切成约 4 厘米的段，放进冷水，加入两片姜和料酒。煮开后继续焯 3 分钟，捞出洗掉浮沫，沥干并擦去表面水分。</li>
+                        <li>锅中放油，中火把排骨两面煎至微黄。加入余下的姜、生抽、老抽、糖和 15 毫升香醋，翻匀，再倒热水到刚没过排骨。</li>
+                        <li>煮开后盖上盖子，小火炖约 35 分钟，中途检查水量。用筷子试最厚一块，肉能轻松扎透再收汁；还硬就补热水继续炖。</li>
+                        <li>开盖转中火，边翻动边收浓汤汁，淋入余下的 10 毫升香醋。汁能挂住排骨就关火，别把糖汁熬干烧焦。</li>
+                    </ol>
+                    <p>做法参考：<a href="https://github.com/Anduin2017/HowToCook/blob/master/dishes/meat_dish/糖醋排骨/糖醋排骨.md">HowToCook · 糖醋排骨</a>。本页改成少油慢炖版本，不做深炸，糖醋比例按两人份重新整理。</p>
+                    <p>照片：施雅敏，<a href="https://commons.wikimedia.org/wiki/File:糖醋排骨.JPG">原图《糖醋排骨》</a>。本页仅缩放、压缩，沿用 <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>。</p>
+                </div>
+            </details>
+
+            <details class="recipe" id="mapo-tofu" hidden data-source-id="htc:麻婆豆腐" data-main="豆腐,猪肉末" data-weather="cold" data-minutes="25" data-type="荤菜">
+                <summary>
+                    <img src="images/mapo-tofu.jpg" width="960" height="640" loading="lazy" alt="豆腐块浸在红油肉末酱汁里，表面撒着葱花">
+                    <span class="recipe-copy"><span class="recipe-name">麻婆豆腐</span><span class="recipe-meta">25 分钟 · 荤菜 · 2 人份</span></span>
+                </summary>
+                <div><h3>用料 · 2 人份</h3>
+                    <p>豆腐 350 克，猪肉末 100 克，豆瓣酱 12 克，姜 5 克，蒜 2 瓣，葱 1 根，油 15 毫升，花椒粉 0.5 克，玉米淀粉 4 克，清水 180 毫升。喜欢辣味可另备辣椒油 5 毫升。</p>
+                    <h3>做法</h3><ol>
+                        <li>豆腐切成约 2 厘米的块，姜蒜切末，葱切圈。淀粉用 30 毫升清水调开，剩余清水留作烧豆腐。</li>
+                        <li>锅中放油，中火炒香姜蒜，加入猪肉末拨散，炒至完全熟透、没有粉红肉块；肉末中心至少达到 71°C。转小火，下豆瓣酱和一半花椒粉，炒出红油而不炒焦。</li>
+                        <li>倒入剩余清水煮开，轻轻放入豆腐，可加入辣椒油。用锅铲背推匀，小火煮约 5 分钟，别反复铲碎豆腐。</li>
+                        <li>淀粉水再搅匀，分两次淋入，轻推并煮开至汤汁稍浓。撒葱花和余下花椒粉即可。豆瓣酱有盐，先尝再决定是否补盐。</li>
+                    </ol>
+                    <p>做法参考：<a href="https://thewoksoflife.com/ma-po-tofu-real-deal/">The Woks of Life · Mapo Tofu</a>。这里缩量并减少油和辣椒，保留肉末、豆瓣酱和花椒的做法。</p>
+                    <p>照片：Sichuanfoodlover，<a href="https://commons.wikimedia.org/wiki/File:Authentic_Mapo_Tofu.jpg">原图《Authentic Mapo Tofu》</a>。本页仅缩放、压缩，沿用 <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>。</p>
+                </div>
+            </details>
+
+            <details class="recipe" id="kung-pao-chicken" hidden data-source-id="htc:宫保鸡丁" data-aliases="宫爆鸡丁" data-main="鸡胸肉,花生" data-weather="neutral" data-minutes="30" data-type="荤菜">
+                <summary>
+                    <img src="images/kung-pao-chicken.jpg" width="960" height="640" loading="lazy" alt="鸡丁与熟花生、葱段和干辣椒拌炒在一起">
+                    <span class="recipe-copy"><span class="recipe-name">宫保鸡丁</span><span class="recipe-meta">30 分钟 · 荤菜 · 2 人份</span></span>
+                </summary>
+                <div><h3>用料 · 2 人份</h3>
+                    <p>鸡胸肉 300 克，熟花生 50 克，大葱半根（约 50 克），姜 5 克，干辣椒 3 个，花椒 10 粒，生抽 15 毫升，香醋 10 毫升，糖 5 克，料酒 10 毫升，淀粉 8 克，油 15 毫升，清水 40 毫升。</p>
+                    <h3>做法</h3><ol>
+                        <li>鸡胸肉切成约 1.5 厘米的丁，拌入料酒、5 毫升生抽和 4 克淀粉，冷藏腌 10 分钟。葱切段、姜切末、干辣椒剪段。处理生鸡肉后洗净手、刀和砧板。</li>
+                        <li>把剩余生抽、香醋、糖、淀粉和清水调成碗汁。锅中放油，小火炒香姜、花椒和干辣椒，不要炒黑。</li>
+                        <li>转中火下鸡丁，摊开后翻炒到表面变白，再放葱段炒匀。继续炒熟，以最厚鸡丁的中心至少达到 74°C 为准。</li>
+                        <li>碗汁再搅匀倒入，翻到汁刚好挂住鸡丁，加入熟花生翻几下马上盛出，保留花生脆度。对花生过敏不要做这道菜。</li>
+                    </ol>
+                    <p>做法参考：<a href="https://github.com/Anduin2017/HowToCook/blob/master/dishes/meat_dish/宫保鸡丁/宫保鸡丁.md">HowToCook · 宫保鸡丁</a>。本页为短腌家常版，使用熟花生、简化香料处理，不包含原文的一小时腌制。</p>
+                    <p>照片：N509FZ，<a href="https://commons.wikimedia.org/wiki/File:Kung_Pao_Chicken_at_Liqiaoshun_Restaurant_(20220310175424).jpg">原图《Kung Pao Chicken at Liqiaoshun Restaurant》</a>。本页仅缩放、压缩，沿用 <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>。</p>
+                </div>
+            </details>
+
+            <details class="recipe" id="scallion-noodles" hidden data-source-id="htc:葱油拌面" data-main="面条,葱" data-weather="neutral" data-minutes="25" data-type="主食">
+                <summary>
+                    <img src="images/scallion-noodles.jpg" width="960" height="720" loading="lazy" alt="盘里的面条拌上深色葱油酱汁，配着煎香的葱段">
+                    <span class="recipe-copy"><span class="recipe-name">葱油拌面</span><span class="recipe-meta">25 分钟 · 主食 · 2 人份</span></span>
+                </summary>
+                <div><h3>用料 · 2 人份</h3>
+                    <p>干面条 160 克，小葱 50 克，食用油 30 毫升，生抽 20 毫升，老抽 5 毫升，糖 5 克。另备煮面用水约 1.5 升。</p>
+                    <h3>做法</h3><ol>
+                        <li>小葱洗净并擦干，切成约 5 厘米的长段，葱白和葱绿分开。锅中加油，小火先煎葱白约 3 分钟，再放葱绿。</li>
+                        <li>继续用小火煎约 8 分钟，期间翻动，等葱段变金黄、散出香味就捞出；焦黑的葱段不要用。</li>
+                        <li>关火，等油稍凉后沿锅边加入生抽、老抽和糖，小心油汁飞溅。重新开小火搅匀，糖化开就关火。</li>
+                        <li>另锅烧开水，面条按包装时间煮熟，捞出沥干。先拌入一半葱油酱汁，尝味后再按需加剩下的，最后放上煎香的葱段。酱汁本身有盐，不必另加。</li>
+                    </ol>
+                    <p>做法参考：<a href="https://github.com/Anduin2017/HowToCook/blob/master/dishes/staple/葱油拌面.md">HowToCook · 葱油拌面</a>。这里按两人现做现吃整理，不一次制作大份储存酱汁。</p>
+                    <p>照片：HanWei's EXP，<a href="https://commons.wikimedia.org/wiki/File:Shanghai_oil_noodle.jpg">原图《Shanghai oil noodle》</a>。本页仅缩放、压缩，沿用 <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a>。</p>
+                </div>
+            </details>
+        </div>
+        <details id="all-more" hidden><summary>浏览更多家常菜</summary><ul id="more-dishes" class="dish-list"></ul></details>
+    </section>
+    <section id="pantry" class="kitchen-panel" hidden>
+        <div class="section-head">
+            <div><h2>我的食材</h2>
+                <p>买回来的记在这里，用完点一下移除。</p></div>
+            <svg class="section-icon" aria-hidden="true">
+                <use href="#i-basket"/>
+            </svg>
+        </div>
+        <div id="pantry-ui"></div>
+    </section>
+    <section id="wheel" class="wheel-section" hidden>
+        <div class="wheel-copy"><h2>这顿，抽道菜</h2>
+            <p>让菜名滚一会儿。停在中间的，就是今天这道。</p>
+            <button class="primary" type="button" id="spin"><svg aria-hidden="true"><use href="#i-wheel"/></svg>抽一道菜</button>
+            <div id="result" role="status" aria-atomic="true"></div>
+        </div>
+        <div class="reel-case" aria-hidden="true"><div class="reel-window"><div class="reel-track" id="reel-track"></div><i class="reel-marker"></i></div></div>
+    </section>
+    <details id="preferences" hidden>
+        <summary>管理不喜欢的菜 <span id="hidden-count"></span></summary>
+        <p id="pref-warning" role="status" hidden>当前浏览器无法保存偏好。本次仍可操作，但刷新后可能丢失。</p>
+        <div id="excluded"></div>
+    </details>
+    <noscript><p>启用 JavaScript 可搜索菜品、管理食材和随机抽菜。站内图文仍可直接展开。</p></noscript>
+</main>
+<footer class="frame"><img src="./bowl.svg" alt="" width="26" height="26"><span>张罗儿点啥 · 家常菜谱本</span><a
+        href="#book">翻菜谱</a></footer>
+</body>
+</html>

@@ -1,0 +1,4 @@
+{
+  "version": "0.0.1",
+  "configurations": [{"name":"饭点儿","runtimeExecutable":"python3","runtimeArgs":[".claude/preview.py"],"port":8416}]
+}
