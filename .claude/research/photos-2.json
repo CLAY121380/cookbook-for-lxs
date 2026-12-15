@@ -1,0 +1,178 @@
+[
+  {
+    "name": "葱煎豆腐",
+    "found": false,
+    "reason": "Commons 完成三次独立查询：\"葱煎豆腐\"、\"tofu\" \"scallion\"、\"tofu\" \"scallions\" \"fried\" filetype:bitmap。未找到明确对应葱煎豆腐的成品照片；命中豆腐丸子、便当及带炸豆腐的拉面等其他菜，不予替代。"
+  },
+  {
+    "name": "茄子炖土豆",
+    "found": false,
+    "reason": "Commons 完成三次独立查询：茄子炖土豆、\"eggplant\" \"potato\" \"stew\"、\"eggplant\" \"potatoes\" \"stew\" filetype:bitmap。中文命中锅巴肉；英文图片候选 Türlü (without eggplant).jpg 明确不含茄子，其他结果主要为书籍，未找到符合菜名的成品照片。"
+  },
+  {
+    "name": "韭菜炒蛋",
+    "found": false,
+    "reason": "Commons 完成三次独立查询：韭菜炒蛋、\"Chinese chives\" \"eggs\"、\"chives\" \"eggs\" filetype:bitmap，并查看第三次查询的后续结果页。结果包含西式细香葱鸡蛋、奶酪炒蛋、三明治等，无法确认使用中国韭菜及对应韭菜炒蛋；不将 chives 与 Chinese chives 混同。"
+  },
+  {
+    "name": "皮蛋豆腐",
+    "found": true,
+    "fileTitle": "File:Pidan Doufu at Changranju, Beijing (20210627193105).jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Pidan_Doufu_at_Changranju%2C_Beijing_%2820210627193105%29.jpg/960px-Pidan_Doufu_at_Changranju%2C_Beijing_%2820210627193105%29.jpg",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Pidan_Doufu_at_Changranju,_Beijing_(20210627193105).jpg",
+    "author": "N509FZ",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "evidence": "2026-12-14 通过 Commons imageinfo/extmetadata 核验：文件名明确为 Pidan Doufu，分类为 Pidan doufu，来源 Own work，作者 N509FZ，许可 CC BY-SA 4.0，要求署名。已实际查看并成功加载 960×640 成品照片，可见切块皮蛋置于嫩豆腐上并淋酱汁；不是食材或其他豆腐菜。文件描述的正文仅为价格 CNY 15，因此菜名依据为文件名、分类及目视内容的共同确认。"
+  },
+  {
+    "name": "松仁玉米",
+    "found": false,
+    "reason": "Commons 完成三次独立查询：松仁玉米、\"corn\" \"pine nuts\"、\"pine nuts\" \"corn\" filetype:bitmap。中文及英文命中主要为书籍和法规，最终图片限定查询为零结果，未找到松仁玉米成品照片。"
+  },
+  {
+    "name": "蒜蓉西兰花",
+    "found": false,
+    "reason": "Commons 完成三次独立查询：蒜蓉西兰花、\"broccoli\" \"garlic\"、intitle:broccoli \"garlic\" filetype:bitmap，并查看第三次查询的后续结果页。候选均为西兰花配肉、意面、烤蔬菜或 Chinese broccoli（芥兰）等，未找到描述及画面可以共同确认的单独蒜蓉西兰花成品照。"
+  },
+  {
+    "name": "葱烧鸡腿",
+    "found": false,
+    "reason": "Commons 完成三次独立查询：葱烧鸡腿、\"chicken\" \"scallion\" \"braised\"、\"葱烧鸡腿\" OR \"蔥燒雞腿\" OR \"scallion chicken legs\" filetype:bitmap。未找到明确对应葱烧鸡腿的成品照片，最终图片查询零结果。"
+  },
+  {
+    "name": "红烧鸡翅",
+    "found": false,
+    "reason": "Commons 完成三次独立查询：红烧鸡翅、\"braised chicken wings\"、\"红烧鸡翅\" OR \"紅燒雞翅\" OR \"braised chicken wings\" filetype:bitmap。实际查询候选的 imageinfo/extmetadata 后，香港店铺文件描述为薯仔炆雞翼（Braised Chicken Wings with Potatoes），中国卤味.jpg 为含鸡脖、鸡翅、腐竹等的混合卤味；都不能准确代表独立红烧鸡翅，未采用。"
+  },
+  {
+    "name": "辣椒炒肉",
+    "found": true,
+    "fileTitle": "File:Lajiao Chaorou at Xiangzhongyuan Hunan Cuisine, Beijing (20240131171407).jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Lajiao_Chaorou_at_Xiangzhongyuan_Hunan_Cuisine%2C_Beijing_%2820240131171407%29.jpg/960px-Lajiao_Chaorou_at_Xiangzhongyuan_Hunan_Cuisine%2C_Beijing_%2820240131171407%29.jpg",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Lajiao_Chaorou_at_Xiangzhongyuan_Hunan_Cuisine,_Beijing_(20240131171407).jpg",
+    "author": "N509FZ",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "evidence": "2026-12-14 通过 Commons imageinfo/extmetadata 核验：文件名为 Lajiao Chaorou，分类为 Sautéed pork with chili pepper，来源 Own work，作者 N509FZ，许可 CC BY-SA 4.0，要求署名。已实际查看并成功加载 960×640 照片，可见小锅内炒熟的猪肉片与大量青辣椒；文件正文为价格及辣椒品种备注，菜名由文件名、分类和画面共同确认。"
+  },
+  {
+    "name": "水煮肉片",
+    "found": true,
+    "fileTitle": "File:家庭水煮肉片.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f9/%E5%AE%B6%E5%BA%AD%E6%B0%B4%E7%85%AE%E8%82%89%E7%89%87.jpg",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:%E5%AE%B6%E5%BA%AD%E6%B0%B4%E7%85%AE%E8%82%89%E7%89%87.jpg",
+    "author": "zhantongz",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "evidence": "2026-12-14 通过 Commons imageinfo/extmetadata 核验：描述明确为水煮肉片，分类包含 Shuizhu roupian，来源 Own work，作者 zhantongz，许可 CC BY-SA 3.0，要求署名。已实际查看并成功加载 854×640 原图，可见成品肉片浸于红油汤汁中，配干辣椒及葱花；不是生肉片。原图最大边小于 960，无需放大。"
+  },
+  {
+    "name": "土豆炖排骨",
+    "found": true,
+    "fileTitle": "File:湘菜馆之土豆炖排骨.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/%E6%B9%98%E8%8F%9C%E9%A6%86%E4%B9%8B%E5%9C%9F%E8%B1%86%E7%82%96%E6%8E%92%E9%AA%A8.jpg/960px-%E6%B9%98%E8%8F%9C%E9%A6%86%E4%B9%8B%E5%9C%9F%E8%B1%86%E7%82%96%E6%8E%92%E9%AA%A8.jpg",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:%E6%B9%98%E8%8F%9C%E9%A6%86%E4%B9%8B%E5%9C%9F%E8%B1%86%E7%82%96%E6%8E%92%E9%AA%A8.jpg",
+    "author": "Liuxingy",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "evidence": "2026-12-14 通过 Commons imageinfo/extmetadata 核验：文件名和描述均明确为湘菜馆之土豆炖排骨，描述注明来自炊烟小炒黄牛肉餐馆（不是说本菜为黄牛肉），来源 Own work，作者 Liuxingy，许可 CC BY-SA 4.0，要求署名。已实际查看并成功加载 960×720 成品照片，可见碗内炖软的土豆及露出的排骨，浸于炖汁中。"
+  },
+  {
+    "name": "鱼香肉丝",
+    "found": true,
+    "fileTitle": "File:鱼香肉丝.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/61/%E9%B1%BC%E9%A6%99%E8%82%89%E4%B8%9D.jpg",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:%E9%B1%BC%E9%A6%99%E8%82%89%E4%B8%9D.jpg",
+    "author": "Дмитрий Журавлев (dejur)",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "evidence": "2026-12-14 通过 Commons imageinfo/extmetadata 核验：文件名为鱼香肉丝，分类为 Yuxiang rousi，作者字段为 Дмитрий Журавлев (dejur)，来源栏为 http://dejur.livejournal.com/107482.html，Commons 文件页许可为 CC BY-SA 3.0，要求署名。已实际查看并成功加载 536×800 原图，可见盛碗的熟肉丝与木耳、蔬菜丝及酱汁；不是鱼肉或生肉。描述正文仅写俄文“中国菜”，具体菜名由文件名、分类及画面共同确认。未另行核验外链博客当前状态。原图最大边小于 960，无需放大。"
+  },
+  {
+    "name": "清蒸生蚝",
+    "found": true,
+    "fileTitle": "File:Six steamed oysters on the half shell.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Six_steamed_oysters_on_the_half_shell.jpg/960px-Six_steamed_oysters_on_the_half_shell.jpg",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Six_steamed_oysters_on_the_half_shell.jpg",
+    "author": "Jud McCranie",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "evidence": "2026-12-14 通过 Commons imageinfo/extmetadata 核验：标题及描述明确为半壳蒸牡蛎，描述地点为美国 Georgia 的 St. Marys，来源 Own work，作者 Jud McCranie，许可 CC BY-SA 4.0，要求署名。已实际查看并成功加载 960×704 成品照片，可见六只半壳牡蛎装盘、蚝肉已熟，旁放柠檬而无覆盖式芝士或其他烹调酱料；采用的是清蒸牡蛎本身，不宣称拍摄于中国。不是生蚝食材照。"
+  },
+  {
+    "name": "黄瓜皮蛋汤",
+    "found": false,
+    "reason": "Commons 完成三次独立查询：黄瓜皮蛋汤、\"cucumber\" \"century egg\" \"soup\"、\"黃瓜皮蛋湯\" OR \"黄瓜皮蛋汤\" OR \"cucumber preserved egg soup\" filetype:bitmap。均未找到可确认的成品照片，不以普通黄瓜汤或其他皮蛋汤替代。"
+  },
+  {
+    "name": "山药玉米排骨汤",
+    "found": false,
+    "reason": "Commons 最多三次独立查询：山药玉米排骨汤（此请求返回 HTTP 429）、\"山药玉米排骨汤\"（零结果）、\"corn\" \"yam\" \"ribs\" \"soup\" filetype:bitmap（零结果）。未找到能够同时确认山药、玉米、排骨的该汤成品照。遇到限流后已降低请求频率，未绕过限制；第一条查询未获得完整结果。"
+  },
+  {
+    "name": "紫菜蛋花汤",
+    "found": false,
+    "reason": "Commons 完成三次独立查询：紫菜蛋花汤、\"seaweed\" \"egg\" \"soup\"、\"紫菜蛋花汤\" OR \"紫菜蛋花湯\" OR \"seaweed egg soup\" filetype:bitmap。唯一相关图片候选 Maesaengi-dalgyal-tang.jpg 为韩式 매생이 鸡蛋汤，所用海藻不是紫菜，不可据英文 seaweed 将其冒充紫菜蛋花汤。"
+  },
+  {
+    "name": "煎饺",
+    "found": true,
+    "fileTitle": "File:煎饺.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/%E7%85%8E%E9%A5%BA.jpg/960px-%E7%85%8E%E9%A5%BA.jpg",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:%E7%85%8E%E9%A5%BA.jpg",
+    "author": "Yangbinlive",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "evidence": "2026-12-14 通过 Commons imageinfo/extmetadata 核验：标题为煎饺，分类为 Jian jiao，描述为面皮包馅的饺子，来源 Own work，作者 Yangbinlive，许可 CC BY-SA 3.0，要求署名。已实际查看并成功加载 960×960 成品照片，盘中多只饺子表面有明显煎成的金黄焦底；不是生饺子或单纯水饺。"
+  },
+  {
+    "name": "蛋包饭",
+    "found": true,
+    "fileTitle": "File:Omurice by Taimeiken.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Omurice_by_Taimeiken.jpg/960px-Omurice_by_Taimeiken.jpg",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Omurice_by_Taimeiken.jpg",
+    "author": "Kanesue",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "evidence": "2026-12-14 通过 Commons imageinfo/extmetadata 及文件页源文本核验：描述明确为东京日本桥 Taimeiken 的 Omurice，作者 Kanesue，来源 https://www.flickr.com/photos/kanesue/50448824236/，许可 CC BY 2.0，要求署名；文件页载有 FlickreviewR 2 于 2022-05-06 通过的 CC BY 2.0 核验记录。已实际查看并成功加载 960×720 成品照片，可见包裹成椭圆形的黄色蛋皮及红色酱汁，符合蛋包饭；不是单独煎蛋。未另行查询 Flickr 当前页面。"
+  },
+  {
+    "name": "手工水饺",
+    "found": false,
+    "reason": "Commons 完成三次独立查询：手工水饺、\"handmade\" \"boiled dumplings\"、\"homemade\" \"jiaozi\" filetype:bitmap。已查询候选 imageinfo/extmetadata 并实际查看 Dalian Liaoning China Homemade-Jiaotze-01.jpg，画面为铺在叶片上的蒸制饺子，描述仅称 Homemade Jiaotze，不能确认水煮；Homemade jiaozi by Lệ Xuân 01.jpg 和 02.jpg 的描述明确为 steamed homemade jiaozi。均不能作为手工水饺成品照。"
+  },
+  {
+    "name": "咸肉菜饭",
+    "found": true,
+    "fileTitle": "File:江南名吃咸肉菜饭.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/%E6%B1%9F%E5%8D%97%E5%90%8D%E5%90%83%E5%92%B8%E8%82%89%E8%8F%9C%E9%A5%AD.jpg/960px-%E6%B1%9F%E5%8D%97%E5%90%8D%E5%90%83%E5%92%B8%E8%82%89%E8%8F%9C%E9%A5%AD.jpg",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:%E6%B1%9F%E5%8D%97%E5%90%8D%E5%90%83%E5%92%B8%E8%82%89%E8%8F%9C%E9%A5%AD.jpg",
+    "author": "上海道台",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "evidence": "2026-12-14 通过 Commons imageinfo/extmetadata 核验：文件名明确为江南名吃咸肉菜饭，描述明确说咸肉菜饭是江南地区流行饮食，来源 Own work，作者上海道台，许可 CC BY-SA 4.0，要求署名。已实际查看并成功加载 960×539 成品照片，左侧碗为拌有绿色蔬菜的熟菜饭，右侧为搭配汤品；菜名由文件标题及描述确认，非仅凭米饭外观猜测。用于菜谱时应注意整图包含伴餐汤，需主代理评估是否裁剪。"
+  },
+  {
+    "name": "腊八粥",
+    "found": true,
+    "fileTitle": "File:Laba Congee. After.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Laba_Congee._After.jpg/960px-Laba_Congee._After.jpg",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Laba_Congee._After.jpg",
+    "author": "bfishadow from Beijing, China",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "evidence": "2026-12-14 通过 Commons imageinfo/extmetadata 及文件页源文本核验：描述明确为腊八节食用的 Laba Congee，来源为 https://www.flickr.com/photos/bfishadow/5346514544/，作者 bfishadow，许可 CC BY 2.0，要求署名；文件页载有 FlickreviewR 于 2016-02-11 通过的 CC BY 2.0 核验记录。已实际查看并成功加载 960×720 成品照片，可见碗内煮好的多种豆类、谷物混合粥；选择 After 而非同系列 Before 食材照片。未另行查询 Flickr 当前页面。"
+  },
+  {
+    "name": "台式卤肉饭",
+    "found": true,
+    "fileTitle": "File:Lurou fan(Taiwanese cuisine).jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Lurou_fan%28Taiwanese_cuisine%29.jpg/960px-Lurou_fan%28Taiwanese_cuisine%29.jpg",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Lurou_fan(Taiwanese_cuisine).jpg",
+    "author": "Jzest",
+    "license": "CC BY-SA 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+    "evidence": "2026-12-14 完成两次独立 Commons 查询：\"台式卤肉饭\"、\"lurou fan\" filetype:bitmap。通过 imageinfo/extmetadata 及文件页源文本核验：描述明确说 Lurou fan is minced fatty pork served on rice, Taiwanese cuisine；作者字段为 Jzest，文件页使用 self|cc-by-sa-2.5 许可模板，要求署名；来源栏注明 http://opencage.info/pics/large_8429.asp 以及日本神户 Formosa Chang。已实际查看并成功加载 960×960 照片，主碗为白米饭上覆盖棕色卤肉碎的熟成品，不是源站生肉条，也不是整块扣肉饭。拍摄地在日本不改变明确记载的台式菜品身份；未独立核验 opencage 外链当前状态。"
+  }
+]

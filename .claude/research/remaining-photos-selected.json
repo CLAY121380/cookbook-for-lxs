@@ -1,0 +1,319 @@
+[
+  {
+    "name": "干锅花菜",
+    "file": "/tmp/claude-501/cookbook-photo-git.F49GjE/cauliflower.jpg",
+    "credit": {
+      "author": "HowToCook 贡献者",
+      "license": "Unlicense",
+      "licenseUrl": "https://github.com/Anduin2017/HowToCook/blob/master/LICENSE",
+      "url": "https://github.com/Anduin2017/HowToCook/blob/master/dishes/vegetable_dish/干锅花菜/干锅花菜.jpg",
+      "description": "源仓库干锅花菜成品图，Git原始对象593802字节，RIFF声明长度与实际文件一致。",
+      "changes": "仅缩放、压缩",
+      "title": "干锅花菜"
+    }
+  },
+  {
+    "name": "韭菜炒蛋",
+    "file": "/var/folders/4r/03ftb_q9217_k7k7097n_y580000gn/T/verified-chive-810k7kll/chives.jpg",
+    "credit": {
+      "author": "Pember_",
+      "license": "CC BY-NC 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-nc/2.0/",
+      "url": "https://www.flickr.com/photos/pember/15227567572/",
+      "description": "Flickr原题为韭菜炒蛋，原站photo-models的license为2，对应公开CC BY-NC 2.0声明；已查看照片，绿色韭菜与熟炒蛋清晰可见。",
+      "changes": "仅缩放、压缩；限非商业使用",
+      "title": "韭菜炒蛋"
+    }
+  },
+  {
+    "name": "手工水饺",
+    "file": "/var/folders/4r/03ftb_q9217_k7k7097n_y580000gn/T/jiaozi-photo-mi1h0sn9/photo.jpg",
+    "credit": {
+      "author": "Prattflora",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "url": "https://commons.wikimedia.org/wiki/File:Jiaozi-close-look.jpg",
+      "description": "原文件页注明作者Prattflora，GFDL经迁移再许可为CC BY-SA 3.0；已看图，为湿润熟制水饺的近照，不是煎饺或蒸笼中的生饺。成品近照供外观参考，不保证照片馅料与本页用料相同。",
+      "changes": "仅保存、压缩",
+      "title": "Jiaozi-close-look"
+    }
+  },
+  {
+    "name": "葱煎豆腐",
+    "file": "/tmp/claude-501/flickr-food-photo-np18gsqd/photo.jpg",
+    "credit": {
+      "author": "Rooey202",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "url": "https://www.flickr.com/photos/rooey/6047226695/",
+      "description": "原站照片题名：Stir Fried Tofu with Scallions。原页许可证与图片已核验，画面经人工查看，确认为对应菜品的成品参考。",
+      "changes": "仅缩放、压缩",
+      "title": "Stir Fried Tofu with Scallions"
+    }
+  },
+  {
+    "name": "家常日本豆腐",
+    "file": "/tmp/claude-501/flickr-food-photo-fyxgh_tp/photo.jpg",
+    "credit": {
+      "author": "Jornny Liu",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "url": "https://www.flickr.com/photos/for3w/292206084/",
+      "description": "原站照片题名：日本豆腐。原页许可证与图片已核验，画面经人工查看，确认为对应菜品的成品参考。",
+      "changes": "仅缩放、压缩",
+      "title": "日本豆腐"
+    }
+  },
+  {
+    "name": "凉拌豆腐",
+    "file": "/tmp/claude-501/flickr-food-photo-91iz7qp_/photo.jpg",
+    "credit": {
+      "author": "foxmachia",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "url": "https://www.flickr.com/photos/fotocapa/2857905747/",
+      "description": "原站照片题名：中秋早餐。原页许可证与图片已核验，画面经人工查看，确认为对应菜品的成品参考。",
+      "changes": "仅缩放、压缩；已裁剪合餐中的目标菜",
+      "title": "中秋早餐"
+    },
+    "crop": [
+      300,
+      290,
+      0,
+      350
+    ]
+  },
+  {
+    "name": "清蒸南瓜",
+    "file": "/tmp/claude-501/flickr-food-photo-jbje3euv/photo.jpg",
+    "credit": {
+      "author": "umami",
+      "license": "CC BY-NC 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-nc/2.0/",
+      "url": "https://www.flickr.com/photos/umami88/2349995360/",
+      "description": "原站照片题名：steamed pumpkin。原页许可证与图片已核验，画面经人工查看，确认为对应菜品的成品参考。照片是加奶汁和碎坚果的蒸南瓜版本；本站清蒸做法不加这些辅料。",
+      "changes": "仅缩放、压缩；照片是加奶汁和碎坚果的蒸南瓜版本；本站清蒸做法不加这些辅料。；仅限非商业使用",
+      "title": "steamed pumpkin"
+    }
+  },
+  {
+    "name": "素炒豆角",
+    "file": "/tmp/claude-501/flickr-food-photo-b81to34b/photo.jpg",
+    "credit": {
+      "author": "mike",
+      "license": "CC BY-NC-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/2.0/",
+      "url": "https://www.flickr.com/photos/mlcastle/3914251962/",
+      "description": "原站照片题名：Stir-fried string beans and tofu skins。原页许可证与图片已核验，画面经人工查看，确认为对应菜品的成品参考。照片版本另有豆皮，本站用量清单不要求豆皮。",
+      "changes": "仅缩放、压缩；照片版本另有豆皮，本站用量清单不要求豆皮。；仅限非商业使用",
+      "title": "Stir-fried string beans and tofu skins"
+    }
+  },
+  {
+    "name": "酸辣土豆丝",
+    "file": "/tmp/claude-501/flickr-food-photo-6mw24z4y/photo.jpg",
+    "credit": {
+      "author": "Kake",
+      "license": "CC BY-NC-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/2.0/",
+      "url": "https://www.flickr.com/photos/kake_pugh/5009040345/",
+      "description": "原站照片题名：Sour and hot shredded potato (酸辣土豆絲) at Silk Road (新疆風味), Camberwell Church Street, London SE5。原页许可证与图片已核验，画面经人工查看，确认为对应菜品的成品参考。",
+      "changes": "仅缩放、压缩；仅限非商业使用",
+      "title": "Sour and hot shredded potato (酸辣土豆絲) at Silk Road (新疆風味), Camberwell Church Street, London SE5"
+    }
+  },
+  {
+    "name": "蒜蓉西兰花",
+    "file": "/tmp/claude-501/flickr-food-photo-wfoo5pkl/photo.jpg",
+    "credit": {
+      "author": "Ced",
+      "license": "CC BY-NC-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/2.0/",
+      "url": "https://www.flickr.com/photos/ced/7534979292/",
+      "description": "原站照片题名：Broccoli with garlic and oyster sauce。原页许可证与图片已核验，画面经人工查看，确认为对应菜品的成品参考。",
+      "changes": "仅缩放、压缩；仅限非商业使用",
+      "title": "Broccoli with garlic and oyster sauce"
+    }
+  },
+  {
+    "name": "红烧鸡翅",
+    "file": "/tmp/claude-501/flickr-food-photo-mn3z5g5t/photo.jpg",
+    "credit": {
+      "author": "Pember_",
+      "license": "CC BY-NC 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-nc/2.0/",
+      "url": "https://www.flickr.com/photos/pember/15041385918/",
+      "description": "原站照片题名：红烧鸡翅。原页许可证与图片已核验，画面经人工查看，确认为对应菜品的成品参考。",
+      "changes": "仅缩放、压缩；仅限非商业使用",
+      "title": "红烧鸡翅"
+    }
+  },
+  {
+    "name": "黄瓜炒肉",
+    "file": "/tmp/claude-501/flickr-food-photo-try8mbil/photo.jpg",
+    "credit": {
+      "author": "Kake",
+      "license": "CC BY-NC-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/2.0/",
+      "url": "https://www.flickr.com/photos/kake_pugh/49649536477/",
+      "description": "原站照片题名：Stir-fried cucumber with pork。原页许可证与图片已核验，画面经人工查看，确认为对应菜品的成品参考。",
+      "changes": "仅缩放、压缩；仅限非商业使用",
+      "title": "Stir-fried cucumber with pork"
+    }
+  },
+  {
+    "name": "肉饼炖蛋",
+    "file": "/tmp/claude-501/flickr-food-photo-gtfk_l2v/photo.jpg",
+    "credit": {
+      "author": "Pooi Wang Chan",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "url": "https://www.flickr.com/photos/heiyo/5624202838/",
+      "description": "原站照片题名：肉饼蒸蛋！伯父做的！不过我也会做的！下礼拜看我的！。原页许可证与图片已核验，画面经人工查看，确认为对应菜品的成品参考。照片份量为两枚卧蛋，实际用量按本站原文。",
+      "changes": "仅缩放、压缩；已裁剪合餐中的目标菜；照片份量为两枚卧蛋，实际用量按本站原文。",
+      "title": "肉饼蒸蛋！伯父做的！不过我也会做的！下礼拜看我的！"
+    },
+    "crop": [
+      450,
+      380,
+      65,
+      0
+    ]
+  },
+  {
+    "name": "孜然牛肉",
+    "file": "/tmp/claude-501/flickr-food-photo-jiy1w_hb/photo.jpg",
+    "credit": {
+      "author": "Kent Wang",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "url": "https://www.flickr.com/photos/kentwang/3311807362/",
+      "description": "原站照片题名：Cumin beef。原页许可证与图片已核验，画面经人工查看，确认为对应菜品的成品参考。",
+      "changes": "仅缩放、压缩",
+      "title": "Cumin beef"
+    }
+  },
+  {
+    "name": "金针菇汤",
+    "file": "/tmp/claude-501/flickr-food-photo-0qk_676s/photo.jpg",
+    "credit": {
+      "author": "webmasterHCS",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "url": "https://www.flickr.com/photos/90256269@N02/8202700068/",
+      "description": "原站照片题名：enoki-egg-drop-soup。原页许可证与图片已核验，画面经人工查看，确认为对应菜品的成品参考。",
+      "changes": "仅缩放、压缩",
+      "title": "enoki-egg-drop-soup"
+    }
+  },
+  {
+    "name": "山药玉米排骨汤",
+    "file": "/tmp/claude-501/flickr-food-photo-iu0nqo0p/photo.jpg",
+    "credit": {
+      "author": "Alpha",
+      "license": "CC BY-NC 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-nc/2.0/",
+      "url": "https://www.flickr.com/photos/avlxyz/51743742766/",
+      "description": "原站照片题名：Mum's pork rib, mountain yam, corn soup。原页许可证与图片已核验，画面经人工查看，确认为对应菜品的成品参考。",
+      "changes": "仅缩放、压缩；仅限非商业使用",
+      "title": "Mum's pork rib, mountain yam, corn soup"
+    }
+  },
+  {
+    "name": "紫菜蛋花汤",
+    "file": "/tmp/claude-501/flickr-food-photo-rtwm0slg/photo.jpg",
+    "credit": {
+      "author": "Kake",
+      "license": "CC BY-NC-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/2.0/",
+      "url": "https://www.flickr.com/photos/kake_pugh/39769084754/",
+      "description": "原站照片题名：豆腐紫菜鸡蛋汤 (tofu seaweed egg drop soup) at Dumpling Monkey, Glasgow。原页许可证与图片已核验，画面经人工查看，确认为对应菜品的成品参考。照片版本另加豆腐，本站用量以原文为准。",
+      "changes": "仅缩放、压缩；照片版本另加豆腐，本站用量以原文为准。；仅限非商业使用",
+      "title": "豆腐紫菜鸡蛋汤 (tofu seaweed egg drop soup) at Dumpling Monkey, Glasgow"
+    }
+  },
+  {
+    "name": "豆角焖面",
+    "file": "/tmp/claude-501/flickr-food-photo-rajudyq7/photo.jpg",
+    "credit": {
+      "author": "Alpha",
+      "license": "CC BY-NC 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-nc/2.0/",
+      "url": "https://www.flickr.com/photos/avlxyz/53176616225/",
+      "description": "原站照片题名：Julia's chicken and green bean braised noodles for lunch。原页许可证与图片已核验，画面经人工查看，确认为对应菜品的成品参考。照片是鸡肉版豆角焖面，本站肉类用量按原文。",
+      "changes": "仅缩放、压缩；照片是鸡肉版豆角焖面，本站肉类用量按原文。；仅限非商业使用",
+      "title": "Julia's chicken and green bean braised noodles for lunch"
+    }
+  },
+  {
+    "name": "松仁玉米",
+    "file": "/tmp/claude-501/flickr-food-photo-w1heutha/photo.jpg",
+    "credit": {
+      "author": "Ray Yu",
+      "title": "聚龍美食廣場 - 松子炒玉米 RMB 18",
+      "license": "CC BY-NC-ND 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/2.0/",
+      "url": "https://www.flickr.com/photos/rayyu/190471033/",
+      "description": "原站题名明确为松子炒玉米；已看图，熟玉米粒和松仁清晰可见。原页许可已核。",
+      "changes": "按原站提供图片原样保存，未裁剪、未改作；仅非商业使用"
+    }
+  },
+  {
+    "name": "香干肉丝",
+    "file": "/tmp/claude-501/flickr-food-photo-8nj1mjmd/photo.jpg",
+    "credit": {
+      "author": "goccmm",
+      "title": "香干肉丝",
+      "license": "CC BY-NC-ND 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/2.0/",
+      "url": "https://www.flickr.com/photos/goccmm/6877740569/",
+      "description": "已核验原页许可、实际图片与菜品主体。照片版本另有芹菜，本站用量按原文。",
+      "changes": "按原站提供图片原样保存，未裁剪、未改作；照片版本另有芹菜，本站用量按原文。；仅非商业使用"
+    }
+  },
+  {
+    "name": "茄子炖土豆",
+    "file": "/tmp/claude-501/flickr-food-photo-t1o0bbly/photo.jpg",
+    "credit": {
+      "author": "李 季霖",
+      "title": "土豆炖茄子",
+      "license": "Public Domain Mark",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "url": "https://www.flickr.com/photos/201922333@N03/54513697578/",
+      "description": "已核验原页许可、实际图片与菜品主体。原图题名为土豆炖茄子，已看图，为茄子与土豆共炖的熟制成品。",
+      "changes": "仅缩放、压缩；已裁去原图黑边；原图题名为土豆炖茄子，已看图，为茄子与土豆共炖的熟制成品。"
+    },
+    "crop": [
+      280,
+      360,
+      178,
+      0
+    ]
+  },
+  {
+    "name": "番茄牛腩",
+    "file": "/tmp/claude-501/flickr-food-photo-f4o17dnl/photo.jpg",
+    "credit": {
+      "author": "Jenni Field",
+      "title": "Beef Brisket braised with green tomato chutney and onions",
+      "license": "CC BY-NC-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/2.0/",
+      "url": "https://www.flickr.com/photos/onlinepastrychef/5266131173/",
+      "description": "已核验原页许可、实际图片与菜品主体。照片为青番茄酱炖牛腩版本；本站按红番茄原文制作。",
+      "changes": "仅缩放、压缩；照片为青番茄酱炖牛腩版本；本站按红番茄原文制作。；仅非商业使用"
+    }
+  },
+  {
+    "name": "生汆丸子汤",
+    "file": "/tmp/claude-501/flickr-food-photo-2sfzoyub/photo.jpg",
+    "credit": {
+      "author": "shining49",
+      "title": "丸子汤",
+      "license": "CC BY-NC-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/2.0/",
+      "url": "https://www.flickr.com/photos/25379849@N04/4016306950/",
+      "description": "已核验原页许可、实际图片与菜品主体。照片为肉丸清汤成品参考，图中另有豆腐；肉种和具体用量请以本站原文为准。",
+      "changes": "仅缩放、压缩；照片为肉丸清汤成品参考，图中另有豆腐；肉种和具体用量请以本站原文为准。；仅非商业使用"
+    }
+  }
+]

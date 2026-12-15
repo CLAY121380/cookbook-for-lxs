@@ -23,6 +23,20 @@ export function currentChart(data, now = Date.now()) {
   return data;
 }
 
+export function dailyPicks(ranked, now = new Date()) {
+  if (!ranked.length) return [];
+  // 用本地公历日轮换，避免夏令时让相邻两天相差不足24小时。
+  const day = Math.floor(Date.UTC(now.getFullYear(), now.getMonth(), now.getDate()) / DAY);
+  const start = (day % ranked.length + ranked.length) % ranked.length;
+  return Array.from({length: Math.min(3, ranked.length)}, (_, i) => ranked[(start + i) % ranked.length]);
+}
+
+export function nextMidnightDelay(now = new Date()) {
+  const midnight = new Date(now);
+  midnight.setHours(24, 0, 0, 0);
+  return midnight.getTime() - now.getTime();
+}
+
 export function rankRecipes(recipes, stock, disliked, weather, chart) {
   return recipes.filter(r => !disliked.has(r.id)).map(recipe => {
     const have = recipe.main.filter(x => stock.has(x));

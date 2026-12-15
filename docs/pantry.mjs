@@ -168,4 +168,13 @@ export async function initPantry(root, onChange) {
   });
   root.replaceChildren(form, browser, status, warning, selected);
   filter(); render();
+  return {
+    get warning() { return model.warning; },
+    add(name) {
+      const error = model.add(name);
+      if (error) return error;
+      filter(); render(); writeStatus(`已添加${model.names.at(-1)}。`);
+      return '';
+    }
+  };
 }

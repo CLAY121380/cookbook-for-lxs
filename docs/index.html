@@ -80,7 +80,7 @@
     <section id="today" hidden>
         <div class="section-head intro">
             <div><h1>今天整点啥呢<span class="question">？</span></h1>
-                <p>从手边的食材，选一道想吃的家常菜。</p></div>
+                <p>每日 00:00 更新主推，按当前设备的本地时间轮换。</p></div>
             <div class="weather">
                 <svg aria-hidden="true">
                     <use href="#i-sun"/>
@@ -105,6 +105,11 @@
             <label class="dish-search"><svg aria-hidden="true"><use href="#i-search"/></svg>
                 <input id="dish-search" type="search" aria-label="搜索菜名或别名" placeholder="今天想吃什么？搜菜名，如番茄、排骨" autocomplete="off" maxlength="80" enterkeyhint="search">
             </label>
+            <div class="time-filter"><label for="time-limit">做饭时间</label><select id="time-limit"><option value="0">不限时间</option><option value="20">20 分钟内</option><option value="30">30 分钟内</option><option value="60">60 分钟内</option></select></div>
+            <p id="time-help" class="search-note">筛选同时用于推荐、换批、搜索和随机抽菜；总耗时未知的菜不进入限时结果。</p>
+            <p id="catalog-warning" class="feature-warning" role="status" hidden></p>
+            <p id="feature-warning" class="feature-warning" role="status" hidden></p>
+            <p id="feature-notice" class="search-note" role="status" hidden></p>
             <p id="dish-count" class="search-note" role="status"></p>
             <ul id="dish-matches" class="dish-list" hidden></ul>
             <button id="clear-search" class="text-button" type="button" hidden>清空搜索</button>
@@ -401,7 +406,8 @@
                 </div>
             </details>
         </div>
-        <details id="all-more" hidden><summary>浏览更多家常菜</summary><ul id="more-dishes" class="dish-list"></ul></details>
+        <section id="added-section" class="added-section" hidden><h3>我添加的菜 <span id="added-count"></span></h3><p class="search-note">另外追加，不替换本批六道；换批后仍保留。</p><div id="added-recipes" class="recipes"></div></section>
+        <details id="all-more" hidden><summary>浏览全部菜名</summary><ul id="more-dishes" class="dish-list"></ul></details>
     </section>
     <section id="pantry" class="kitchen-panel" hidden>
         <div class="section-head">
@@ -412,6 +418,15 @@
             </svg>
         </div>
         <div id="pantry-ui"></div>
+    </section>
+    <section id="shopping" class="kitchen-panel" hidden>
+        <div class="section-head"><div><h2>缺料购物单</h2><p>在菜谱里点「加入购物单」，汇总缺少的食材；买到后点「已买」加入库存。</p></div></div>
+        <p class="search-note">按原文必备食材去重，不合计重量；可选配料和用量请核对做法。库存不会自动扣减。</p>
+        <p id="shopping-notice" role="status" class="search-note"></p>
+        <p id="shopping-warning" role="status" class="feature-warning" hidden></p>
+        <ul id="shopping-dishes" class="shopping-dishes"></ul>
+        <p id="shopping-empty" role="status"></p>
+        <ul id="shopping-items" class="shopping-items"></ul>
     </section>
     <section id="wheel" class="wheel-section" hidden>
         <div class="wheel-copy"><h2>这顿，抽道菜</h2>
