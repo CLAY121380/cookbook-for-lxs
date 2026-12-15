@@ -1,0 +1,156 @@
+[
+  {
+    "name": "脆皮豆腐",
+    "found": true,
+    "fileTitle": "File:陶陶居之脆皮豆腐.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/%E9%99%B6%E9%99%B6%E5%B1%85%E4%B9%8B%E8%84%86%E7%9A%AE%E8%B1%86%E8%85%90.jpg/960px-%E9%99%B6%E9%99%B6%E5%B1%85%E4%B9%8B%E8%84%86%E7%9A%AE%E8%B1%86%E8%85%90.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:%E9%99%B6%E9%99%B6%E5%B1%85%E4%B9%8B%E8%84%86%E7%9A%AE%E8%B1%86%E8%85%90.jpg",
+    "author": "Liuxingy",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "evidence": "2026-12-14 核验。Commons 查询“脆皮豆腐”命中；imageinfo.extmetadata 的描述为“陶陶居之脆皮豆腐”，作者和许可均取自实际 API 返回。已打开原图页面并查看成品照片：白盘中为金黄酥皮豆腐块，另配蘸汁，非臭豆腐或食材照。所列缩略图实际 GET 返回 HTTP 200、image/jpeg，JPEG 实测 960×720 像素。"
+  },
+  {
+    "name": "家常日本豆腐",
+    "found": false,
+    "reason": "Commons 共尝试 3 次独立查询：家常日本豆腐；\"egg tofu\" filetype:bitmap；\"日本豆腐\" OR \"玉子豆腐\" filetype:bitmap。其中第 2 次返回 HTTP 429，未无限重试。查到 File:Fried Egg Tofu (53000846832).jpg，原图页面明确称“炸玉子豆腐”，已看图为炸豆腐圆片配少量汁和葱；另有 File:Egg Tofu (52576824613).jpg，页面明确称“玉子豆腐煮燒肉”，但本次未成功完成该候选看图。这些材料不足以确认目标“家常日本豆腐”，不将一般炸玉子豆腐或烧肉版本冒充目标菜。"
+  },
+  {
+    "name": "凉拌豆腐",
+    "found": false,
+    "reason": "Commons 已查询 3 次：凉拌豆腐；\"tofu salad\" filetype:bitmap；\"凉拌豆腐\" OR \"涼拌豆腐\" OR \"小葱拌豆腐\" filetype:bitmap。第 2 次主要命中缅甸 Shan tofu salad、饼卷内豆腐沙拉及未明确中式做法的豆腐沙拉，不能证明是目标中式凉拌豆腐；第 3 次无结果。未找到可确认菜品身份并完成看图的照片，不使用缅甸豆腐沙拉或日式冷奴替代。"
+  },
+  {
+    "name": "清炒花菜",
+    "found": true,
+    "fileTitle": "File:Stir-fried Cauliflower.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Stir-fried_Cauliflower.jpg/960px-Stir-fried_Cauliflower.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Stir-fried_Cauliflower.jpg",
+    "author": "Tbatb",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "evidence": "2026-12-14 核验。查询“清炒花菜”及“\"stir fried cauliflower\" filetype:bitmap”，第 2 次命中。实际 API 描述为“一盤炒白花椰菜。”，作者 Tbatb，许可 CC BY-SA 4.0。已查看原图页面照片：白盘中为清淡炒制的白花菜，配少量胡萝卜片，未见肉或浓重酱汁；不是生花菜、蛤蜊炒花菜或印度香料花菜。配菜有胡萝卜，非承诺与 HowToCook 食谱配料逐项一致。缩略图实际 GET HTTP 200、image/jpeg，实测 960×639 像素。"
+  },
+  {
+    "name": "素炒豆角",
+    "found": false,
+    "reason": "Commons 共尝试 3 次：素炒豆角；\"stir fried\" \"beans\" filetype:bitmap；\"炒豆角\" OR \"stir-fried green beans\" filetype:bitmap。第 1 次 HTTP 429。后两次命中杂菜、肉类拼盘及 File:Sichuan's Spicy Green Beans at Sichuan Restaurant, Acton, London (4466367167).jpg；该页面仅称炒四季豆，未明确无肉，且本次候选图片未成功加载完成看图。无法确认“素炒”，不使用四川辣四季豆或肉类拼盘冒充。"
+  },
+  {
+    "name": "白菜猪肉炖粉条",
+    "found": false,
+    "reason": "Commons 共尝试 3 次：白菜猪肉炖粉条；pork cabbage vermicelli filetype:bitmap；\"猪肉炖粉条\" OR \"豬肉炖粉條\" filetype:bitmap。第 1 次 HTTP 429；后两次无结果。未找到能同时确认白菜、猪肉、粉条及炖制成品身份的照片，不用其他炖菜替代。"
+  },
+  {
+    "name": "粉蒸肉",
+    "found": true,
+    "fileTitle": "File:粉蒸肉.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/%E7%B2%89%E8%92%B8%E8%82%89.jpg/960px-%E7%B2%89%E8%92%B8%E8%82%89.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:%E7%B2%89%E8%92%B8%E8%82%89.jpg",
+    "author": "Ruocaled",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "evidence": "2026-12-14 核验。查询“粉蒸肉”命中。实际 API 和原图页面描述为“Porc à la vapeur (粉蒸肉) dans un cuiseur en bambou”；已看图为竹蒸笼中覆有明显米粉颗粒的蒸猪肉成品。原图页面列 Ruocaled 为作者，并记录 FlickreviewR 于 2016-01-06 确认 Flickr 原图为 CC BY 2.0；并非将蒸饭或墨西哥玉米粽当作粉蒸肉。缩略图实际 GET HTTP 200、image/jpeg，实测 960×639 像素。"
+  },
+  {
+    "name": "黄瓜炒肉",
+    "found": false,
+    "reason": "Commons 已查询 3 次：黄瓜炒肉；pork cucumber filetype:bitmap；\"黄瓜炒肉\" OR \"黃瓜炒肉\" filetype:bitmap。英文查询命中佛跳墙、含黄瓜的多肉拼盘和猪排配黄瓜沙拉；精确中文查询无结果。未找到可确认黄瓜与猪肉共同炒制的成品照片，不用木须肉、沙拉或拼盘替代。"
+  },
+  {
+    "name": "蚂蚁上树",
+    "found": true,
+    "fileTitle": "File:Mayishangshu.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Mayishangshu.jpg/960px-Mayishangshu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Mayishangshu.jpg",
+    "author": "Takoradee",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "evidence": "2026-12-14 核验。查询“蚂蚁上树”命中；实际 API 描述明确为“Szechuan cuisine 螞蟻上樹(mayishangshu)”，Commons 分类含 Ma yi shang shu 和 Bean vermicelli dishes。已查看原图页面照片：白盘中是红褐色炒粉丝，肉末附着其上并配葱花，符合蚂蚁上树成品，不是字面意义的蚂蚁照片。作者及 CC BY-SA 3.0 来自实际 extmetadata。缩略图实际 GET HTTP 200、image/jpeg，实测 960×783 像素。"
+  },
+  {
+    "name": "蒜苔炒肉末",
+    "found": false,
+    "reason": "Commons 已查询 3 次：蒜苔炒肉末；garlic scapes pork filetype:bitmap；\"蒜苔\" OR \"蒜薹\" filetype:bitmap。精确菜名和英文组合没有成品照片；扩大到蒜苔后主要命中大蒜植株、蒜头与市场照片。未找到可确认蒜苔与肉末共同炒制的成品，不以蒜头食材照或韭菜花炒肉末替代。"
+  },
+  {
+    "name": "番茄牛腩",
+    "found": false,
+    "reason": "Commons 已查询 3 次：番茄牛腩；tomato beef stew filetype:bitmap；\"番茄牛腩\" OR \"蕃茄牛腩\" OR \"西红柿炖牛腩\" filetype:bitmap。英文结果主要为阿根廷肉末番茄意面、广告和配玉米糊的炖牛肉；精确中文查询无合格照片。未找到能确认是番茄炖牛腩、而非其他国家炖牛肉或意面的成品照片。"
+  },
+  {
+    "name": "孜然牛肉",
+    "found": false,
+    "reason": "Commons 共尝试 3 次：孜然牛肉；\"cumin beef\" filetype:bitmap；\"孜然牛肉\" OR \"cumin\" \"beef\" filetype:bitmap。第 1 次 HTTP 429；第 2 次只有 File:Cumin beef fried rice (1).jpg（孜然牛肉炒饭）；第 3 次命中英式香料炖牛肉、香肠及烧烤调料。炒饭或含孜然的其他牛肉菜不等于目标孜然牛肉，均不采用。"
+  },
+  {
+    "name": "水煮鱼",
+    "found": true,
+    "fileTitle": "File:Shuizhuyu soup, Zhaoqing.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Shuizhuyu_soup%2C_Zhaoqing.jpg/960px-Shuizhuyu_soup%2C_Zhaoqing.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Shuizhuyu_soup,_Zhaoqing.jpg",
+    "author": "Bjankuloski06",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "evidence": "2026-12-14 核验。查询“水煮鱼”命中。实际 API 及原图页面描述为“Shuizhuyu fish soup in a restaurant in Zhaoqing, Guangdong, China.”，分类为 Shui zhu yu。已看图：金属盆中为辣油汤汁与白色鱼片，可见辣椒及葱，是真实水煮鱼成品。原图页面 Source 为 Own work，作者 Bjankuloski06，并明示 CC BY-SA 4.0。缩略图实际 GET HTTP 200、image/jpeg，实测 960×540 像素。"
+  },
+  {
+    "name": "金针菇汤",
+    "found": false,
+    "reason": "Commons 已查询 3 次：金针菇汤；enoki soup filetype:bitmap；\"金针菇汤\" OR \"金針菇湯\" OR \"enokitake soup\" filetype:bitmap。英文结果为含金针菇的海鲜麻辣烫及三菇越南米粉汤；精确菜名无结果。仅包含金针菇不能证明是目标金针菇汤，不用麻辣烫、米粉汤或金针菇食材照替代。"
+  },
+  {
+    "name": "生汆丸子汤",
+    "found": false,
+    "reason": "Commons 已查询 3 次：生汆丸子汤；\"Chinese meatball soup\" filetype:bitmap；\"汆丸子\" OR \"丸子汤\" OR \"丸子湯\" filetype:bitmap，均无合格结果。未找到能确认生肉丸直接汆入汤中这一目标做法的成品照片；不把鱼丸汤、炸丸子汤或其他肉丸菜当作生汆丸子汤。"
+  },
+  {
+    "name": "茶叶蛋",
+    "found": true,
+    "fileTitle": "File:Tea flavored egg.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Tea_flavored_egg.jpg/500px-Tea_flavored_egg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Tea_flavored_egg.jpg",
+    "author": "Hiroooooo",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "evidence": "2026-12-14 核验。查询“茶叶蛋”命中。实际 API 描述为“2 tea eggs, one peeled one unpeeled”，分类含 Tea eggs；已看图为一枚带褐色碎裂壳的茶叶蛋和一枚剥壳后具有明显茶色裂纹的茶叶蛋，不是普通水煮蛋。作者 Hiroooooo 和 CC BY-SA 4.0 取自实际 extmetadata。实际请求发现 API 在 iiurlheight=960 或请求宽 640 时仍给出实测 960×1432 的 URL，故采用 API 实际返回的 500 像素版本；该 URL GET HTTP 200、image/jpeg，JPEG 实测 500×746，最长边小于 960。"
+  },
+  {
+    "name": "炒河粉",
+    "found": true,
+    "fileTitle": "File:Beefchowfoon.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Beefchowfoon.jpg/960px-Beefchowfoon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Beefchowfoon.jpg",
+    "author": "stu_spivack",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "evidence": "2026-12-14 核验。先查询“炒河粉”，排除主要命中的泰式 Pad see ew；再查询“\"chow fun\" filetype:bitmap”命中此图。原图页面中文描述明确为“乾炒牛河 / 干炒牛河”，英文为 Beef chow fun (Dry Fried Version)。已看图为炒制宽扁河粉、牛肉片与豆芽，属于目标泛称“炒河粉”的牛肉版本，而非其他种类面条。采用范围仅为牛肉版炒河粉，不声称与 HowToCook 配料完全相同。页面记录 Flickr 原图由 FlickreviewR 于 2007-06-16 确认 CC BY-SA 2.0，作者 stu_spivack。缩略图实际 GET HTTP 200、image/jpeg，实测 960×720 像素。"
+  },
+  {
+    "name": "豆角焖面",
+    "found": false,
+    "reason": "Commons 已查询 3 次：豆角焖面；\"braised noodles\" beans filetype:bitmap；\"豆角焖面\" OR \"豆角燜麵\" OR \"燜麵\" filetype:bitmap。前两次无合格结果；第 3 次只有 File:Haixian menmian.jpg，描述明确为福清海鲜焖面，不是豆角焖面。不以其他焖面或普通炒面替代。"
+  },
+  {
+    "name": "炸酱面",
+    "found": true,
+    "fileTitle": "File:Zhajiangmian in Handan.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Zhajiangmian_in_Handan.jpg/500px-Zhajiangmian_in_Handan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Zhajiangmian_in_Handan.jpg",
+    "author": "我乃野云鹤",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "evidence": "2026-12-14 核验。查询“炸酱面”命中；排除同批搜索中的韩式 Jajangmyeon，选择来源明确为中国邯郸的照片。实际 API 描述为“zhajiangmian in Handan.”，分类含 Zha jiang mian 和 Food in Handan。已查看原图页面成品照片：面碗中有深色炸酱、黄瓜丝及其他菜码，符合中式炸酱面。作者及 CC BY-SA 4.0 取自实际 extmetadata。请求宽 720、高限 960 的 API 虽标示 720×960，但所返回 960px URL 实测为 960×1280；故采用 API 返回的 500px 版本，实际 GET HTTP 200、image/jpeg，实测 500×667，最长边小于 960。"
+  },
+  {
+    "name": "皮蛋瘦肉粥",
+    "found": true,
+    "fileTitle": "File:Century egg porridge with pork by gigijin at Salvo Hotel Shanghai.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Century_egg_porridge_with_pork_by_gigijin_at_Salvo_Hotel_Shanghai.jpg/960px-Century_egg_porridge_with_pork_by_gigijin_at_Salvo_Hotel_Shanghai.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Century_egg_porridge_with_pork_by_gigijin_at_Salvo_Hotel_Shanghai.jpg",
+    "author": "gigijin from Salvo Hotel Shanghai",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "evidence": "2026-12-14 核验。查询“皮蛋瘦肉粥”命中；实际 API 描述明确为“Century Egg and Pork Congee (porridge with eggs and lean meat) served at the hotel restaurant”。Commons 分类为 Pork congee with preserved egg，且有 Flickr images reviewed by FlickreviewR 标记。已查看原图页面照片，确为白瓷碗中的米粥成品，上有肉松状配料；皮蛋和瘦肉身份由原图文字描述佐证，不声称仅凭外观能逐一辨认被遮住的材料。该照片是带肉松配料的版本。作者和 CC BY-SA 2.0 取自实际 extmetadata。缩略图实际 GET HTTP 200、image/jpeg，实测 960×720 像素。"
+  }
+]

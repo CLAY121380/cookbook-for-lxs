@@ -1,0 +1,478 @@
+{
+  "initialTargets": [
+    "凉拌豆腐",
+    "孜然牛肉",
+    "家常日本豆腐",
+    "山药玉米排骨汤",
+    "干锅花菜",
+    "手工水饺",
+    "松仁玉米",
+    "桂圆红枣粥",
+    "清蒸南瓜",
+    "生汆丸子汤",
+    "番茄牛腩",
+    "白菜猪肉炖粉条",
+    "白萝卜丝汤",
+    "素炒豆角",
+    "紫菜蛋花汤",
+    "红烧鸡翅",
+    "肉饼炖蛋",
+    "茄子炖土豆",
+    "葱烧鸡腿",
+    "葱煎豆腐",
+    "蒜苔炒肉末",
+    "蒜蓉西兰花",
+    "豆角焖面",
+    "酸辣土豆丝",
+    "金针菇日本豆腐煲",
+    "金针菇汤",
+    "韭菜炒蛋",
+    "香干肉丝",
+    "黄瓜炒肉",
+    "黄瓜皮蛋汤"
+  ],
+  "protected": {
+    "htc:白灼菜心": {
+      "recordHash": "efad06b1207b5e3ee40f1aac64420c2738faa9194fcfe53c4fa8c7a3d033519c",
+      "imageHash": "0804b87406411d2e0e80ee184cc4a4441119659da8aed12f6e8e7e8eb9d29975"
+    },
+    "htc:菠菜炒鸡蛋": {
+      "recordHash": "54b1a7693fbdab3ac29475853d29141f51eb2f2dc702a3c1893c9f6fc5c70358",
+      "imageHash": "3639de4c3efd641ab6f1c1a9ccaf99ec3072243f4c068606f7c7e18046ff36d7"
+    },
+    "htc:包菜鸡蛋炒粉丝": {
+      "recordHash": "1bdcd68cdfcb8527d7bf6db9b064a1fcd891c30f7a4eab115ab370a8a0fbbe4b",
+      "imageHash": "f08d14fedaea7dfbb05553be50b7bc6da776e1b31c0fd573850ce68cdaa7b3fc"
+    },
+    "htc:清炒青菜": {
+      "recordHash": "c24610d689dccbe3ee17b6e359e2e36c6d78601604533adb71ae413483d6358a",
+      "imageHash": "4f738894b65bbdc14451e877342a7ab8926ca89a1241bee4b837292043a911a3"
+    },
+    "htc:脆皮豆腐": {
+      "recordHash": "b52d842f111b32c4dc9c5b895a05b3578c00429773fbe696fd8a54db956c1a57",
+      "imageHash": "0a804a1ef43affb9f26e95778dc201ffad7dd975207cbfa98d2ae22df569d89a"
+    },
+    "htc:蚝油生菜": {
+      "recordHash": "c8b17788477875f869df27524d6b8732dd5ad229c56c1935b5e5df93157fce10",
+      "imageHash": "c237fc260fa2bfc2094daa10e19bd0a9fadddba83e512fd97e1dbfdbe35f7bd9"
+    },
+    "htc:红烧冬瓜": {
+      "recordHash": "3fefdfac8858fe85f1fe234db49a018f96043799e8374d0bd17d7f963beaf78f",
+      "imageHash": "f7eb2902afa2d657681d858e9cdd07c51b2a8d406acf575b6090b85199070135"
+    },
+    "htc:虎皮青椒": {
+      "recordHash": "9ae40273bedc57ac4675bb687fe42953ae9446db491dcb403b315889f5bd2436",
+      "imageHash": "095119290d7f953b46452ead44c738cb9c5707d7727a009599e1d916e4287be0"
+    },
+    "htc:榄菜肉末四季豆": {
+      "recordHash": "afe99cee0533c0ecf04da05a9d477639ff229644afe6c004f3ec3e20911fe981",
+      "imageHash": "b867a2e710e64b049e6d0ec983821b084f4a6b25e4594bac59a91e61ee0fb3bf"
+    },
+    "htc:凉拌金针菇": {
+      "recordHash": "36935f565db608fce3434ff9367bdd8d621143d8d43752139edf576ff0ef70e5",
+      "imageHash": "799aaa9c1dc862f9d2642e2f9b5ab8635308079eb4d65e55c98c03816c305bf2"
+    },
+    "htc:凉拌木耳": {
+      "recordHash": "cc15d64686c179bab8d96e78e1fca7daa77e9d0c4cdd7378b6179d9332910f83",
+      "imageHash": "bfbc3d15f0e4f57ea2b3eaa3602f152fc9270b8e51cda09064a84490ddc96a25"
+    },
+    "htc:凉拌莴笋": {
+      "recordHash": "55f283cf057b9bb66d8adc5d87ce76868c6198121167b8f6f94deadbbe693f75",
+      "imageHash": "33f40d2e212115d3d46366cd519dea37a363e54ed3dec22ddc73587b773f4d3f"
+    },
+    "htc:皮蛋豆腐": {
+      "recordHash": "1212150d0ba2a94193776e1db84919c56a585c2f8ba60c07094dec6d9677fc01",
+      "imageHash": "9e1df998fcfa9d94eab13ac54a62874ed11542e956d69101d16268fc8da3faa2"
+    },
+    "htc:清炒花菜": {
+      "recordHash": "4cd5f9f6163689377a2741b75840194ac6de07712c35cff1a07b8aea90656cd3",
+      "imageHash": "d8f218a5510e232b30d3c78dfcb6c2fd71e45470184591f4c558c3f7479bbfa4"
+    },
+    "htc:上汤娃娃菜": {
+      "recordHash": "dd59bd452c10d53f329d2bf08a5b34439d228dd5b9538b173ace188601f130d9",
+      "imageHash": "e3e2122cd76d3db78997566435274c0e1c4aa8fac3912b4b888e8267c6f96c57"
+    },
+    "htc:手撕包菜": {
+      "recordHash": "d0509605c01a24228126046ba77d68fe750042a6a7d943f1848a5fa98d9f37c0",
+      "imageHash": "37f7c1c9880153b3a4d5733c55203814c8fabcc93bc82acdfccbb450dd3bbd1b"
+    },
+    "htc:蒜蓉空心菜": {
+      "recordHash": "0cd1ebfc3de5c8319e54088e029948e0f6c1b55e096ac1b8317b9abace0b12dc",
+      "imageHash": "0718560f3d726c99fe136c4b313062f9a741207ea56df0379dd07bb613db38f2"
+    },
+    "htc:糖拌西红柿": {
+      "recordHash": "2ccce2f4e1dde1b597946555566512912714641c88468466c361c71751e8f40c",
+      "imageHash": "2b44e97983bb12bfeff14ebc7ca9c4f0fe945f8bf1d88c134d4ea1ca1b2f8b68"
+    },
+    "htc:西葫芦炒鸡蛋": {
+      "recordHash": "4ffe4de4ada4bf09d95c6034b7d1ae50e36f22ae8e45552443d49aa488ef1a70",
+      "imageHash": "ad77e0934f5592d64e357d138f58679c4e92cf5aa907baaa52620c6759b81492"
+    },
+    "htc:小炒藕丁": {
+      "recordHash": "ec3a84490aef5f22bdca11b54b702155fd1ce5d67a69b51df1fb343b5f0d099f",
+      "imageHash": "55b904affb22c52eaaafb50493222bc45f50ffb9221384e373cd7d5336cd9fc1"
+    },
+    "htc:洋葱炒鸡蛋": {
+      "recordHash": "488d41e6659c4c8a6663c74cf00915f9e293a68bc770b9237be4adb9e5724b21",
+      "imageHash": "83b6951ab77218784ee6ba898b01beca3997cdabc08b749dd5e818fd9c004c22"
+    },
+    "htc:豉汁蒸排骨": {
+      "recordHash": "fdfc02f18e5d0321b049745dd0f556e183e42165dad1a4c871267732c8245904",
+      "imageHash": "4f5c84a5ba4d41e14c4091a0a8dbab4cf34bdf2705376894251a6d158c560c86"
+    },
+    "htc:豆豉鲮鱼油麦菜": {
+      "recordHash": "2b9bbc39e1c322a3d903461acbbe712d05f430d3104c95dd83fa69801aa84a6a",
+      "imageHash": "3391847f2aa1b6ed390ab0ee53ca2f85ed6ef64cf46faaf2ba4f70c607fed910"
+    },
+    "htc:粉蒸肉": {
+      "recordHash": "6626220c0df014f6f349657566d106d617152c8f17713bb6ec0c390844e85629",
+      "imageHash": "7f88d434c02b9151fd39590396acc45d1d51657d5cd5977f4d6c7b6960f6a704"
+    },
+    "htc:咕噜肉": {
+      "recordHash": "18359635af37570845ee944d61b114124f73baf15bc1645b2ac1a14dc90107c9",
+      "imageHash": "4d6cfe5eff666a499f2729993b865c1bae6660498a117abfc5384439a64303e4"
+    },
+    "htc:萝卜炖牛腩": {
+      "recordHash": "a4a9c4d50d70501927b22b7626b98e5754f0aab6da4a7781aadab814491c4676",
+      "imageHash": "5f81095211422c6fff1088cca236cc1330671ba4a2d5b91a2170bfb6801e3729"
+    },
+    "htc:荷兰豆炒腊肠": {
+      "recordHash": "997b08723e27ff3d7c95f8b378e156a823a5931e28211c906ea95e5fbaeeaf4b",
+      "imageHash": "0b8091a3fbba4e25330fccefd896a5b5a7feffbe60f18d0bebb7e91a5da5be00"
+    },
+    "htc:黑椒牛柳": {
+      "recordHash": "1ba0b0d1434c2b8b5e6391d74bb6fdb1fe4fb85a7da780be7bb9e58435d1b55b",
+      "imageHash": "74ca83027454c83aa390d13401ff4c366b551bb063a84cc1104570c1a32f8fce"
+    },
+    "htc:红烧猪蹄": {
+      "recordHash": "623c438f53d4aee1b24e2ff141724328411334baa1c233a5cc874b12bbad206e",
+      "imageHash": "f069897c3b409993e7d5eae0599ebda08d2f550595fbeeb355b68fb1c83fde0f"
+    },
+    "htc:黄焖鸡": {
+      "recordHash": "9faaf02121ffa80dd869110cdff20ce244fa9fe86052cfd75ad62e215118211f",
+      "imageHash": "a84e7639eee941230f87692aa89d1572c782996766b6e49e2c6f0f23f2f41e1b"
+    },
+    "htc:回锅肉": {
+      "recordHash": "ebfc6cc49f45af9a86a192228a0f5a80a34b37efe7807e9fb8aa75a6c691e5fc",
+      "imageHash": "bf5f145aadecc085d5f258df2226bec53a5cacf309cd6b97c3d2c134a3ab01db"
+    },
+    "htc:酱牛肉": {
+      "recordHash": "7a9ce6d6e5c8fde1b40a148f661f4339d3580fcaa1b6de32bb14521e51ad459f",
+      "imageHash": "569dce1406a1f2d994e7d9aea4917bba4a2e988f75cde14c236f7d8ebfaa26e9"
+    },
+    "htc:茭白炒肉": {
+      "recordHash": "0e828eb4f6325cb1b80d44212792c245b187df61d870310674598766c3abb76c",
+      "imageHash": "9879cdd27a10433c7f7ebb519dc938b7b06b936b9ecf8eb2b9fa713c800969f9"
+    },
+    "htc:口水鸡": {
+      "recordHash": "08edd7cc768aa9743668a60b3da63af33fdc51343734489a68a070317c751f5d",
+      "imageHash": "020d49a9cc65c30953f7ea1f8ad6f278349be99cc83a7edc76275fbcb4eef130"
+    },
+    "htc:辣椒炒肉": {
+      "recordHash": "16879cd8f533cde2920bee95f07eb5351e62b877d160d169d77f728b709e2153",
+      "imageHash": "56b89a81c6744e7ecdfaf5a49d519dadc60b51987a976bf7f4a3f71aff9626bb"
+    },
+    "htc:锅包肉": {
+      "recordHash": "d20c0f5b2953079e62cd08fdc5c9b4edd944073ee854acff44a3ba8ce0f40c8f",
+      "imageHash": "c606a823d0667954b35e267b1e4e9d634df4117d4c3a9efd485f40803fd254d6"
+    },
+    "htc:凉拌鸡丝": {
+      "recordHash": "89067b4c7fe112e5e4c0e434311a41bf9fecba5d52a98cec292890dc945550e0",
+      "imageHash": "c7e8cd17b4aca9ec6fd475d5ba614c6f44713ea3e50423bd119e920debf17bff"
+    },
+    "htc:蚂蚁上树": {
+      "recordHash": "bf1afcd8b209fe8835d35a89ba4ed0e78e9371db07529366965bfa2962b5191a",
+      "imageHash": "ad11eaa36e7f6299c7a9ecf7c31440b9abf1b319bd0cd951942ede5566a4db38"
+    },
+    "htc:梅菜扣肉": {
+      "recordHash": "e8a0476830ab007e78c290d44588da4e63442b127dfde9718a3ad61d935c0d15",
+      "imageHash": "e3ad59f93389da164a0fdbb8f78925643ac2660e82f72bed81a09eacabf410dc"
+    },
+    "htc:啤酒鸭": {
+      "recordHash": "7a9ba29b291748a06cf2bc893e96cdcdc18ead55e52c0cd6492978f21553bdde",
+      "imageHash": "c2696cfa7ce4efb1c045ed2b731eed670f4feca83a015bb309035d0701962f06"
+    },
+    "htc:青椒酿肉": {
+      "recordHash": "ada4fe3f2d8552417d8b2f869364f18f259795f0af0de8b1762fa8a61a6dc180",
+      "imageHash": "4c9cd581dadefeeeb69cc86e2ce3d3114cdc85020afad183c21442346ca6a91e"
+    },
+    "htc:水煮牛肉": {
+      "recordHash": "a87ad7e9c70387a8dcfdadfbfad3c432155a1b983cbdd06f1651cd4761d04dc0",
+      "imageHash": "aa7009c182ff60822ca7765ac9cfad97cfd4f5bd9b670e4ce9ec0de0246a02b8"
+    },
+    "htc:水煮肉片": {
+      "recordHash": "4ee015ccc5cee58049966dfa59217b9236c51b1f6cd9ad60b172c5714e35ab94",
+      "imageHash": "abd0dab4c865bf438f61e41ac97708877b678563a136c2c2e961b52d013f981b"
+    },
+    "htc:糖醋里脊": {
+      "recordHash": "b5e06dd7600207a8f04bc5b25bd6778f1a72ef4f4ac6cb00b8a0875681458622",
+      "imageHash": "b440b6032461c73ea2557e4b4f11896e5ea5b351f18e1195864e31308da59555"
+    },
+    "htc:土豆炖排骨": {
+      "recordHash": "d7d1175b570965109a2eb52e019c95c84ea17501c0a07ccd19183a5733cdf577",
+      "imageHash": "b42b5e0b6e16866ad281344a2f46dcc247b2cd870d27cda359e11441260d7074"
+    },
+    "htc:香干芹菜炒肉": {
+      "recordHash": "21de31d3cef214fc7a743611b5030287ea6e95a1301e2b038cacf4eb4a3341c8",
+      "imageHash": "a122c3a49d2dc5dacce10711262a233180ac3a2ded76e2cee0860b23c0fd632d"
+    },
+    "htc:香菇滑鸡": {
+      "recordHash": "1ed5aab75f2b3d89b5628ded37b363adb63c22f7d42c3b128488a7fea48a4225",
+      "imageHash": "5d84ae7e7cefba0f8c8b9a8d2e8bf73b87b34cf889c6c7cbd12420541f21c242"
+    },
+    "htc:小炒黄牛肉": {
+      "recordHash": "71d20e318274a62f983b00942127030f855e131a36a475ebfcc3440cc8b23001",
+      "imageHash": "da984fa253aab4c819341c3fa6da2f49ac303b8b5f1e12a56c3c02c07da15925"
+    },
+    "htc:新疆大盘鸡": {
+      "recordHash": "420fb621cef114d45eaa263d69147acd9769a18cc55121fcd512c01a3b53534f",
+      "imageHash": "a709121ec499b3f09fc24e7b7b5c21b35724657e88ac458780332d097bf33767"
+    },
+    "htc:鱼香茄子": {
+      "recordHash": "656eb6e2751bbed2ec7e37515fb3ca61d427f85af56b75a34f30cf1c72a7fcaa",
+      "imageHash": "39032de47f0918e64e4334ede9c450d86aa7284a3b918d0d30bea5a17f2b69e9"
+    },
+    "htc:鱼香肉丝": {
+      "recordHash": "daceb8d277f59c5c6b2acb8b5f2512702e75721144a6d129e7b9799ccbb3eef8",
+      "imageHash": "738b9a08823b9aaa8ede9b98c4a7e46534cd8c289e54368b49eeb9c9aff4a146"
+    },
+    "htc:白灼虾": {
+      "recordHash": "078ae14120239e44cfd110060c994d0f5301da7a4ccfde11ae98144e8900edbb",
+      "imageHash": "95333f6dc71486bbd921a95fab2304fe47a6c1c94d93ca099730ff98b1006776"
+    },
+    "htc:鳊鱼炖豆腐": {
+      "recordHash": "6541bc5dfa6f4534c7ed79bdaca5d4707652b3a7833648300176094e719c124e",
+      "imageHash": "ece70cc98f12c33dd9e66fb0ffedd1e7b94ff9dccc3501addd027174ed2a885d"
+    },
+    "htc:红烧鱼": {
+      "recordHash": "26852cdfc138c32faaa3327d982e990e8795304f6e7135637bc12aea34140472",
+      "imageHash": "d571a622ee0e82120bc8b50f73d89aa63e5841ffb374f6ffa0087ecdd435cceb"
+    },
+    "htc:烤鱼": {
+      "recordHash": "a30f284aecf6f2016bc7956a2f28b5def35126cc0950519de707fb33698e7f60",
+      "imageHash": "8a5de1202b8d802706addcbac7459a7f373f66fdabd948686e0e4661d6836856"
+    },
+    "htc:清蒸鲈鱼": {
+      "recordHash": "7a6cf939b49d5f1b13c2fbd6ed871d7da2ba8272d1b6a535c9f926820691bfaa",
+      "imageHash": "4c37a04b1239ce97626fe368898ff9ec5ecfa20ac0fb94ccece50e550bd72709"
+    },
+    "htc:清蒸生蚝": {
+      "recordHash": "83f47666bfabe2a22d6172b6b8ef2fb432092427260bf777d131780d579cb7c7",
+      "imageHash": "fcf3003ff7572c32df31a2ef8348c0163685971bddc6fee68f776721f54c8c67"
+    },
+    "htc:水煮鱼": {
+      "recordHash": "9a3106a105a7e0a452240996705f05abcbd67c33fff54d1061be3a05720b008f",
+      "imageHash": "3825e1ac35e240d5fc8e71aa23af8a736743f097b4ad077803667ffd7657e53d"
+    },
+    "htc:蒜蓉虾": {
+      "recordHash": "c0cb21f4b2ec02e7c7a53eae0847f3ddf1f7f23f9f161cc24028d816cada504f",
+      "imageHash": "06d545341baacf395df3f07eb24cfd1f2681286e3422aaa038b5d22a69ec9198"
+    },
+    "htc:糖醋鲤鱼": {
+      "recordHash": "55447b26190882a9d618fbb4fb02a0665dd5634c8e5dab8a700857935e956e8a",
+      "imageHash": "f27e7bd12a4467c047813eafac25eb704b010f375bf388b518c2196f5e55cca0"
+    },
+    "htc:油焖大虾": {
+      "recordHash": "4aa474974670b3f2731154fa9cc3e75de14e42fe362ddbe7cb2a32afb03888a9",
+      "imageHash": "fcab1b3841f8e0c7ef5940c613d5dc32fb63d8ebfb33ba8c341789e587cae7a0"
+    },
+    "htc:番茄豆腐羹": {
+      "recordHash": "21402cd468f9f4b85437a1fd4e9565c27f3a24b66218dc16e22d5d2af9d616f7",
+      "imageHash": "9657a000763f67d20ce7ddf8f80c5d5cdc947f2a9782c25cbd07a72427110e2f"
+    },
+    "htc:苦瓜排骨汤": {
+      "recordHash": "ec3cff4f27372f03c73dc5efb4604e4d0aef51458b34d49df1854c4ee9dd6086",
+      "imageHash": "92d113179aa7173151b572958374f557dda8198415bcc5d967ee4267702d404d"
+    },
+    "htc:西红柿鸡蛋汤": {
+      "recordHash": "ceefc01e486e6b1c22300908f7b4f0501117576ea8872d2c17ab4594d79ee42a",
+      "imageHash": "5f77d408a5e1a4a43863ab3438a7d6def8432bf793e305f5dfeebea22a018249"
+    },
+    "htc:羊肉汤": {
+      "recordHash": "1c0d82fa9f90ab09f46457eb68e986c2e94d70ce532ca32c04226ff6e3afe71d",
+      "imageHash": "bd5febbb3a01b483103ecd10588407831d2966af70b7217e3c0f8db61b460dbc"
+    },
+    "htc:玉米排骨汤": {
+      "recordHash": "f21375e5fbd350a6a47890a50e39ef07f51476f6bf7134abc7702054e26587b7",
+      "imageHash": "f24f389efebb87c0b2809a8b134f199405f3d87a75dbeb0a83caf07a5c2563f3"
+    },
+    "htc:茶叶蛋": {
+      "recordHash": "66922877d36995798ade9ccb712a8e87bc000f91893ac43aaef26291a3111da7",
+      "imageHash": "b30a0c2787bf3787c6236b51b4bfd82300d0928c03752da71813b08cd7da7b28"
+    },
+    "htc:煎饺": {
+      "recordHash": "5389e2427d18256df1d7d5f056d228e7deab82637a7b6b664a8112f0556c812d",
+      "imageHash": "17e1d32212c76f35d5f0625c55a59beb9144cb5b601e74fba085411fa3619dc7"
+    },
+    "htc:炒河粉": {
+      "recordHash": "b57ae055cad01fe620c1939f3b7adb76c97c79e22aaceb89e9361ea147338032",
+      "imageHash": "5741f7a53a9a18d150bae7ff56bc02a61efab64cb5f225a34388a3d4442a0040"
+    },
+    "htc:炒年糕": {
+      "recordHash": "5bc1509a36ef16d5c517c3d32973ec8717ea66ab2c23035b3040244924e9a55d",
+      "imageHash": "f8e6e2f1a856c64925bbaff53cd1f11d844c587df4a291e6c50cbd0f5b2573fd"
+    },
+    "htc:蛋包饭": {
+      "recordHash": "818e2af16360d131f143e38b618a8d6c2f86f3d91e9cab4cdf6c4181be0ffc62",
+      "imageHash": "d1dea14e82faeb800a8d165c2dfde5a46aa5f086b663b33e598e2b6d596765a1"
+    },
+    "htc:韭菜盒子": {
+      "recordHash": "3ffb87b085398e733b8a780005095ce66b00d1c418fc6329239fda2af7eb9bf1",
+      "imageHash": "ed7f9a762922bcadb32faef99ec3210fcb09bbcb27568f6c634634d50ce5aa96"
+    },
+    "htc:烙饼": {
+      "recordHash": "5240da8afaa3035bcfc706cc5f6a35a37160b0a01b1b80aafdfb3894423f3cf8",
+      "imageHash": "9be1b87ddc634a8c8df47e1f3725a5a25e5426875943c11b4285dc484c4b4f3a"
+    },
+    "htc:油泼面": {
+      "recordHash": "3788a5c0025fcbc81cc08a3b1d483f06d3c76cfa193cc44fa47694e1f0aa580d",
+      "imageHash": "511fc1f8eaea66ef835ed08b3a18f9f8742ac8495f242e0b86f3ea36672bd0ba"
+    },
+    "htc:西红柿鸡蛋面": {
+      "recordHash": "2324ca2ab72fcfa52166d47e070c5ca797169c55f53437749e17c6487dc24dc1",
+      "imageHash": "6ce6012ab3f2d132c5ac4940d1bd888f8cdede91543917f2a08f0df606ad1334"
+    },
+    "htc:炸酱面": {
+      "recordHash": "89f3f5c5bd0217baaa8f7899b6fa2a08c7dd8eef1e979caac557deb39cd06a83",
+      "imageHash": "990819207a4592e92e2524b862bcab4c372da55a97f0b3c7cc450af897e84bb1"
+    },
+    "htc:鲜肉烧卖": {
+      "recordHash": "dfc36909e11ba8588f3cd070d80605cef576c247ad9d97fc7254d10239f45d14",
+      "imageHash": "74d9374a6735be8dea2f98aca3b0829bb5f093af45848aa0117daf71d3f185fd"
+    },
+    "htc:咸肉菜饭": {
+      "recordHash": "a5efe010bac512724511e781fa50e38f3f267d363daabb17c408235cab640db1",
+      "imageHash": "f5c47878adfa2de17850ea6f194b0ca46ae4e161c73ee4ec242a0a7ef2720d55"
+    },
+    "htc:台式卤肉饭": {
+      "recordHash": "0d6bf45674620b2b70db12b5024c900b736c68f03821c520a6e972c91bfa04b5",
+      "imageHash": "de918958125df6f9a743b73a79a52fc98abd7cc309039b3998b23d982dd34bc4"
+    },
+    "htc:皮蛋瘦肉粥": {
+      "recordHash": "4a8da2ba77b1789f5f26ba6b50bc3514f7f5a73dd412539e4e7d420d8967f840",
+      "imageHash": "1c36b0c61e71ddd43b3ceb8671fd5a1fcb5403c32ed145102325d2195d7014e0"
+    },
+    "htc:小米粥": {
+      "recordHash": "52f9ec062acdf76719b22bc89faf83a13e4f9a306b7fb592bcdb533f7850764f",
+      "imageHash": "5a4b959c4e75f93fc756ac699a3ddece1c0736478c72085cb0b849050242c29f"
+    },
+    "htc:腊八粥": {
+      "recordHash": "41c9ea378ae75feea2af216f909401859ed6bbe900a4ce4ac7840ffb7eac235f",
+      "imageHash": "a150b9894e29fd82e4078ffe5aab85c0357e334707cebfcae7087f3b4002ac4b"
+    }
+  },
+  "contentHashes": {
+    "htc:白灼菜心": "f46cb77b25b406663afdc41d73326c2dbc949685bfe6a95719b6b2287db12a31",
+    "htc:菠菜炒鸡蛋": "589945364f67d37af0ebd1638e7a1bfe6ed4b837a6f6c334df5b3318a7a7266e",
+    "htc:包菜鸡蛋炒粉丝": "33b1eee46eb3e642ed2f0d2e6e2f80acaca85cbbc5d4ab5ab36d597141b6534c",
+    "htc:清炒青菜": "08f642cc60c5aa83ffec34b9566bf9b61d2753fcf90b367da230b1036f7d48c3",
+    "htc:葱煎豆腐": "8ef175a9b0eb508b5221201b00994dcc87cfcf4ac98736016311fcf19a770431",
+    "htc:脆皮豆腐": "054fe7c81ee94c710aed7c084eff9e0ecf4cdcbec02bb924dfa6502fe2f7ed8d",
+    "htc:干锅花菜": "70972309661ee91e66fb9a62e27bd745633eff8b5ade5729d6b9351debfa5a5d",
+    "htc:蚝油生菜": "5e743fd6f0d2113e32741d6a2424401768b82ee674d712f80f9ad8557cb1a1c1",
+    "htc:红烧冬瓜": "f33a610fb8171a47e29f2676fe99d83bb4215f814400ef6f6aa04fdc76825646",
+    "htc:虎皮青椒": "37c46fc1d74588044c21198e23d55767a67fadce2fa3f350cf9b5157a19f5cdc",
+    "htc:茄子炖土豆": "da8eecce7f3e043b4e3f7c87419791363080ad6a219ad3a4e645fd3952c3adf2",
+    "htc:家常日本豆腐": "33662995e16e34602ded25ce6ff8944ee6faeb22ff151c43fc59be7d8216089c",
+    "htc:金针菇日本豆腐煲": "e6fba449e0d87793df65d9353db1236ec214001e55e2613bdb406af23a9f3ca4",
+    "htc:韭菜炒蛋": "bdd844760c79107af31d37362de47ae892634cadd992b33df3186a513c8fd445",
+    "htc:榄菜肉末四季豆": "7f5aeea4cc7235e67cf059cc5871ec4162378f41fa81c7af04017ee552d0de3e",
+    "htc:凉拌豆腐": "c304d1da9f3729c6af05151fc71c8b5f6cfae090794b8689a84f9382ff69ae40",
+    "htc:凉拌金针菇": "5510aa4213943b40233cc4c3482621a0f51794e3166e20abd08e71a581f9677a",
+    "htc:凉拌木耳": "93e59dce156640969ec73e4f46f92c0fe2e2c1130a1f124dcbdac370d0ff7407",
+    "htc:凉拌莴笋": "de0f2d06911f27c7f7a8fb63f9843e91ecdd6a949bd18771439bbfa00158a54c",
+    "htc:皮蛋豆腐": "79d7815689c631708f54a5fe4d85a0c607e1b8dfd71793dd1b4ec5fc59dbf640",
+    "htc:清炒花菜": "5eabe7143d432dfec68e90be5a536fb971b495ed56eacf8c39d137ce762c61a6",
+    "htc:清蒸南瓜": "9f6700e676f4c767cca09fe8c025776bfa0433d6545dff7c3c4a23ba8b1de815",
+    "htc:上汤娃娃菜": "62688aade55f07efe0c3c1ee8fb67f088db93d871d815bd634f8da17d11840c5",
+    "htc:手撕包菜": "2cf399da0c44633e27c31fa0d111082c3d0a1a89ac8cbe98594caaefc72af9c0",
+    "htc:松仁玉米": "1006fdb0867e71631552d25cd2be06179d7736755b8c57ce513674707442d406",
+    "htc:素炒豆角": "0cef91c90fc364105e084fd65380b54fe8d3e1cf7fe8ea084ccd07eedf8436af",
+    "htc:酸辣土豆丝": "bd5eb9a796a32efbbdc052b02946dd899812041404bb9bfa2f599f211c2fa4df",
+    "htc:蒜蓉空心菜": "95094b29ea63568d84c2cf363edac1688243d388cdd55ba605c76a6512559188",
+    "htc:蒜蓉西兰花": "7d62b1a5fd8c8717876110c2d7084e56b001bccf18d7e6f6024486bb00c6d2db",
+    "htc:糖拌西红柿": "7c06fe7c7105f90584885921a4914a7c1b0287435ed89522a5233a3b03e5506c",
+    "htc:西葫芦炒鸡蛋": "0c3d6e769dca9dd219e10f52c1b1792d20b0ba76e9725038f316e62b880fa7ba",
+    "htc:小炒藕丁": "f81027bfb134590c835d5a40d84a50ce931199973f2a856bc4a3027657696501",
+    "htc:洋葱炒鸡蛋": "353ac2db511c1cc090f181bb24f0fc3fd823cd6f9f48b987d3a4328c429da636",
+    "htc:白菜猪肉炖粉条": "e617264b96957d7265808c7c4161d2c27a9e182e836f22514666429e0af798b8",
+    "htc:豉汁蒸排骨": "49a237404acb02bd569855cffa82c2d4400ba425de4575b6770852767d2fc444",
+    "htc:葱烧鸡腿": "aea2a1b35ea54873cf612244602c34be39648790e9fb139417b716ef4caf6a83",
+    "htc:豆豉鲮鱼油麦菜": "283b6158f442e989e0e4cad41bc401046c7a758b99ddd933e952c868671d623a",
+    "htc:粉蒸肉": "474edbac009b2db75ba7f73b8ca26436dadd3a886419fcbb58cdc876693a6e5f",
+    "htc:咕噜肉": "0e730cb12a51cde10cca1967dad0b024fc2228521050999cfb087dee46f11123",
+    "htc:萝卜炖牛腩": "cbb1f26472c618abc92b677eb5ac1409316e49ac0b7ce059a859917ebd32e35d",
+    "htc:荷兰豆炒腊肠": "7f2bc600a2e88118a281332d4e234f0f09f9e1114ec3d217a6d517728f428397",
+    "htc:黑椒牛柳": "cf120bdb238ec1bc477e97e28f8b1ffdfc9e3e7864b8225ce16aa4fc633bc5dc",
+    "htc:红烧鸡翅": "7c58ec9f23efa5160c3c53eda2d5355315315698e5161f9d5d2bd50d98322e65",
+    "htc:红烧猪蹄": "fd8af1d9addcbc63efc6bd22ae49cb05003ea1f9d1c3f0ce98c38c7ffca7b748",
+    "htc:黄瓜炒肉": "d51fb854ee65537068c310960ddf0f0aec0b30cd543299fe7932a305416e8b22",
+    "htc:黄焖鸡": "a6d58416d235d8e78907bca9362d95d20cf79df6539f46b58cf67024cef9eb42",
+    "htc:回锅肉": "a7ac44ddac223c974e8e0a270247f67a2bc5e8e33491303ce287fd41e2acc42e",
+    "htc:酱牛肉": "0e2226c57b75ff1d4c4ddad5f0b5dd1db1ebfeada0bb32338fccd7cf7c08faad",
+    "htc:茭白炒肉": "114134513714161056c0f7b42342ebed74c06a9cf7d05e8a01cad84550d52aba",
+    "htc:口水鸡": "b755f068abe0229e5e7a20a78b5a2353d1d7b2364787ba3e7edb15a592a35324",
+    "htc:辣椒炒肉": "472ccf874e78c2f3315f2270300fbcaf06b1782c65e1880e3061baf8a6b838f3",
+    "htc:锅包肉": "b24f4bebbeba059eeffe347046c2a6a39b71902ed59766f5ed0e95159f61f071",
+    "htc:凉拌鸡丝": "5f251a2ffba3117e2446909aacf9e7777914c6fa184d9dc9d6b9e3f8f7d70270",
+    "htc:蚂蚁上树": "a48388582f65d38185b7466273cce4666621cc0bcde09cce1d886c7c40b5987a",
+    "htc:梅菜扣肉": "fb389ff760dc30c6b7aacb0adf853dd459c99e1afa8366c68b2a1872fed3b643",
+    "htc:啤酒鸭": "8ebbc999fb025b9314442f26e5e8f214b4656a38ee59bf0bc6c0a6c7a0207685",
+    "htc:青椒酿肉": "3361515a25433e78ae59c8b2862c50d3604a9ee6132e6638b1f970d28c3cd5fc",
+    "htc:肉饼炖蛋": "73bb3a53acaf22eb7ad2e4ae29d4116bd39a35ccaff8d4cb2e00ee5894dc77b1",
+    "htc:水煮牛肉": "aba84a3393107a268cfcddd6aef88ff893e1f2acd3e5557baf11f3a08f6a79a8",
+    "htc:水煮肉片": "a3d7b8b65787e0c23f9a05384f5761b359939fce26a727a080d196ed5ae0f5c7",
+    "htc:蒜苔炒肉末": "bbecb4f5ed6be261d2f67dab75be3805f76667857e6adb16a959e7afab572c06",
+    "htc:糖醋里脊": "510e6ee2daea2ebb8b89062f805d5a0384ed956243006c6d1518d4d9befead38",
+    "htc:土豆炖排骨": "9251a0e74d2ce7ab196262fca5f120a142e23f63b2e0ae5a4bd848214daea0be",
+    "htc:番茄牛腩": "6e0731258612e8c8a4b100f62fefe8ead7555e512f408fa1781debb7340d01f7",
+    "htc:香干芹菜炒肉": "870c226c402bce8fb3b98340c266cd76f89ab480f559c5baf90c7ef1334b1262",
+    "htc:香干肉丝": "3e06b1dab73e7ccfa46073387bf0b03529de0e4f1f9e3e7147846db9d0a2eaf7",
+    "htc:香菇滑鸡": "2f2e95f4b1d78a0bc0b1970374f22c8d44d0e0f0126f018215f40bbdfb3c5211",
+    "htc:小炒黄牛肉": "0b55d9515573be14abf8f578e5110a1b36ab73609ef1b27ada3fb16a3544d7a1",
+    "htc:新疆大盘鸡": "badb13f76794e37502a8235d6c577b0e294e2787cdff563b6c5fc75914ea83a4",
+    "htc:鱼香茄子": "5bccf3dcfefcbda323f744954b475fc9f61d817b9326317390dd932862c6305e",
+    "htc:鱼香肉丝": "716f2663e4b7790af9f7d610155e8b63edbc809b7c8dc3fb75dcfe0d947aee00",
+    "htc:孜然牛肉": "3cf9cc00f9eb4f062f9d3b7a21208ab25e0ebb6a181d5cd130fc68550c3c78c5",
+    "htc:白灼虾": "437e4b977ce1512c5b86008b59b9b778ae2e5a62aa78d5ba02b1a72b1ce1d3aa",
+    "htc:鳊鱼炖豆腐": "eb227c8bc2d4ed2b60786041f3a74f25f07504343d80b20a19041e2c22929fd4",
+    "htc:红烧鱼": "796db5254e7e03d08a3891cff9a2bddddf4d556b56ef0654767a5eea420d8cca",
+    "htc:烤鱼": "1ee7b6e9a670505ae19b6b5af8aac16135a1ad6778548522bfccedf7a78ed967",
+    "htc:清蒸鲈鱼": "a93fad2ef3245266720675df7e3bdfcef8c9439e873fd3a00b61879cdd873212",
+    "htc:清蒸生蚝": "4fe9b34e5e9235810aac9d19ed30be7f83c16085a203cb43edec4502b2b64a72",
+    "htc:水煮鱼": "70e41e800c2ebf5330754d0b509b9fd0851f7b9138d947cc9dfcf5059e78a30a",
+    "htc:蒜蓉虾": "f794d3d336eef32ff4e2464f298183b487514d3c777b8eed3376d4e3c2373f47",
+    "htc:糖醋鲤鱼": "7ba9a5c78a35d6a824c70dee721bd624fc78cc9505fc2704ac88c715d38e0c03",
+    "htc:油焖大虾": "4655b1dafecb0751d4073c19f27d5ecd99fe1dc996f72f27e83be925308828a0",
+    "htc:番茄豆腐羹": "b18ba7ad88a7e3e5b0d85447174d246bd79066b58eeffcc516fe33def019923f",
+    "htc:白萝卜丝汤": "4b316619a4c55988558f6c2651f7025f3d27095f59acd528936dc51de5976ce5",
+    "htc:黄瓜皮蛋汤": "1c6808c0bd279aa453c78fd9c259d5fec116a619d8b0e4308d6fccadd86802f8",
+    "htc:金针菇汤": "97aa18427288c44a99538fa94f4fa6d1d8ae50e6f04dc9c1b719477035ec2d10",
+    "htc:苦瓜排骨汤": "6b0129bfab0d61c2d4d4e19315b6ec3dd3605f23511f3b00027aa5d7d0aa62e3",
+    "htc:山药玉米排骨汤": "3f4d29c10ac4aeaf65dc0d37fa16dfdbc5389ae3e2f152ce140a409afb460294",
+    "htc:生汆丸子汤": "23134328fd7be00bee3416c0d1184995b6a7f85b1b3018c125a495e75a82072f",
+    "htc:西红柿鸡蛋汤": "5a04b535e5f4e38081a2d2957ee8d1f9771d94dba44cd0909f5a2683ab869137",
+    "htc:羊肉汤": "7b2cd136e0b5809b40ad57b09f8174ce70c72d39b757f3614919a0880b879e29",
+    "htc:玉米排骨汤": "c48ec1073aa7692e827c13293b12945ae065a181ba3934029e051687c29197aa",
+    "htc:紫菜蛋花汤": "b212be7a38aa8d9d0eccaa594ddb0d28760a5b6da37d889e348c2cdb8cf13159",
+    "htc:茶叶蛋": "a8e99b5c434a6d2cb529bf494b8c764bfa4602a968b2f719323757d6a924c466",
+    "htc:桂圆红枣粥": "0fa2ffabb61b9b7d2f7c9628e8e077f83969e47ecbfef61768b30c5584836ca8",
+    "htc:煎饺": "5ce4ad2ac1b3cf433cd87af618f60ffbda48514d89f1ac741367bcc2e8b342bf",
+    "htc:炒河粉": "004919c1dfe53c6f01939e43e0769436daf64ab6159ff5c53830520033bd844e",
+    "htc:炒年糕": "4542824d33b5838c5fb03509d0de83d121d9d9a7537717b273a7d6029cbac114",
+    "htc:蛋包饭": "243b99190005b757964da126f466baf071c965c042b18bd4b5c5df4e1fc8c2e2",
+    "htc:豆角焖面": "1182d28d36e5bf3f076389b72466543333317f6f08ced18dde7ff16fc6a9e372",
+    "htc:韭菜盒子": "83a31b30efb012f1e143195138e161e56fbcdab4aaf0b2d9c290dc9df4a2ec4e",
+    "htc:烙饼": "d36acd8bc509db3cd4cf0d83256885c4c20f784cdeba0d12d28bdd34cb42c3d2",
+    "htc:油泼面": "2fc01f5ac62c26553ef79c58e41c8a4a4eaf76d25a29961d20376185d79a3e1d",
+    "htc:手工水饺": "785b213fe693eae232c74fa8779f9655e32e078238fbcfc7e275c82239942cee",
+    "htc:西红柿鸡蛋面": "c45c77361c68739e56c44db9443b95287f8937e56c86db6c131110e58a0ec88d",
+    "htc:炸酱面": "d5a5c72b0c1cbff3a8a0182f1768959d5986ddb008afbbce8945ac23632725a2",
+    "htc:鲜肉烧卖": "d441b6315ebcc970b1f8f2f80243f990bd2cd48e70ea2d3f209f6c61eef0244a",
+    "htc:咸肉菜饭": "e5a220bd8aea3113a69764ac7f3905085927371c46852cf7dcdac789b20da199",
+    "htc:台式卤肉饭": "175025ad3a065ec3c96a3f50886830e20a243f91039eb5c716a88b2f5e4e6bc7",
+    "htc:皮蛋瘦肉粥": "ed4958d2294c97396de4a860cbab020e3326d031064f542920df7bbc178c2cb5",
+    "htc:小米粥": "6d8f14bca73684700507f6326cc5d34003491347262ec19fb044a05cedbb412e",
+    "htc:腊八粥": "4d3effcc64e7cd0cd2d9d410e143ba1cdeed350fa54c878c1ce5a692cd9e4425"
+  }
+}

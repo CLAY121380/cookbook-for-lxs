@@ -1,5 +1,11 @@
 const normalize = word => word.normalize('NFKC').toLowerCase().replaceAll('西红柿','番茄').replaceAll('马铃薯','土豆').trim();
 
+export function withinTime(recipe, limit = 0) {
+  if (!limit) return true;
+  const minutes = Number(recipe.minutes);
+  return Number.isFinite(minutes) && minutes > 0 && minutes <= limit;
+}
+
 export function searchDishes(dishes, query) {
   const words = normalize(query).split(/\s+/u), joined = words.join('');
   if (!joined) return [];

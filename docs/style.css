@@ -1,3 +1,26 @@
+.time-filter { display:flex; align-items:center; gap:12px; margin-top:12px; }
+.time-filter select { min-height:44px; padding:6px 12px; border:1px solid var(--line); border-radius:9px; background:white; }
+.feature-warning { color:#774600; background:#fff4da; padding:10px 12px; border-radius:8px; margin-block:8px; }
+.recipe-actions { display:flex; flex-wrap:wrap; align-items:center; gap:8px; padding:8px 14px!important; border-top:1px solid var(--line); }
+.recipe-actions button { min-height:44px; padding:6px 10px; }
+.added-section { margin-top:28px; }
+.added-section>.recipes { margin-top:14px; }
+.photo-missing { display:flex; align-items:center; justify-content:center; min-height:100px; padding:12px; color:var(--muted); background:#f1f5f3; }
+.cooking-progress { margin-block:12px; padding:10px; background:#edf4f0; border-radius:9px; }
+.cooking-progress button { min-height:44px; padding:6px 10px; margin-top:6px; }
+.recipe ol>li { padding:6px; border:2px solid transparent; border-radius:6px; }
+.recipe ol>li>label { display:flex; align-items:flex-start; gap:10px; cursor:pointer; min-height:44px; }
+.recipe ol input { flex:none; width:22px; height:22px; margin-top:3px; accent-color:var(--blue); }
+.recipe ol .step-current { border-color:var(--blue); background:#f0f5f8; }
+.recipe ol .step-done>label>span { text-decoration:line-through; color:var(--muted); }
+#dish-matches>li,#more-dishes>li { display:flex; gap:8px; align-items:center; min-width:0; }
+.dish-list li>a { flex:1; min-width:0; flex-wrap:wrap; }
+.add-dish { flex:none; min-height:44px; padding:6px 10px; }
+.shopping-dishes,.shopping-items { padding:0; list-style:none; }
+.shopping-dishes>li,.shopping-items>li { display:flex; justify-content:space-between; align-items:center; gap:12px; padding-block:10px; border-bottom:1px solid var(--line); }
+.shopping-items button { flex:none; min-height:44px; padding:6px 14px; }
+.shopping-items small { display:block; color:var(--muted); overflow-wrap:anywhere; }
+.recipe h4 { margin-block:12px 6px; }
 .batch-button { flex:none; min-height:44px; white-space:nowrap; }
 .batch-button:disabled { opacity:.55; }
 :root {
