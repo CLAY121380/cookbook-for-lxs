@@ -1,0 +1,78 @@
+[
+  {
+    "proposal": {
+      "id": "htc:酸梅汤（半成品加工）",
+      "name": "酸梅汤（半成品加工）",
+      "image": "images/catalog/htc-3fb7621abd-photo-51122f37ab.jpg",
+      "imageCredit": {
+        "author": "用心阁/Yongxinge",
+        "url": "https://commons.wikimedia.org/wiki/File:Sour_plum_drink.jpg",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "title": "Sour plum drink.jpg",
+        "changes": "转载 Commons 官方缩略图，未主动裁剪；与站内做法不同的份量或配料以文字为准，非本次配方实拍"
+      }
+    },
+    "result": {
+      "name": "酸梅汤（半成品加工）",
+      "installed": true
+    }
+  },
+  {
+    "proposal": {
+      "id": "htc:利提巧卡",
+      "name": "利提巧卡",
+      "image": "images/catalog/htc-33c351a379-photo-bb9edaa6d2.jpg",
+      "imageCredit": {
+        "author": "Neha Sonal",
+        "url": "https://commons.wikimedia.org/wiki/File:Fried_Litti_with_Baigan_Bharta.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "title": "Fried Litti with Baigan Bharta.jpg",
+        "changes": "转载 Commons 官方缩略图，未主动裁剪；与站内做法不同的份量或配料以文字为准，非本次配方实拍；原图为炸制 Litti 配茄子泥，本页为烤制版本"
+      }
+    },
+    "result": {
+      "name": "利提巧卡",
+      "installed": true
+    }
+  },
+  {
+    "proposal": {
+      "id": "htc:糖醋汁",
+      "name": "糖醋汁",
+      "image": "images/catalog/htc-b1d09dbd46-photo-da3fdbb0cb.jpg",
+      "imageCredit": {
+        "author": "Miansari66",
+        "url": "https://commons.wikimedia.org/wiki/File:Chinese_Sweet_and_Sour_Sauce.JPG",
+        "license": "CC0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "title": "Chinese Sweet and Sour Sauce.JPG",
+        "changes": "转载 Commons 官方缩略图，未主动裁剪；与站内做法不同的份量或配料以文字为准，非本次配方实拍"
+      }
+    },
+    "result": {
+      "name": "糖醋汁",
+      "installed": true
+    }
+  },
+  {
+    "proposal": {
+      "id": "htc:鸡蛋花",
+      "name": "鸡蛋花",
+      "image": "images/catalog/htc-c6bc911a28-photo-2c75fcb1ee.jpg",
+      "imageCredit": {
+        "author": "Stu Spivack",
+        "url": "https://commons.wikimedia.org/wiki/File:Egg_drop_soup_(cropped).jpg",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "title": "Egg drop soup (cropped).jpg",
+        "changes": "转载 Commons 官方缩略图，未主动裁剪；与站内做法不同的份量或配料以文字为准，非本次配方实拍"
+      }
+    },
+    "result": {
+      "name": "鸡蛋花",
+      "installed": true
+    }
+  }
+]

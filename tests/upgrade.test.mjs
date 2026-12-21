@@ -8,9 +8,9 @@ import {nextBatch} from '../docs/batch.mjs';
 import {extraDishes} from '../docs/dishes.mjs';
 
 const records = JSON.parse(await readFile(new URL('../docs/recipes.json',import.meta.url),'utf8'));
-test('112道原文有完整用料、做法和可追溯来源，照片缺口明确而不伪造', async () => {
-  assert.equal(records.length,112); assert.equal(new Set(records.map(r=>r.id)).size,112);
-  assert.equal(new Set(records.map(r=>r.anchor)).size,112);
+test('362道JSON原文有完整用料、做法和可追溯来源，照片缺口明确而不伪造', async () => {
+  assert.equal(records.length,362); assert.equal(new Set(records.map(r=>r.id)).size,362);
+  assert.equal(new Set(records.map(r=>r.anchor)).size,362);
   for (const r of records) {
     assert.ok(extraDishes.some(d=>d.id===r.id)); assert.match(r.anchor,/^[\w-]+$/);
     assert.ok(r.ingredients.length && r.main.length); assert.equal(new Set(r.ingredients).size,r.ingredients.length);

@@ -1,0 +1,46 @@
+[
+  {
+    "id": "htc:酸梅汤（半成品加工）",
+    "name": "酸梅汤（半成品加工）",
+    "url": "https://commons.wikimedia.org/wiki/File:Sour_plum_drink.jpg",
+    "author": "用心阁/Yongxinge",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "checkedAt": "2026-12-18",
+    "reason": "已核公开许可候选；原图下载返回 HTTP 429，尚待下载及画面核验",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Sour_plum_drink.jpg/960px-Sour_plum_drink.jpg"
+  },
+  {
+    "id": "htc:利提巧卡",
+    "name": "利提巧卡",
+    "url": "https://commons.wikimedia.org/wiki/File:Fried_Litti_with_Baigan_Bharta.jpg",
+    "author": "Neha Sonal",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "checkedAt": "2026-12-18",
+    "reason": "已核公开许可候选；原图下载返回 HTTP 429，尚待下载及画面核验",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Fried_Litti_with_Baigan_Bharta.jpg/960px-Fried_Litti_with_Baigan_Bharta.jpg"
+  },
+  {
+    "id": "htc:糖醋汁",
+    "name": "糖醋汁",
+    "url": "https://commons.wikimedia.org/wiki/File:Chinese_Sweet_and_Sour_Sauce.JPG",
+    "author": "Miansari66",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "checkedAt": "2026-12-18",
+    "reason": "已核公开许可候选；原图下载返回 HTTP 429，尚待下载及画面核验",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Chinese_Sweet_and_Sour_Sauce.JPG/960px-Chinese_Sweet_and_Sour_Sauce.JPG"
+  },
+  {
+    "id": "htc:鸡蛋花",
+    "name": "鸡蛋花",
+    "url": "https://commons.wikimedia.org/wiki/File:Egg_drop_soup_(cropped).jpg",
+    "author": "Stu Spivack",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "checkedAt": "2026-12-18",
+    "reason": "已核公开许可候选；原图下载返回 HTTP 429，尚待下载及画面核验",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Egg_drop_soup_%28cropped%29.jpg/960px-Egg_drop_soup_%28cropped%29.jpg"
+  }
+]

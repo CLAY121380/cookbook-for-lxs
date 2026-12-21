@@ -1,0 +1,1650 @@
+[
+  {
+    "name": "咖喱炒蟹",
+    "queries": [
+      "咖喱炒蟹",
+      "Thai curry crab"
+    ],
+    "candidates": [],
+    "errors": [
+      "{'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. Please try again later.', '*': 'See https://commons.wikimedia.org/w/api.php for API usage. Subscribe to the mediawiki-api-announce mailing list at &lt;https://lists.wikimedia.org/postorius/lists/mediawiki-api-announce.lists.wikimedia.org/&gt; for notice of API deprecations and breaking changes.'}",
+      "{'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. Please try again later.', '*': 'See https://commons.wikimedia.org/w/api.php for API usage. Subscribe to the mediawiki-api-announce mailing list at &lt;https://lists.wikimedia.org/postorius/lists/mediawiki-api-announce.lists.wikimedia.org/&gt; for notice of API deprecations and breaking changes.'}"
+    ]
+  },
+  {
+    "name": "响油鳝丝",
+    "queries": [
+      "响油鳝丝",
+      "eel shredded Chinese"
+    ],
+    "candidates": [],
+    "errors": [
+      "{'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. Please try again later.', '*': 'See https://commons.wikimedia.org/w/api.php for API usage. Subscribe to the mediawiki-api-announce mailing list at &lt;https://lists.wikimedia.org/postorius/lists/mediawiki-api-announce.lists.wikimedia.org/&gt; for notice of API deprecations and breaking changes.'}",
+      "{'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. Please try again later.', '*': 'See https://commons.wikimedia.org/w/api.php for API usage. Subscribe to the mediawiki-api-announce mailing list at &lt;https://lists.wikimedia.org/postorius/lists/mediawiki-api-announce.lists.wikimedia.org/&gt; for notice of API deprecations and breaking changes.'}"
+    ]
+  },
+  {
+    "name": "微波葱姜黑鳕鱼",
+    "queries": [
+      "微波葱姜黑鳕鱼",
+      "black cod ginger scallion"
+    ],
+    "candidates": [
+      {
+        "title": "File:A poetical cook-book (IA poeticalcookbook00mossiala).pdf",
+        "page": "https://commons.wikimedia.org/wiki/File:A_poetical_cook-book_(IA_poeticalcookbook00mossiala).pdf",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/A_poetical_cook-book_%28IA_poeticalcookbook00mossiala%29.pdf/page1-500px-A_poetical_cook-book_%28IA_poeticalcookbook00mossiala%29.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "original": "https://upload.wikimedia.org/wikipedia/commons/0/0c/A_poetical_cook-book_%28IA_poeticalcookbook00mossiala%29.pdf?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "author": "<div class=\"fn value\">\n<dl><dd>Moss, Maria J</dd>\n<dd>M.J.M</dd>\n<dd>M., M.J</dd></dl></div>",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "description": "<div class=\"description\">\nSubjects: Cookery, American; cbk</div>",
+        "restrictions": "",
+        "query": "black cod ginger scallion"
+      },
+      {
+        "title": "File:Dainty dishes - receipts (IA b28080075).pdf",
+        "page": "https://commons.wikimedia.org/wiki/File:Dainty_dishes_-_receipts_(IA_b28080075).pdf",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Dainty_dishes_-_receipts_%28IA_b28080075%29.pdf/page1-500px-Dainty_dishes_-_receipts_%28IA_b28080075%29.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "original": "https://upload.wikimedia.org/wikipedia/commons/6/64/Dainty_dishes_-_receipts_%28IA_b28080075%29.pdf?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "author": "<div class=\"fn value\">\nSt. Clair, Harriet Elizabeth, Lady, 1831-1867</div>",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "description": "<div class=\"description\">\n<p>Includes index\n</p>\n<br>Subjects: International cooking</div>",
+        "restrictions": "",
+        "query": "black cod ginger scallion"
+      },
+      {
+        "title": "File:Tayler's ready doctor, or, Cures suitable for most distempers incident to the human body.pdf",
+        "page": "https://commons.wikimedia.org/wiki/File:Tayler%27s_ready_doctor,_or,_Cures_suitable_for_most_distempers_incident_to_the_human_body.pdf",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Tayler%27s_ready_doctor%2C_or%2C_Cures_suitable_for_most_distempers_incident_to_the_human_body.pdf/page1-500px-Tayler%27s_ready_doctor%2C_or%2C_Cures_suitable_for_most_distempers_incident_to_the_human_body.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "original": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Tayler%27s_ready_doctor%2C_or%2C_Cures_suitable_for_most_distempers_incident_to_the_human_body.pdf?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "author": "",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "description": "<div class=\"description\">\nSo that every person may, with ease, find a cure, and depend upon it. To which is added, a treatise on bleeding. By Peter Tayler, A.M. Falkirk : printed by Patrick Mair for the author, 1785.</div>",
+        "restrictions": "",
+        "query": "black cod ginger scallion"
+      },
+      {
+        "title": "File:The Book of the household (electronic resource) - or, Family dictionary of everything connected with housekeeping and domestic medicine - with the treatment of children, management (IA b21471848 0002).pdf",
+        "page": "https://commons.wikimedia.org/wiki/File:The_Book_of_the_household_(electronic_resource)_-_or,_Family_dictionary_of_everything_connected_with_housekeeping_and_domestic_medicine_-_with_the_treatment_of_children,_management_(IA_b21471848_0002).pdf",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/The_Book_of_the_household_%28electronic_resource%29_-_or%2C_Family_dictionary_of_everything_connected_with_housekeeping_and_domestic_medicine_-_with_the_treatment_of_children%2C_management_%28IA_b21471848_0002%29.pdf/page1-960px-thumbnail.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "original": "https://upload.wikimedia.org/wikipedia/commons/8/86/The_Book_of_the_household_%28electronic_resource%29_-_or%2C_Family_dictionary_of_everything_connected_with_housekeeping_and_domestic_medicine_-_with_the_treatment_of_children%2C_management_%28IA_b21471848_0002%29.pdf?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "author": "<div class=\"fn value\">\nUniversity of Glasgow. Library</div>",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "description": "<div class=\"description\">\n<dl><dd>This material has been provided by The University of Glasgow Library. The original may be consulted at The University of Glasgow Library</dd>\n<dd>The University of Glasgow Library</dd></dl>\n<br>Subjects: Cookery; Home economics</div>",
+        "restrictions": "",
+        "query": "black cod ginger scallion"
+      }
+    ],
+    "errors": []
+  },
+  {
+    "name": "红烧鱼头",
+    "queries": [
+      "红烧鱼头",
+      "braised fish head"
+    ],
+    "candidates": [],
+    "errors": [
+      "{'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. Please try again later.', '*': 'See https://commons.wikimedia.org/w/api.php for API usage. Subscribe to the mediawiki-api-announce mailing list at &lt;https://lists.wikimedia.org/postorius/lists/mediawiki-api-announce.lists.wikimedia.org/&gt; for notice of API deprecations and breaking changes.'}",
+      "HTTP Error 429: Too Many Requests"
+    ]
+  },
+  {
+    "name": "红烧鲤鱼",
+    "queries": [
+      "红烧鲤鱼",
+      "braised carp"
+    ],
+    "candidates": [],
+    "errors": [
+      "{'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. Please try again later.', '*': 'See https://commons.wikimedia.org/w/api.php for API usage. Subscribe to the mediawiki-api-announce mailing list at &lt;https://lists.wikimedia.org/postorius/lists/mediawiki-api-announce.lists.wikimedia.org/&gt; for notice of API deprecations and breaking changes.'}",
+      "{'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. Please try again later.', '*': 'See https://commons.wikimedia.org/w/api.php for API usage. Subscribe to the mediawiki-api-announce mailing list at &lt;https://lists.wikimedia.org/postorius/lists/mediawiki-api-announce.lists.wikimedia.org/&gt; for notice of API deprecations and breaking changes.'}"
+    ]
+  },
+  {
+    "name": "肉蟹煲",
+    "queries": [
+      "肉蟹煲",
+      "crab pot"
+    ],
+    "candidates": [],
+    "errors": [
+      "{'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. Please try again later.', '*': 'See https://commons.wikimedia.org/w/api.php for API usage. Subscribe to the mediawiki-api-announce mailing list at &lt;https://lists.wikimedia.org/postorius/lists/mediawiki-api-announce.lists.wikimedia.org/&gt; for notice of API deprecations and breaking changes.'}",
+      "HTTP Error 429: Too Many Requests"
+    ]
+  },
+  {
+    "name": "葱油桂鱼",
+    "queries": [
+      "葱油桂鱼",
+      "mandarin fish scallions"
+    ],
+    "candidates": [],
+    "errors": [
+      "HTTP Error 429: Too Many Requests",
+      "HTTP Error 429: Too Many Requests"
+    ]
+  },
+  {
+    "name": "酱炖蟹",
+    "queries": [
+      "酱炖蟹",
+      "braised crab"
+    ],
+    "candidates": [],
+    "errors": [
+      "HTTP Error 429: Too Many Requests",
+      "HTTP Error 429: Too Many Requests"
+    ]
+  },
+  {
+    "name": "吐司果酱",
+    "queries": [
+      "吐司果酱",
+      "toast jam"
+    ],
+    "candidates": [],
+    "errors": [
+      "HTTP Error 429: Too Many Requests",
+      "HTTP Error 429: Too Many Requests"
+    ]
+  },
+  {
+    "name": "太阳蛋",
+    "queries": [
+      "太阳蛋",
+      "sunny side up egg"
+    ],
+    "candidates": [],
+    "errors": [
+      "HTTP Error 429: Too Many Requests",
+      "HTTP Error 429: Too Many Requests"
+    ]
+  },
+  {
+    "name": "完美水煮蛋",
+    "queries": [
+      "完美水煮蛋",
+      "hard boiled egg"
+    ],
+    "candidates": [],
+    "errors": [
+      "HTTP Error 429: Too Many Requests",
+      "HTTP Error 429: Too Many Requests"
+    ]
+  },
+  {
+    "name": "微波炉荷包蛋",
+    "queries": [
+      "微波炉荷包蛋",
+      "poached egg"
+    ],
+    "candidates": [],
+    "errors": [
+      "HTTP Error 429: Too Many Requests",
+      "HTTP Error 429: Too Many Requests"
+    ]
+  },
+  {
+    "name": "微波炉蒸蛋",
+    "queries": [
+      "微波炉蒸蛋",
+      "Chinese steamed eggs"
+    ],
+    "candidates": [],
+    "errors": [
+      "HTTP Error 429: Too Many Requests",
+      "HTTP Error 429: Too Many Requests"
+    ]
+  },
+  {
+    "name": "微波炉蛋糕",
+    "queries": [
+      "微波炉蛋糕",
+      "microwave mug cake"
+    ],
+    "candidates": [],
+    "errors": [
+      "HTTP Error 429: Too Many Requests",
+      "HTTP Error 429: Too Many Requests"
+    ]
+  },
+  {
+    "name": "意式香肠北非蛋",
+    "queries": [
+      "意式香肠北非蛋",
+      "shakshuka sausage"
+    ],
+    "candidates": [],
+    "errors": [
+      "HTTP Error 429: Too Many Requests",
+      "HTTP Error 429: Too Many Requests"
+    ]
+  },
+  {
+    "name": "手抓饼",
+    "queries": [
+      "手抓饼",
+      "Taiwanese scallion pancake"
+    ],
+    "candidates": [],
+    "errors": [
+      "HTTP Error 429: Too Many Requests",
+      "HTTP Error 429: Too Many Requests"
+    ]
+  },
+  {
+    "name": "水煮玉米",
+    "queries": [
+      "水煮玉米",
+      "boiled corn"
+    ],
+    "candidates": [],
+    "errors": [
+      "HTTP Error 429: Too Many Requests",
+      "HTTP Error 429: Too Many Requests"
+    ]
+  },
+  {
+    "name": "温泉蛋",
+    "queries": [
+      "温泉蛋",
+      "onsen tamago"
+    ],
+    "candidates": [],
+    "errors": [
+      "HTTP Error 429: Too Many Requests",
+      "HTTP Error 429: Too Many Requests"
+    ]
+  },
+  {
+    "name": "溏心蛋",
+    "queries": [
+      "溏心蛋",
+      "soft boiled egg"
+    ],
+    "candidates": [],
+    "errors": [
+      "HTTP Error 429: Too Many Requests",
+      "HTTP Error 429: Too Many Requests"
+    ]
+  },
+  {
+    "name": "燕麦鸡蛋饼",
+    "queries": [
+      "燕麦鸡蛋饼"
+    ],
+    "candidates": [],
+    "errors": [
+      "HTTP Error 429: Too Many Requests"
+    ]
+  },
+  {
+    "name": "牛奶燕麦",
+    "queries": [
+      "牛奶燕麦",
+      "porridge milk oats"
+    ],
+    "candidates": [],
+    "errors": [
+      "HTTP Error 429: Too Many Requests",
+      "HTTP Error 429: Too Many Requests"
+    ]
+  },
+  {
+    "name": "空气炸锅面包片",
+    "queries": [
+      "空气炸锅面包片",
+      "toasted bread"
+    ],
+    "candidates": [],
+    "errors": [
+      "HTTP Error 429: Too Many Requests",
+      "HTTP Error 429: Too Many Requests"
+    ]
+  },
+  {
+    "name": "美式炒蛋",
+    "queries": [
+      "美式炒蛋",
+      "scrambled eggs"
+    ],
+    "candidates": [],
+    "errors": [
+      "HTTP Error 429: Too Many Requests",
+      "HTTP Error 429: Too Many Requests"
+    ]
+  },
+  {
+    "name": "蒸水蛋",
+    "queries": [
+      "蒸水蛋",
+      "Chinese steamed eggs"
+    ],
+    "candidates": [],
+    "errors": [
+      "HTTP Error 429: Too Many Requests",
+      "HTTP Error 429: Too Many Requests"
+    ]
+  },
+  {
+    "name": "蒸花卷",
+    "queries": [
+      "蒸花卷",
+      "huajuan"
+    ],
+    "candidates": [
+      {
+        "title": "File:Huājuǎn.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Hu%C4%81ju%C7%8En.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Hu%C4%81ju%C7%8En.jpg/960px-Hu%C4%81ju%C7%8En.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "original": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Hu%C4%81ju%C7%8En.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "author": "국립국어원",
+        "license": "CC BY-SA 2.0 kr",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/kr/deed.en",
+        "description": "<i>Huājuǎn</i> (steamed mandarin rolls)",
+        "restrictions": "",
+        "query": "huajuan"
+      },
+      {
+        "title": "File:Mandarinrolls.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Mandarinrolls.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/42/Mandarinrolls.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "original": "https://upload.wikimedia.org/wikipedia/commons/4/42/Mandarinrolls.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "author": "<a href=\"//commons.wikimedia.org/wiki/User:Benjwong\" title=\"User:Benjwong\">Benjwong</a>",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "description": "Mandarin roll",
+        "restrictions": "",
+        "query": "huajuan"
+      },
+      {
+        "title": "File:Pepper japchae01.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Pepper_japchae01.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Pepper_japchae01.jpg/960px-Pepper_japchae01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "original": "https://upload.wikimedia.org/wikipedia/commons/5/58/Pepper_japchae01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "author": "<a href=\"//commons.wikimedia.org/wiki/User:Mar_del_Este\" title=\"User:Mar del Este\">Mar del Este</a>",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "description": "Korean noodle dish, japchae. This version is served in Korean Chinese cuisine with a name of gochujapchae. (pepper japchae)",
+        "restrictions": "",
+        "query": "huajuan"
+      },
+      {
+        "title": "File:Scallion flower rolls.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Scallion_flower_rolls.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Scallion_flower_rolls.jpg/960px-Scallion_flower_rolls.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "original": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Scallion_flower_rolls.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "author": "<a href=\"//commons.wikimedia.org/wiki/User:Fumikas_Sagisavas\" title=\"User:Fumikas Sagisavas\">Fumikas Sagisavas</a>",
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "description": "Scallion flower rolls",
+        "restrictions": "",
+        "query": "huajuan"
+      }
+    ],
+    "errors": [
+      "HTTP Error 429: Too Many Requests"
+    ]
+  },
+  {
+    "name": "蛋煎糍粑",
+    "queries": [
+      "蛋煎糍粑",
+      "fried ciba rice cake"
+    ],
+    "candidates": [
+      {
+        "title": "File:Fried glutinous rice cake.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Fried_glutinous_rice_cake.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Fried_glutinous_rice_cake.jpg/960px-Fried_glutinous_rice_cake.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "original": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Fried_glutinous_rice_cake.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "author": "<a href=\"//commons.wikimedia.org/wiki/User:Fumikas_Sagisavas\" title=\"User:Fumikas Sagisavas\">Fumikas Sagisavas</a>",
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "description": "Fried glutinous rice cake",
+        "restrictions": "",
+        "query": "fried ciba rice cake"
+      },
+      {
+        "title": "File:Rice cake with fried dough sticks.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Rice_cake_with_fried_dough_sticks.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Rice_cake_with_fried_dough_sticks.jpg/960px-Rice_cake_with_fried_dough_sticks.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "original": "https://upload.wikimedia.org/wikipedia/commons/7/74/Rice_cake_with_fried_dough_sticks.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "author": "<a href=\"//commons.wikimedia.org/wiki/User:Fumikas_Sagisavas\" title=\"User:Fumikas Sagisavas\">Fumikas Sagisavas</a>",
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "description": "Rice cake with fried dough sticks",
+        "restrictions": "",
+        "query": "fried ciba rice cake"
+      },
+      {
+        "title": "File:The Humble Petition of the Wretched, ... 1642 (IA bim early-english-books-1641-1700 the-humble-petition-of-t 1642 11).pdf",
+        "page": "https://commons.wikimedia.org/wiki/File:The_Humble_Petition_of_the_Wretched,_..._1642_(IA_bim_early-english-books-1641-1700_the-humble-petition-of-t_1642_11).pdf",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/The_Humble_Petition_of_the_Wretched%2C_..._1642_%28IA_bim_early-english-books-1641-1700_the-humble-petition-of-t_1642_11%29.pdf/page1-500px-The_Humble_Petition_of_the_Wretched%2C_..._1642_%28IA_bim_early-english-books-1641-1700_the-humble-petition-of-t_1642_11%29.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "original": "https://upload.wikimedia.org/wikipedia/commons/3/36/The_Humble_Petition_of_the_Wretched%2C_..._1642_%28IA_bim_early-english-books-1641-1700_the-humble-petition-of-t_1642_11%29.pdf?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "author": "",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "description": "<div class=\"description\">\n<p>The Humble Petition of the Wretched, ... 1642..<br>Digitized from <a rel=\"nofollow\" class=\"external text\" href=\"https://archive.org/details/sim_raw_scan_IA40313015-49/page/n5\">IA40313015-49</a>.<br>Next issue: <a rel=\"nofollow\" class=\"external text\" href=\"https://archive.org/details/bim_early-english-books-1641-1700_a-joyful-message-sent-fr_john-brown_1642\">bim_early-english-books-1641-1700_a-joyful-message-sent-fr_john-brown_1642</a>.\n</p>\n<br>Subjects: Books; microfilm</div>",
+        "restrictions": "",
+        "query": "fried ciba rice cake"
+      },
+      {
+        "title": "File:What one can do with a chafing dish - a guide for amateur cooks (IA b21539704).pdf",
+        "page": "https://commons.wikimedia.org/wiki/File:What_one_can_do_with_a_chafing_dish_-_a_guide_for_amateur_cooks_(IA_b21539704).pdf",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/What_one_can_do_with_a_chafing_dish_-_a_guide_for_amateur_cooks_%28IA_b21539704%29.pdf/page1-960px-What_one_can_do_with_a_chafing_dish_-_a_guide_for_amateur_cooks_%28IA_b21539704%29.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "original": "https://upload.wikimedia.org/wikipedia/commons/1/13/What_one_can_do_with_a_chafing_dish_-_a_guide_for_amateur_cooks_%28IA_b21539704%29.pdf?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "author": "<div class=\"fn value\">\n<dl><dd>Sawtelle, Henrietta L</dd>\n<dd>University of Leeds. Library</dd></dl></div>",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "description": "<div class=\"description\">\n<dl><dd>This material has been provided by The University of Leeds Library. The original may be consulted at The University of Leeds Library</dd>\n<dd>The University of Leeds Library</dd></dl>\n<br>Subjects: Chafing dish cooking</div>",
+        "restrictions": "",
+        "query": "fried ciba rice cake"
+      }
+    ],
+    "errors": [
+      "{'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. Please try again later.', '*': 'See https://commons.wikimedia.org/w/api.php for API usage. Subscribe to the mediawiki-api-announce mailing list at &lt;https://lists.wikimedia.org/postorius/lists/mediawiki-api-announce.lists.wikimedia.org/&gt; for notice of API deprecations and breaking changes.'}"
+    ]
+  },
+  {
+    "name": "金枪鱼酱三明治",
+    "queries": [
+      "金枪鱼酱三明治",
+      "tuna sandwich"
+    ],
+    "candidates": [],
+    "errors": [
+      "{'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. Please try again later.', '*': 'See https://commons.wikimedia.org/w/api.php for API usage. Subscribe to the mediawiki-api-announce mailing list at &lt;https://lists.wikimedia.org/postorius/lists/mediawiki-api-announce.lists.wikimedia.org/&gt; for notice of API deprecations and breaking changes.'}",
+      "{'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. Please try again later.', '*': 'See https://commons.wikimedia.org/w/api.php for API usage. Subscribe to the mediawiki-api-announce mailing list at &lt;https://lists.wikimedia.org/postorius/lists/mediawiki-api-announce.lists.wikimedia.org/&gt; for notice of API deprecations and breaking changes.'}"
+    ]
+  },
+  {
+    "name": "韩国麻药鸡蛋",
+    "queries": [
+      "韩国麻药鸡蛋",
+      "mayak eggs"
+    ],
+    "candidates": [],
+    "errors": [
+      "{'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. Please try again later.', '*': 'See https://commons.wikimedia.org/w/api.php for API usage. Subscribe to the mediawiki-api-announce mailing list at &lt;https://lists.wikimedia.org/postorius/lists/mediawiki-api-announce.lists.wikimedia.org/&gt; for notice of API deprecations and breaking changes.'}",
+      "{'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. Please try again later.', '*': 'See https://commons.wikimedia.org/w/api.php for API usage. Subscribe to the mediawiki-api-announce mailing list at &lt;https://lists.wikimedia.org/postorius/lists/mediawiki-api-announce.lists.wikimedia.org/&gt; for notice of API deprecations and breaking changes.'}"
+    ]
+  },
+  {
+    "name": "鸡蛋三明治",
+    "queries": [
+      "鸡蛋三明治",
+      "egg sandwich"
+    ],
+    "candidates": [],
+    "errors": [
+      "{'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. Please try again later.', '*': 'See https://commons.wikimedia.org/w/api.php for API usage. Subscribe to the mediawiki-api-announce mailing list at &lt;https://lists.wikimedia.org/postorius/lists/mediawiki-api-announce.lists.wikimedia.org/&gt; for notice of API deprecations and breaking changes.'}",
+      "{'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. Please try again later.', '*': 'See https://commons.wikimedia.org/w/api.php for API usage. Subscribe to the mediawiki-api-announce mailing list at &lt;https://lists.wikimedia.org/postorius/lists/mediawiki-api-announce.lists.wikimedia.org/&gt; for notice of API deprecations and breaking changes.'}"
+    ]
+  },
+  {
+    "name": "山西炒西红柿酱",
+    "queries": [
+      "山西炒西红柿酱",
+      "Chinese tomato sauce"
+    ],
+    "candidates": [],
+    "errors": [
+      "{'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. Please try again later.', '*': 'See https://commons.wikimedia.org/w/api.php for API usage. Subscribe to the mediawiki-api-announce mailing list at &lt;https://lists.wikimedia.org/postorius/lists/mediawiki-api-announce.lists.wikimedia.org/&gt; for notice of API deprecations and breaking changes.'}",
+      "HTTP Error 429: Too Many Requests"
+    ]
+  },
+  {
+    "name": "油酥",
+    "queries": [
+      "油酥"
+    ],
+    "candidates": [],
+    "errors": [
+      "HTTP Error 429: Too Many Requests"
+    ]
+  },
+  {
+    "name": "炸串酱料",
+    "queries": [
+      "炸串酱料"
+    ],
+    "candidates": [],
+    "errors": [
+      "HTTP Error 429: Too Many Requests"
+    ]
+  },
+  {
+    "name": "简易版炒糖色",
+    "queries": [
+      "简易版炒糖色"
+    ],
+    "candidates": [],
+    "errors": [
+      "HTTP Error 429: Too Many Requests"
+    ]
+  },
+  {
+    "name": "糖醋汁",
+    "queries": [
+      "糖醋汁",
+      "sweet sour sauce"
+    ],
+    "candidates": [],
+    "errors": [
+      "HTTP Error 429: Too Many Requests",
+      "HTTP Error 429: Too Many Requests"
+    ]
+  },
+  {
+    "name": "葱油",
+    "queries": [
+      "葱油",
+      "scallion oil"
+    ],
+    "candidates": [],
+    "errors": [
+      "HTTP Error 429: Too Many Requests",
+      "HTTP Error 429: Too Many Requests"
+    ]
+  },
+  {
+    "name": "蒜香酱油",
+    "queries": [
+      "蒜香酱油"
+    ],
+    "candidates": [],
+    "errors": [
+      "HTTP Error 429: Too Many Requests"
+    ]
+  },
+  {
+    "name": "奥利奥冰淇淋",
+    "queries": [
+      "奥利奥冰淇淋",
+      "Oreo ice cream"
+    ],
+    "candidates": [],
+    "errors": [
+      "HTTP Error 429: Too Many Requests",
+      "HTTP Error 429: Too Many Requests"
+    ]
+  },
+  {
+    "name": "红柚蛋糕",
+    "queries": [
+      "红柚蛋糕"
+    ],
+    "candidates": [],
+    "errors": []
+  },
+  {
+    "name": "胡萝卜甜糕",
+    "queries": [
+      "胡萝卜甜糕",
+      "carrot cake"
+    ],
+    "candidates": [],
+    "errors": [
+      "HTTP Error 429: Too Many Requests",
+      "HTTP Error 429: Too Many Requests"
+    ]
+  },
+  {
+    "name": "草莓冰淇淋",
+    "queries": [
+      "草莓冰淇淋",
+      "strawberry ice cream"
+    ],
+    "candidates": [],
+    "errors": [
+      "HTTP Error 429: Too Many Requests",
+      "HTTP Error 429: Too Many Requests"
+    ]
+  },
+  {
+    "name": "魔芋蛋糕",
+    "queries": [
+      "魔芋蛋糕"
+    ],
+    "candidates": [],
+    "errors": [
+      "HTTP Error 429: Too Many Requests"
+    ]
+  },
+  {
+    "name": "B52轰炸机",
+    "queries": [
+      "B52轰炸机",
+      "B-52 cocktail"
+    ],
+    "candidates": [],
+    "errors": [
+      "HTTP Error 429: Too Many Requests",
+      "HTTP Error 429: Too Many Requests"
+    ]
+  },
+  {
+    "name": "Mojito莫吉托",
+    "queries": [
+      "Mojito莫吉托",
+      "Mojito"
+    ],
+    "candidates": [],
+    "errors": [
+      "HTTP Error 429: Too Many Requests",
+      "HTTP Error 429: Too Many Requests"
+    ]
+  },
+  {
+    "name": "冬瓜茶",
+    "queries": [
+      "冬瓜茶",
+      "winter melon tea"
+    ],
+    "candidates": [],
+    "errors": [
+      "HTTP Error 429: Too Many Requests",
+      "HTTP Error 429: Too Many Requests"
+    ]
+  },
+  {
+    "name": "印度奶茶",
+    "queries": [
+      "印度奶茶",
+      "masala chai"
+    ],
+    "candidates": [],
+    "errors": [
+      "HTTP Error 429: Too Many Requests",
+      "HTTP Error 429: Too Many Requests"
+    ]
+  },
+  {
+    "name": "可乐桶",
+    "queries": [
+      "可乐桶",
+      "whisky cola"
+    ],
+    "candidates": [],
+    "errors": [
+      "HTTP Error 429: Too Many Requests",
+      "HTTP Error 429: Too Many Requests"
+    ]
+  },
+  {
+    "name": "奶茶",
+    "queries": [
+      "奶茶",
+      "milk tea"
+    ],
+    "candidates": [],
+    "errors": [
+      "HTTP Error 429: Too Many Requests",
+      "HTTP Error 429: Too Many Requests"
+    ]
+  },
+  {
+    "name": "杨枝甘露",
+    "queries": [
+      "杨枝甘露",
+      "mango pomelo sago"
+    ],
+    "candidates": [],
+    "errors": [
+      "HTTP Error 429: Too Many Requests",
+      "HTTP Error 429: Too Many Requests"
+    ]
+  },
+  {
+    "name": "牛油果拉西",
+    "queries": [
+      "牛油果拉西",
+      "avocado lassi"
+    ],
+    "candidates": [],
+    "errors": [
+      "HTTP Error 429: Too Many Requests",
+      "HTTP Error 429: Too Many Requests"
+    ]
+  },
+  {
+    "name": "酸梅汤（半成品加工）",
+    "queries": [
+      "酸梅汤（半成品加工）",
+      "suanmeitang"
+    ],
+    "candidates": [],
+    "errors": [
+      "HTTP Error 429: Too Many Requests",
+      "HTTP Error 429: Too Many Requests"
+    ]
+  },
+  {
+    "name": "长岛冰茶",
+    "queries": [
+      "长岛冰茶",
+      "Long Island Iced Tea"
+    ],
+    "candidates": [],
+    "errors": [
+      "HTTP Error 429: Too Many Requests",
+      "HTTP Error 429: Too Many Requests"
+    ]
+  },
+  {
+    "name": "乡村啤酒鸭",
+    "queries": [
+      "乡村啤酒鸭",
+      "beer duck"
+    ],
+    "candidates": [],
+    "errors": [
+      "HTTP Error 429: Too Many Requests",
+      "HTTP Error 429: Too Many Requests"
+    ]
+  },
+  {
+    "name": "冬瓜桑拿鸡",
+    "queries": [
+      "冬瓜桑拿鸡"
+    ],
+    "candidates": [],
+    "errors": [
+      "HTTP Error 429: Too Many Requests"
+    ]
+  },
+  {
+    "name": "冷吃兔",
+    "queries": [
+      "冷吃兔",
+      "Sichuan rabbit"
+    ],
+    "candidates": [],
+    "errors": [
+      "HTTP Error 429: Too Many Requests",
+      "HTTP Error 429: Too Many Requests"
+    ]
+  },
+  {
+    "name": "商芝肉",
+    "queries": [
+      "商芝肉"
+    ],
+    "candidates": [],
+    "errors": [
+      "HTTP Error 429: Too Many Requests"
+    ]
+  },
+  {
+    "name": "奥尔良风味烤鸡腿",
+    "queries": [
+      "奥尔良风味烤鸡腿",
+      "New Orleans chicken legs"
+    ],
+    "candidates": [],
+    "errors": [
+      "HTTP Error 429: Too Many Requests",
+      "HTTP Error 429: Too Many Requests"
+    ]
+  },
+  {
+    "name": "姜葱捞鸡",
+    "queries": [
+      "姜葱捞鸡",
+      "chicken ginger scallions"
+    ],
+    "candidates": [],
+    "errors": [
+      "HTTP Error 429: Too Many Requests",
+      "HTTP Error 429: Too Many Requests"
+    ]
+  },
+  {
+    "name": "小炒肉",
+    "queries": [
+      "小炒肉",
+      "Chinese chili pork"
+    ],
+    "candidates": [],
+    "errors": [
+      "HTTP Error 429: Too Many Requests",
+      "HTTP Error 429: Too many requests (f061ab2)"
+    ]
+  },
+  {
+    "name": "小米辣炒肉",
+    "queries": [
+      "小米辣炒肉",
+      "Chinese chili pork"
+    ],
+    "candidates": [],
+    "errors": [
+      "HTTP Error 429: Too many requests (f061ab2)",
+      "HTTP Error 429: Too Many Requests"
+    ]
+  },
+  {
+    "name": "小酥肉",
+    "queries": [
+      "小酥肉",
+      "Chinese fried pork"
+    ],
+    "candidates": [],
+    "errors": [
+      "HTTP Error 429: Too many requests (f061ab2)",
+      "HTTP Error 429: Too Many Requests"
+    ]
+  },
+  {
+    "name": "尖椒炒牛肉",
+    "queries": [
+      "尖椒炒牛肉",
+      "beef green peppers"
+    ],
+    "candidates": [],
+    "errors": [
+      "HTTP Error 429: Too many requests (f061ab2)",
+      "HTTP Error 429: Too many requests (f061ab2)"
+    ]
+  },
+  {
+    "name": "山西过油肉",
+    "queries": [
+      "山西过油肉",
+      "guoyourou"
+    ],
+    "candidates": [],
+    "errors": [
+      "HTTP Error 429: Too many requests (f061ab2)",
+      "HTTP Error 429: Too Many Requests"
+    ]
+  },
+  {
+    "name": "带把肘子",
+    "queries": [
+      "带把肘子",
+      "Chinese pork knuckle"
+    ],
+    "candidates": [],
+    "errors": [
+      "HTTP Error 429: Too many requests (f061ab2)",
+      "HTTP Error 429: Too many requests (f061ab2)"
+    ]
+  },
+  {
+    "name": "意式烤鸡",
+    "queries": [
+      "意式烤鸡",
+      "Italian roast chicken"
+    ],
+    "candidates": [],
+    "errors": [
+      "HTTP Error 429: Too many requests (f061ab2)",
+      "HTTP Error 429: Too Many Requests"
+    ]
+  },
+  {
+    "name": "杀猪菜",
+    "queries": [
+      "杀猪菜",
+      "shazhucai"
+    ],
+    "candidates": [],
+    "errors": [
+      "HTTP Error 429: Too many requests (f061ab2)",
+      "HTTP Error 429: Too Many Requests"
+    ]
+  },
+  {
+    "name": "枝竹羊腩煲",
+    "queries": [
+      "枝竹羊腩煲",
+      "lamb stew bean curd"
+    ],
+    "candidates": [],
+    "errors": [
+      "HTTP Error 429: Too many requests (f061ab2)",
+      "HTTP Error 429: Too many requests (f061ab2)"
+    ]
+  },
+  {
+    "name": "椒盐排条",
+    "queries": [
+      "椒盐排条",
+      "salt pepper pork"
+    ],
+    "candidates": [],
+    "errors": [
+      "HTTP Error 429: Too many requests (f061ab2)",
+      "HTTP Error 429: Too Many Requests"
+    ]
+  },
+  {
+    "name": "洋葱炒猪肉",
+    "queries": [
+      "洋葱炒猪肉",
+      "pork onions stir fry"
+    ],
+    "candidates": [],
+    "errors": [
+      "HTTP Error 429: Too many requests (f061ab2)",
+      "HTTP Error 429: Too Many Requests"
+    ]
+  },
+  {
+    "name": "烤鸡翅",
+    "queries": [
+      "烤鸡翅",
+      "roasted chicken wings"
+    ],
+    "candidates": [],
+    "errors": [
+      "HTTP Error 429: Too many requests (f061ab2)",
+      "HTTP Error 429: Too many requests (f061ab2)"
+    ]
+  },
+  {
+    "name": "煎烤羊排",
+    "queries": [
+      "煎烤羊排",
+      "lamb chops"
+    ],
+    "candidates": [],
+    "errors": [
+      "HTTP Error 429: Too many requests (f061ab2)",
+      "HTTP Error 429: Too Many Requests"
+    ]
+  },
+  {
+    "name": "猪肉烩酸菜",
+    "queries": [
+      "猪肉烩酸菜",
+      "pork sauerkraut"
+    ],
+    "candidates": [],
+    "errors": [
+      "HTTP Error 429: Too many requests (f061ab2)",
+      "HTTP Error 429: Too many requests (f061ab2)"
+    ]
+  },
+  {
+    "name": "甜辣烤全翅",
+    "queries": [
+      "甜辣烤全翅",
+      "sweet chili chicken wings"
+    ],
+    "candidates": [],
+    "errors": [
+      "HTTP Error 429: Too many requests (f061ab2)",
+      "HTTP Error 429: Too Many Requests"
+    ]
+  },
+  {
+    "name": "番茄红酱",
+    "queries": [
+      "番茄红酱",
+      "tomato sauce"
+    ],
+    "candidates": [],
+    "errors": [
+      "HTTP Error 429: Too many requests (f061ab2)",
+      "HTTP Error 429: Too Many Requests"
+    ]
+  },
+  {
+    "name": "空气炸锅脆皮现腌炸鸡",
+    "queries": [
+      "空气炸锅脆皮现腌炸鸡"
+    ],
+    "candidates": [],
+    "errors": [
+      "HTTP Error 429: Too many requests (f061ab2)"
+    ]
+  },
+  {
+    "name": "南派红烧肉",
+    "queries": [
+      "南派红烧肉",
+      "hong shao rou"
+    ],
+    "candidates": [],
+    "errors": [
+      "HTTP Error 429: Too many requests (f061ab2)",
+      "HTTP Error 429: Too many requests (f061ab2)"
+    ]
+  },
+  {
+    "name": "腐乳肉",
+    "queries": [
+      "腐乳肉",
+      "fermented tofu pork"
+    ],
+    "candidates": [],
+    "errors": [
+      "HTTP Error 429: Too many requests (f061ab2)",
+      "HTTP Error 429: Too Many Requests"
+    ]
+  },
+  {
+    "name": "萝卜炖羊排",
+    "queries": [
+      "萝卜炖羊排",
+      "lamb daikon stew"
+    ],
+    "candidates": [],
+    "errors": [
+      "HTTP Error 429: Too many requests (f061ab2)",
+      "HTTP Error 429: Too Many Requests"
+    ]
+  },
+  {
+    "name": "虎皮肘子",
+    "queries": [
+      "虎皮肘子",
+      "braised pork knuckle"
+    ],
+    "candidates": [],
+    "errors": [
+      "HTTP Error 429: Too many requests (f061ab2)",
+      "HTTP Error 429: Too many requests (f061ab2)"
+    ]
+  },
+  {
+    "name": "青椒土豆炒肉",
+    "queries": [
+      "青椒土豆炒肉",
+      "pork potato green pepper"
+    ],
+    "candidates": [],
+    "errors": [
+      "HTTP Error 429: Too many requests (f061ab2)",
+      "HTTP Error 429: Too Many Requests"
+    ]
+  },
+  {
+    "name": "麻辣香锅",
+    "queries": [
+      "麻辣香锅",
+      "mala xiang guo"
+    ],
+    "candidates": [],
+    "errors": [
+      "HTTP Error 429: Too many requests (f061ab2)",
+      "HTTP Error 429: Too Many Requests"
+    ]
+  },
+  {
+    "name": "黄油鸡",
+    "queries": [
+      "黄油鸡",
+      "butter chicken"
+    ],
+    "candidates": [],
+    "errors": [
+      "HTTP Error 429: Too many requests (f061ab2)",
+      "HTTP Error 429: Too many requests (f061ab2)"
+    ]
+  },
+  {
+    "name": "凉皮",
+    "queries": [
+      "凉皮",
+      "liangpi"
+    ],
+    "candidates": [],
+    "errors": [
+      "HTTP Error 429: Too many requests (f061ab2)",
+      "HTTP Error 429: Too Many Requests"
+    ]
+  },
+  {
+    "name": "半成品意面",
+    "queries": [
+      "半成品意面",
+      "pasta tomato sauce"
+    ],
+    "candidates": [],
+    "errors": [
+      "HTTP Error 429: Too many requests (f061ab2)",
+      "HTTP Error 429: Too many requests (f061ab2)"
+    ]
+  },
+  {
+    "name": "牛油火锅底料",
+    "queries": [
+      "牛油火锅底料",
+      "hot pot base"
+    ],
+    "candidates": [],
+    "errors": [
+      "HTTP Error 429: Too many requests (f061ab2)",
+      "HTTP Error 429: Too Many Requests"
+    ]
+  },
+  {
+    "name": "速冻水饺",
+    "queries": [
+      "速冻水饺",
+      "jiaozi"
+    ],
+    "candidates": [],
+    "errors": [
+      "HTTP Error 429: Too many requests (f061ab2)",
+      "HTTP Error 429: Too Many Requests"
+    ]
+  },
+  {
+    "name": "速冻馄饨",
+    "queries": [
+      "速冻馄饨",
+      "wonton soup"
+    ],
+    "candidates": [],
+    "errors": [
+      "HTTP Error 429: Too many requests (f061ab2)",
+      "HTTP Error 429: Too many requests (f061ab2)"
+    ]
+  },
+  {
+    "name": "奶油蘑菇汤",
+    "queries": [
+      "奶油蘑菇汤",
+      "cream mushroom soup"
+    ],
+    "candidates": [],
+    "errors": [
+      "HTTP Error 429: Too many requests (f061ab2)",
+      "HTTP Error 429: Too Many Requests"
+    ]
+  },
+  {
+    "name": "山药南瓜炖鸡汤",
+    "queries": [
+      "山药南瓜炖鸡汤"
+    ],
+    "candidates": [],
+    "errors": [
+      "HTTP Error 429: Too many requests (f061ab2)"
+    ]
+  },
+  {
+    "name": "番茄牛肉蛋花汤",
+    "queries": [
+      "番茄牛肉蛋花汤"
+    ],
+    "candidates": [],
+    "errors": [
+      "HTTP Error 429: Too many requests (f061ab2)"
+    ]
+  },
+  {
+    "name": "米粥",
+    "queries": [
+      "米粥",
+      "congee"
+    ],
+    "candidates": [],
+    "errors": [
+      "HTTP Error 429: Too Many Requests",
+      "HTTP Error 429: Too many requests (f061ab2)"
+    ]
+  },
+  {
+    "name": "罗宋汤",
+    "queries": [
+      "罗宋汤",
+      "Chinese borscht"
+    ],
+    "candidates": [],
+    "errors": [
+      "HTTP Error 429: Too many requests (f061ab2)",
+      "HTTP Error 429: Too many requests (f061ab2)"
+    ]
+  },
+  {
+    "name": "中式馅饼",
+    "queries": [
+      "中式馅饼",
+      "Chinese meat pie"
+    ],
+    "candidates": [],
+    "errors": [
+      "HTTP Error 429: Too many requests (f061ab2)",
+      "HTTP Error 429: Too Many Requests"
+    ]
+  },
+  {
+    "name": "利提巧卡",
+    "queries": [
+      "利提巧卡",
+      "litti chokha"
+    ],
+    "candidates": [],
+    "errors": [
+      "HTTP Error 429: Too many requests (f061ab2)",
+      "HTTP Error 429: Too many requests (f061ab2)"
+    ]
+  },
+  {
+    "name": "印度烤饼",
+    "queries": [
+      "印度烤饼",
+      "naan"
+    ],
+    "candidates": [],
+    "errors": [
+      "HTTP Error 429: Too Many Requests",
+      "HTTP Error 429: Too many requests (f061ab2)"
+    ]
+  },
+  {
+    "name": "印度焖饭",
+    "queries": [
+      "印度焖饭",
+      "biryani"
+    ],
+    "candidates": [],
+    "errors": [
+      "HTTP Error 429: Too many requests (f061ab2)",
+      "HTTP Error 429: Too Many Requests"
+    ]
+  },
+  {
+    "name": "可乐炒饭",
+    "queries": [
+      "可乐炒饭"
+    ],
+    "candidates": [],
+    "errors": [
+      "HTTP Error 429: Too many requests (f061ab2)"
+    ]
+  },
+  {
+    "name": "汤面",
+    "queries": [
+      "汤面",
+      "noodle soup"
+    ],
+    "candidates": [],
+    "errors": [
+      "HTTP Error 429: Too Many Requests",
+      "HTTP Error 429: Too many requests (f061ab2)"
+    ]
+  },
+  {
+    "name": "滕州菜煎饼",
+    "queries": [
+      "滕州菜煎饼",
+      "Chinese vegetable pancake"
+    ],
+    "candidates": [],
+    "errors": [
+      "HTTP Error 429: Too many requests (f061ab2)",
+      "HTTP Error 429: Too many requests (f061ab2)"
+    ]
+  },
+  {
+    "name": "炒馍",
+    "queries": [
+      "炒馍",
+      "fried mantou"
+    ],
+    "candidates": [],
+    "errors": [
+      "HTTP Error 429: Too many requests (f061ab2)",
+      "HTTP Error 429: Too Many Requests"
+    ]
+  },
+  {
+    "name": "热干面",
+    "queries": [
+      "热干面",
+      "reganmian"
+    ],
+    "candidates": [],
+    "errors": [
+      "HTTP Error 429: Too many requests (f061ab2)",
+      "HTTP Error 429: Too many requests (f061ab2)"
+    ]
+  },
+  {
+    "name": "照烧鸡腿饭",
+    "queries": [
+      "照烧鸡腿饭",
+      "teriyaki chicken rice"
+    ],
+    "candidates": [],
+    "errors": [
+      "HTTP Error 429: Too Many Requests",
+      "HTTP Error 429: Too many requests (f061ab2)"
+    ]
+  },
+  {
+    "name": "煮泡面加蛋",
+    "queries": [
+      "煮泡面加蛋",
+      "instant noodles egg"
+    ],
+    "candidates": [],
+    "errors": [
+      "HTTP Error 429: Too many requests (f061ab2)",
+      "HTTP Error 429: Too Many Requests"
+    ]
+  },
+  {
+    "name": "猪油拌饭",
+    "queries": [
+      "猪油拌饭",
+      "lard rice"
+    ],
+    "candidates": [],
+    "errors": [
+      "HTTP Error 429: Too many requests (f061ab2)",
+      "HTTP Error 429: Too Many Requests"
+    ]
+  },
+  {
+    "name": "电饭煲蒸米饭",
+    "queries": [
+      "电饭煲蒸米饭",
+      "cooked white rice"
+    ],
+    "candidates": [],
+    "errors": [
+      "HTTP Error 429: Too many requests (f061ab2)",
+      "HTTP Error 429: Too many requests (f061ab2)"
+    ]
+  },
+  {
+    "name": "红芸豆拌饭",
+    "queries": [
+      "红芸豆拌饭",
+      "red kidney beans rice"
+    ],
+    "candidates": [],
+    "errors": [
+      "HTTP Error 429: Too many requests (f061ab2)",
+      "HTTP Error 429: Too Many Requests"
+    ]
+  },
+  {
+    "name": "老干妈拌面",
+    "queries": [
+      "老干妈拌面",
+      "Lao Gan Ma noodles"
+    ],
+    "candidates": [],
+    "errors": [
+      "HTTP Error 429: Too many requests (f061ab2)",
+      "HTTP Error 429: Too Many Requests"
+    ]
+  },
+  {
+    "name": "肉蛋盖饭",
+    "queries": [
+      "肉蛋盖饭"
+    ],
+    "candidates": [],
+    "errors": [
+      "HTTP Error 429: Too many requests (f061ab2)"
+    ]
+  },
+  {
+    "name": "蒸卤面",
+    "queries": [
+      "蒸卤面",
+      "braised noodles"
+    ],
+    "candidates": [],
+    "errors": [
+      "HTTP Error 429: Too many requests (f061ab2)",
+      "HTTP Error 429: Too Many Requests"
+    ]
+  },
+  {
+    "name": "螺蛳粉",
+    "queries": [
+      "螺蛳粉",
+      "luosifen"
+    ],
+    "candidates": [],
+    "errors": [
+      "HTTP Error 429: Too many requests (f061ab2)",
+      "HTTP Error 429: Too many requests (f061ab2)"
+    ]
+  },
+  {
+    "name": "酸辣蕨根粉",
+    "queries": [
+      "酸辣蕨根粉",
+      "fern root noodles"
+    ],
+    "candidates": [],
+    "errors": [
+      "HTTP Error 429: Too many requests (f061ab2)",
+      "HTTP Error 429: Too Many Requests"
+    ]
+  },
+  {
+    "name": "醪糟小汤圆",
+    "queries": [
+      "醪糟小汤圆",
+      "tangyuan jiuniang"
+    ],
+    "candidates": [],
+    "errors": [
+      "HTTP Error 429: Too many requests (f061ab2)",
+      "HTTP Error 429: Too many requests (f061ab2)"
+    ]
+  },
+  {
+    "name": "鹰嘴豆炸饼",
+    "queries": [
+      "鹰嘴豆炸饼",
+      "falafel"
+    ],
+    "candidates": [],
+    "errors": [
+      "HTTP Error 429: Too many requests (f061ab2)",
+      "HTTP Error 429: Too Many Requests"
+    ]
+  },
+  {
+    "name": "麻油拌面",
+    "queries": [
+      "麻油拌面",
+      "sesame oil noodles"
+    ],
+    "candidates": [],
+    "errors": [
+      "HTTP Error 429: Too many requests (f061ab2)",
+      "HTTP Error 429: Too Many Requests"
+    ]
+  },
+  {
+    "name": "麻辣减脂荞麦面",
+    "queries": [
+      "麻辣减脂荞麦面"
+    ],
+    "candidates": [],
+    "errors": [
+      "HTTP Error 429: Too many requests (f061ab2)"
+    ]
+  },
+  {
+    "name": "凉拌油麦菜",
+    "queries": [
+      "凉拌油麦菜"
+    ],
+    "candidates": [],
+    "errors": [
+      "HTTP Error 429: Too many requests (f061ab2)"
+    ]
+  },
+  {
+    "name": "印度土豆花菜",
+    "queries": [
+      "印度土豆花菜",
+      "aloo gobi"
+    ],
+    "candidates": [],
+    "errors": [
+      "HTTP Error 429: Too many requests (f061ab2)",
+      "HTTP Error 429: Too many requests (f061ab2)"
+    ]
+  },
+  {
+    "name": "印度葫芦丸子",
+    "queries": [
+      "印度葫芦丸子",
+      "lauki kofta"
+    ],
+    "candidates": [],
+    "errors": [
+      "HTTP Error 429: Too Many Requests",
+      "HTTP Error 429: Too many requests (f061ab2)"
+    ]
+  },
+  {
+    "name": "水油焖蔬菜",
+    "queries": [
+      "水油焖蔬菜"
+    ],
+    "candidates": [],
+    "errors": [
+      "HTTP Error 429: Too many requests (f061ab2)"
+    ]
+  },
+  {
+    "name": "油醋爆蛋",
+    "queries": [
+      "油醋爆蛋"
+    ],
+    "candidates": [],
+    "errors": [
+      "HTTP Error 429: Too many requests (f061ab2)"
+    ]
+  },
+  {
+    "name": "炒土豆和胡萝卜蒸菜",
+    "queries": [
+      "炒土豆和胡萝卜蒸菜"
+    ],
+    "candidates": [],
+    "errors": [
+      "HTTP Error 429: Too Many Requests"
+    ]
+  },
+  {
+    "name": "炒茄子",
+    "queries": [
+      "炒茄子",
+      "Chinese stir fried eggplant"
+    ],
+    "candidates": [],
+    "errors": [
+      "HTTP Error 429: Too many requests (f061ab2)",
+      "HTTP Error 429: Too many requests (f061ab2)"
+    ]
+  },
+  {
+    "name": "炸洋葱花",
+    "queries": [
+      "炸洋葱花",
+      "blooming onion"
+    ],
+    "candidates": [],
+    "errors": [
+      "HTTP Error 429: Too Many Requests",
+      "HTTP Error 429: Too many requests (f061ab2)"
+    ]
+  },
+  {
+    "name": "蒲烧茄子",
+    "queries": [
+      "蒲烧茄子",
+      "eggplant kabayaki"
+    ],
+    "candidates": [],
+    "errors": [
+      "HTTP Error 429: Too many requests (f061ab2)",
+      "HTTP Error 429: Too Many Requests"
+    ]
+  },
+  {
+    "name": "金钱蛋",
+    "queries": [
+      "金钱蛋",
+      "Hunan fried eggs"
+    ],
+    "candidates": [],
+    "errors": [
+      "HTTP Error 429: Too many requests (f061ab2)",
+      "HTTP Error 429: Too many requests (f061ab2)"
+    ]
+  },
+  {
+    "name": "陕北熬豆角",
+    "queries": [
+      "陕北熬豆角"
+    ],
+    "candidates": [],
+    "errors": [
+      "HTTP Error 429: Too Many Requests"
+    ]
+  },
+  {
+    "name": "雷椒皮蛋",
+    "queries": [
+      "雷椒皮蛋",
+      "century eggs chili"
+    ],
+    "candidates": [],
+    "errors": [
+      "HTTP Error 429: Too many requests (f061ab2)",
+      "HTTP Error 429: Too many requests (f061ab2)"
+    ]
+  },
+  {
+    "name": "鸡蛋火腿炒黄瓜",
+    "queries": [
+      "鸡蛋火腿炒黄瓜",
+      "cucumber eggs ham"
+    ],
+    "candidates": [],
+    "errors": [
+      "HTTP Error 429: Too Many Requests",
+      "HTTP Error 429: Too many requests (f061ab2)"
+    ]
+  },
+  {
+    "name": "蒸箱鸡蛋羹",
+    "queries": [
+      "蒸箱鸡蛋羹",
+      "Chinese steamed eggs"
+    ],
+    "candidates": [],
+    "errors": [
+      "HTTP Error 429: Too many requests (f061ab2)",
+      "HTTP Error 429: Too Many Requests"
+    ]
+  },
+  {
+    "name": "鸡蛋花",
+    "queries": [
+      "鸡蛋花",
+      "egg drop soup"
+    ],
+    "candidates": [],
+    "errors": [
+      "HTTP Error 429: Too many requests (f061ab2)",
+      "HTTP Error 429: Too many requests (f061ab2)"
+    ]
+  }
+]

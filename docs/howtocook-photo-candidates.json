@@ -1,0 +1,46 @@
+[
+  {
+    "id": "htc:酸梅汤（半成品加工）",
+    "name": "酸梅汤（半成品加工）",
+    "url": "https://commons.wikimedia.org/wiki/File:Sour_plum_drink.jpg",
+    "author": "用心阁/Yongxinge",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "checkedAt": "2026-12-21",
+    "status": "rejected",
+    "reason": "已下载并核图，但照片为瓶装成品品牌包装，不代表本站固体饮料冲调方法，未采用"
+  },
+  {
+    "id": "htc:利提巧卡",
+    "name": "利提巧卡",
+    "url": "https://commons.wikimedia.org/wiki/File:Fried_Litti_with_Baigan_Bharta.jpg",
+    "author": "Neha Sonal",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "checkedAt": "2026-12-21",
+    "status": "accepted",
+    "reason": "已采用官方缩略图，同菜炸制版本配茄子泥；站内注明与本页烤制方法的差异"
+  },
+  {
+    "id": "htc:糖醋汁",
+    "name": "糖醋汁",
+    "url": "https://commons.wikimedia.org/wiki/File:Chinese_Sweet_and_Sour_Sauce.JPG",
+    "author": "Miansari66",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "checkedAt": "2026-12-21",
+    "status": "rejected",
+    "reason": "已下载并核图，但照片为含配菜的红色糖醋版本，与本站糖醋汁原料不能明确对应，未采用"
+  },
+  {
+    "id": "htc:鸡蛋花",
+    "name": "鸡蛋花",
+    "url": "https://commons.wikimedia.org/wiki/File:Egg_drop_soup_(cropped).jpg",
+    "author": "Stu Spivack",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "checkedAt": "2026-12-21",
+    "status": "accepted",
+    "reason": "已采用官方缩略图，仅参考蛋花形态；站内注明图中汤底与本页清水冲调方法的差异"
+  }
+]

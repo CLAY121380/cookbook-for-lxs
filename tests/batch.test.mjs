@@ -18,7 +18,7 @@ test('图文库支持完整六道换批，升级外链菜保留偏好映射，�
     const oldId = attrs.match(/data-source-id="([^"]+)"/)[1];
     assert.ok(!extraDishes.some(r => r.id === oldId));
   }
-  assert.equal(native.length + extraDishes.length,124);
+  assert.equal(native.length + extraDishes.length,374);
 });
 test('换一批确实换菜，足够时六道全部不同，且不修改目录', () => {
   const previous = pool.slice(0,6), snapshot = [...pool];

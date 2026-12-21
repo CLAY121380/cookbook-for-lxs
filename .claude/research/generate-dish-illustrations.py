@@ -140,19 +140,15 @@ def draw(name):
     return finish(parts,name,description)
 
 
-path=ROOT/'docs/recipes.json';records=json.loads(path.read_text())
-for name in TARGETS:
-    record=next(r for r in records if r['name']==name)
-    dest=OUT/(record['anchor']+'.svg');dest.write_text(draw(name),encoding='utf-8')
-    record['image']='images/generated/'+dest.name
-    record['imageCredit']={'kind':'illustration','author':'本站原创制图','title':name+'成品示意图','license':'原创成品插图 · 非实拍','licenseUrl':'./generated-images.md','url':'./'+record['image'],'description':'按本站菜谱主要食材与成品形态程序绘制的原创SVG插图，非实拍照片；未使用第三方图片。','changes':'原创矢量绘制；示意，不用于判断份量、营养或熟透程度'}
-    record.pop('imageError',None)
-    if name=='蒜苔炒肉末':
-        for section in record['sections']:
-            if section['title']=='操作':
-                for block in section['blocks']:
-                    if block['text'].startswith('五花肉切 5mm') or '五花肉切成 5mm' in block['text']:
-                        block['text']='五花肉切成细小肉末，备用。'
-                        record['contentNote']='原文此步写“切成丝状”，与菜名“肉末”不一致；本站仅将此步纠正为切末，其余做法保留。'
-path.write_text(json.dumps(records,ensure_ascii=False,indent=2)+'\n')
-print(json.dumps({'generated':TARGETS,'photos':12+sum(bool(r['image']) and r.get('imageCredit',{}).get('kind')!='illustration' for r in records),'illustrations':sum(r.get('imageCredit',{}).get('kind')=='illustration' for r in records),'missing':sum(not r['image'] for r in records)},ensure_ascii=False))
+if __name__ == '__main__':
+    path=ROOT/'docs/recipes.json';records=json.loads(path.read_text())
+    generated=[]
+    for name in TARGETS:
+        record=next(r for r in records if r['name']==name)
+        if record['image']: continue
+        dest=OUT/(record['anchor']+'.svg');dest.write_text(draw(name),encoding='utf-8')
+        record['image']='images/generated/'+dest.name
+        record['imageCredit']={'kind':'illustration','author':'本站原创制图','title':name+'成品示意图','license':'原创成品插图 · 非实拍','licenseUrl':'./generated-images.md','url':'./'+record['image'],'description':'按本站菜谱主要食材与成品形态程序绘制的原创SVG插图，非实拍照片；未使用第三方图片。','changes':'原创矢量绘制；示意，不用于判断份量、营养或熟透程度'}
+        generated.append(name)
+    path.write_text(json.dumps(records,ensure_ascii=False,indent=2)+'\n')
+    print(json.dumps({'generated':generated,'missing':sum(not r['image'] for r in records)},ensure_ascii=False))

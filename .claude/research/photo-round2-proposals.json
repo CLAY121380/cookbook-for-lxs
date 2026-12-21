@@ -1,0 +1,390 @@
+{
+  "proposals": [
+    {
+      "id": "htc:乡村啤酒鸭",
+      "name": "乡村啤酒鸭",
+      "image": "images/catalog/htc-f7deb54607-photo.jpg",
+      "imageCredit": {
+        "author": "Joy",
+        "title": "Beer duck",
+        "url": "https://www.flickr.com/photos/joyosity/3157938447/",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+        "changes": "按公开许可图源提供的图片版本转载，未主动裁剪或改作；同菜成品外观参考，配料和用量以站内原文为准。"
+      }
+    },
+    {
+      "id": "htc:姜葱捞鸡",
+      "name": "姜葱捞鸡",
+      "image": "images/catalog/htc-536301a100-photo.jpg",
+      "imageCredit": {
+        "author": "stu_spivack",
+        "title": "chicken with ginger and scallion",
+        "url": "https://www.flickr.com/photos/stuart_spivack/14701393404/",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "changes": "按公开许可图源提供的图片版本转载，未主动裁剪或改作；同菜成品外观参考，配料和用量以站内原文为准。"
+      }
+    },
+    {
+      "id": "htc:小炒肉",
+      "name": "小炒肉",
+      "image": "images/catalog/htc-fdca766bb4-photo.jpg",
+      "imageCredit": {
+        "author": "Freshly Diced",
+        "title": "Mrs. Hunan • Hong Kong",
+        "url": "https://www.flickr.com/photos/freshlydiced/10227239473/",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+        "changes": "按公开许可图源提供的图片版本转载，未主动裁剪或改作；同菜成品外观参考，配料和用量以站内原文为准。"
+      }
+    },
+    {
+      "id": "htc:燕麦鸡蛋饼",
+      "name": "燕麦鸡蛋饼",
+      "image": "images/catalog/htc-116c65d10f-photo.jpg",
+      "imageCredit": {
+        "author": "Stacy Spensley",
+        "title": "oatmeal pancakes",
+        "url": "https://www.flickr.com/photos/notahipster/4335314624/",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+        "changes": "按公开许可图源提供的图片版本转载，未主动裁剪或改作；同菜成品外观参考，配料和用量以站内原文为准。"
+      }
+    },
+    {
+      "id": "htc:空气炸锅脆皮现腌炸鸡",
+      "name": "空气炸锅脆皮现腌炸鸡",
+      "image": "images/catalog/htc-19cd8258b0-photo.jpg",
+      "imageCredit": {
+        "author": "Jan Helebrant",
+        "title": "food_airfryer007_chicken_thigh_french_fries",
+        "url": "https://www.flickr.com/photos/96541566@N06/53611178185/",
+        "license": "CC0 1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "changes": "按公开许可图源提供的图片版本转载，未主动裁剪或改作；同菜成品外观参考，配料和用量以站内原文为准。"
+      }
+    },
+    {
+      "id": "htc:空气炸锅面包片",
+      "name": "空气炸锅面包片",
+      "image": "images/catalog/htc-1ca18860bb-photo.jpg",
+      "imageCredit": {
+        "author": "Kanesue",
+        "title": "Toasted bread",
+        "url": "https://www.flickr.com/photos/kanesue/52972870949/",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+        "changes": "按公开许可图源提供的图片版本转载，未主动裁剪或改作；同菜成品外观参考，配料和用量以站内原文为准。原图为同菜烤吐司成品，不代表本次空气炸锅操作实拍。"
+      }
+    },
+    {
+      "id": "htc:蒸卤面",
+      "name": "蒸卤面",
+      "image": "images/catalog/htc-5bdd18b18d-photo.jpg",
+      "imageCredit": {
+        "author": "stu_spivack",
+        "title": "steamed noodles",
+        "url": "https://www.flickr.com/photos/stuart_spivack/301632082/",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "changes": "按公开许可图源提供的图片版本转载，未主动裁剪或改作；同菜成品外观参考，配料和用量以站内原文为准。"
+      }
+    },
+    {
+      "id": "htc:枝竹羊腩煲",
+      "name": "枝竹羊腩煲",
+      "image": "images/catalog/htc-276cb4e55c-photo.jpg",
+      "imageCredit": {
+        "author": "Kansir",
+        "title": "羊腩煲",
+        "url": "https://www.flickr.com/photos/kansirnet/299414798/",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+        "changes": "按公开许可图源提供的图片版本转载，未主动裁剪或改作；同菜成品外观参考，配料和用量以站内原文为准。"
+      }
+    },
+    {
+      "id": "htc:麻辣香锅",
+      "name": "麻辣香锅",
+      "image": "images/catalog/htc-89f89e49cf-photo.jpg",
+      "imageCredit": {
+        "author": "Tomoko Tsutsui",
+        "title": "麻辣香鍋",
+        "url": "https://www.flickr.com/photos/jaggyboss/13380543514/",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "changes": "按公开许可图源提供的图片版本转载，未主动裁剪或改作；同菜成品外观参考，配料和用量以站内原文为准。"
+      }
+    },
+    {
+      "id": "htc:汤面",
+      "name": "汤面",
+      "image": "images/catalog/htc-9510e2e472-photo.jpg",
+      "imageCredit": {
+        "author": "chia ying Yang",
+        "title": "It's called 陽春麵",
+        "url": "https://www.flickr.com/photos/enixii/1506705968/",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+        "changes": "按公开许可图源提供的图片版本转载，未主动裁剪或改作；同菜成品外观参考，配料和用量以站内原文为准。原图为阳春面清汤面版本；配料及用量以站内正文为准。"
+      }
+    },
+    {
+      "id": "htc:胡萝卜甜糕",
+      "name": "胡萝卜甜糕",
+      "image": "images/catalog/htc-05b77ebcc8-photo.jpg",
+      "imageCredit": {
+        "author": "Enigma410",
+        "title": "Gajar ka halwa topped with cashew nuts.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Gajar_ka_halwa_topped_with_cashew_nuts.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "changes": "按公开许可图源提供的图片版本转载，未主动裁剪或改作；同菜成品外观参考，配料和用量以站内原文为准。"
+      }
+    },
+    {
+      "id": "htc:热干面",
+      "name": "热干面",
+      "image": "images/catalog/htc-626a1fba7c-photo.jpg",
+      "imageCredit": {
+        "author": "ZhengZhou",
+        "title": "Hot Dry Noodles.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Hot_Dry_Noodles.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "changes": "按公开许可图源提供的图片版本转载，未主动裁剪或改作；同菜成品外观参考，配料和用量以站内原文为准。"
+      }
+    },
+    {
+      "id": "htc:泰国手标红茶",
+      "name": "泰国手标红茶",
+      "image": "images/catalog/htc-ee235ce231-photo.jpg",
+      "imageCredit": {
+        "author": "Takeaway",
+        "title": "Cha yen.JPG",
+        "url": "https://commons.wikimedia.org/wiki/File:Cha_yen.JPG",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "changes": "按公开许可图源提供的图片版本转载，未主动裁剪或改作；同菜成品外观参考，配料和用量以站内原文为准。原图为泰式奶茶成品，不代表本次制作实拍或对手标品牌的认证。"
+      }
+    },
+    {
+      "id": "htc:奶茶",
+      "name": "奶茶",
+      "image": "images/catalog/htc-ecded626ff-photo.jpg",
+      "imageCredit": {
+        "author": "pan vanessa",
+        "title": "奶茶...",
+        "url": "https://www.flickr.com/photos/kalaok/14185031420/",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+        "changes": "按公开许可图源提供的版本转载，未主动裁剪或改作；同菜成品外观参考，用料与份量以原文为准。"
+      }
+    },
+    {
+      "id": "htc:酸梅汤（半成品加工）",
+      "name": "酸梅汤（半成品加工）",
+      "image": "images/catalog/htc-3fb7621abd-photo.jpg",
+      "imageCredit": {
+        "author": "李 季霖",
+        "title": "酸梅湯",
+        "url": "https://www.flickr.com/photos/wishmebehappy/12945849714/",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "changes": "按公开许可图源提供的版本转载，未主动裁剪或改作；同菜成品外观参考，用料与份量以原文为准。"
+      }
+    },
+    {
+      "id": "htc:红芸豆拌饭",
+      "name": "红芸豆拌饭",
+      "image": "images/catalog/htc-180f2062bc-photo.jpg",
+      "imageCredit": {
+        "author": "chamko rani",
+        "title": "rajma chawal with chopsticks",
+        "url": "https://www.flickr.com/photos/chamkorani/3819680934/",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "changes": "按公开许可图源提供的版本转载，未主动裁剪或改作；同菜成品外观参考，用料与份量以原文为准。原图为同菜的红芸豆咖喱拌饭，份量以站内原文为准。"
+      }
+    },
+    {
+      "id": "htc:牛奶燕麦",
+      "name": "牛奶燕麦",
+      "image": "images/catalog/htc-8eb8d8d473-photo.jpg",
+      "imageCredit": {
+        "author": "とりどり",
+        "title": "Oatmeal",
+        "url": "https://www.flickr.com/photos/183837926@N03/49654044897/",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "changes": "按公开许可图源提供的版本转载，未主动裁剪或改作；同菜成品外观参考，用料与份量以原文为准。"
+      }
+    },
+    {
+      "id": "htc:虎皮肘子",
+      "name": "虎皮肘子",
+      "image": "images/catalog/htc-226ef9cee7-photo.jpg",
+      "imageCredit": {
+        "author": "Charles Haynes",
+        "title": "Braised Pork Hock",
+        "url": "https://www.flickr.com/photos/haynes/4246400155/",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "changes": "按公开许可图源提供的版本转载，未主动裁剪或改作；同菜成品外观参考，用料与份量以原文为准。 原图为红烧肘子切片出品，未注明是否做过虎皮处理；仅作肘子外观参考，具体虎皮工艺按原文执行，非本次配方实拍。"
+      }
+    },
+    {
+      "id": "htc:微波炉荷包蛋",
+      "name": "微波炉荷包蛋",
+      "image": "images/catalog/htc-1bae0d278d-photo.jpg",
+      "imageCredit": {
+        "author": "Annie Mole",
+        "title": "Poached Eggs on Crumpets",
+        "url": "https://www.flickr.com/photos/anniemole/3278735040/",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+        "changes": "按公开许可图源提供的版本转载，未主动裁剪或改作；同菜成品外观参考，用料与份量以原文为准。原图为同菜的微波水波蛋配面包版本，配菜不计入本页用料。"
+      }
+    },
+    {
+      "id": "htc:米粥",
+      "name": "米粥",
+      "image": "images/catalog/htc-0693af7e67-photo.jpg",
+      "imageCredit": {
+        "author": "李 季霖",
+        "title": "白粥",
+        "url": "https://www.flickr.com/photos/f097653195040/52186763832/",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "changes": "按公开许可图源提供的版本转载，未主动裁剪或改作；同菜成品外观参考，用料与份量以原文为准。"
+      }
+    }
+  ],
+  "results": [
+    {
+      "name": "乡村啤酒鸭",
+      "installed": true
+    },
+    {
+      "name": "姜葱捞鸡",
+      "installed": true
+    },
+    {
+      "name": "小炒肉",
+      "installed": true
+    },
+    {
+      "name": "燕麦鸡蛋饼",
+      "installed": true
+    },
+    {
+      "name": "牛奶燕麦",
+      "error": "非完整照片：b'\\xff\\xd8\\xff\\xe1\\x00(Exif\\x00\\x00'，162556 字节"
+    },
+    {
+      "name": "空气炸锅脆皮现腌炸鸡",
+      "installed": true
+    },
+    {
+      "name": "空气炸锅面包片",
+      "installed": true
+    },
+    {
+      "name": "蒸卤面",
+      "installed": true
+    },
+    {
+      "name": "虎皮肘子",
+      "error": "非完整照片：b'\\xff\\xd8\\xff\\xe1\\x00(Exif\\x00\\x00'，98290 字节"
+    },
+    {
+      "name": "枝竹羊腩煲",
+      "installed": true
+    },
+    {
+      "name": "麻辣香锅",
+      "installed": true
+    },
+    {
+      "name": "汤面",
+      "installed": true
+    },
+    {
+      "name": "胡萝卜甜糕",
+      "installed": true
+    },
+    {
+      "name": "微波炉荷包蛋",
+      "error": "非完整照片：b\"\\xff\\xd8\\xff\\xe1'\\xabExif\\x00\\x00\"，1119448 字节"
+    },
+    {
+      "name": "热干面",
+      "installed": true
+    },
+    {
+      "name": "酸梅汤（半成品加工）",
+      "error": "HTTP Error 429: Too many requests (f061ab2)"
+    },
+    {
+      "name": "利提巧卡",
+      "error": "HTTP Error 429: Too many requests (f061ab2)"
+    },
+    {
+      "name": "奶茶",
+      "error": "HTTP Error 429: Too many requests (f061ab2)"
+    },
+    {
+      "name": "泰国手标红茶",
+      "installed": true
+    },
+    {
+      "name": "红芸豆拌饭",
+      "error": "非完整照片：b'\\xff\\xd8\\xff\\xe17gExif\\x00\\x00'，2443026 字节"
+    },
+    {
+      "name": "米粥",
+      "error": "HTTP Error 429: Too many requests (f061ab2)"
+    },
+    {
+      "name": "番茄红酱",
+      "error": "HTTP Error 429: Too many requests (f061ab2)"
+    },
+    {
+      "name": "糖醋汁",
+      "error": "HTTP Error 429: Too many requests (f061ab2)"
+    },
+    {
+      "name": "鸡蛋花",
+      "error": "HTTP Error 429: Too many requests (f061ab2)"
+    },
+    {
+      "name": "奶茶",
+      "installed": true
+    },
+    {
+      "name": "酸梅汤（半成品加工）",
+      "installed": true
+    },
+    {
+      "name": "红芸豆拌饭",
+      "installed": true
+    },
+    {
+      "name": "牛奶燕麦",
+      "installed": true
+    },
+    {
+      "name": "虎皮肘子",
+      "installed": true
+    },
+    {
+      "name": "微波炉荷包蛋",
+      "installed": true
+    },
+    {
+      "name": "米粥",
+      "installed": true
+    }
+  ]
+}
