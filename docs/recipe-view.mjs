@@ -33,6 +33,7 @@ export function makeRecipe(data, aliases = []) {
     const p = node('p', '配图：本站原创成品插图，非实拍。'), picture = node('a', '查看插图'), note = node('a', '绘制说明');
     picture.href = data.imageCredit.url; note.href = data.imageCredit.licenseUrl;
     p.append(picture, ' · ', note, '。仅作外观示意，份量和成熟度以文字做法为准。'); body.append(p);
+    if (data.imageCredit.searchNote) body.append(node('p', `图源检索说明：${data.imageCredit.searchNote}`));
   } else if (data.imageCredit) {
     const credit = data.imageCredit, p = node('p', `照片：${credit.author}，`), original = node('a', '原图'), terms = node('a', credit.license);
     original.href = credit.url; if (credit.title) original.textContent = `原图《${credit.title}》`;

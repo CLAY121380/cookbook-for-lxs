@@ -4,11 +4,16 @@ import {readFile} from 'node:fs/promises';
 const records = JSON.parse(await readFile(new URL('../docs/recipes.json',import.meta.url),'utf8'));
 const targets = ['金针菇日本豆腐煲','白菜猪肉炖粉条','葱烧鸡腿','蒜苔炒肉末','白萝卜丝汤','黄瓜皮蛋汤','桂圆红枣粥'];
 
-test('七个缺图菜完整接入原创插图，摄影图片数量保持117，不冒充实拍', () => {
-  assert.equal(records.filter(r=>!r.image).length,0);
-  const drawn=records.filter(r=>r.imageCredit?.kind==='illustration');
+const coverage = JSON.parse(await readFile(new URL('../docs/howtocook-coverage.json',import.meta.url),'utf8'));
+const originalAnchors = new Set(coverage.entries.filter(r=>r.mode==='existing-json').map(r=>r.anchor));
+const original = records.filter(r=>originalAnchors.has(r.anchor));
+
+test('旧112道原文及七张插图保留，原有117道摄影图片不冒充实拍', () => {
+  assert.equal(original.length,112);
+  assert.equal(original.filter(r=>!r.image).length,0);
+  const drawn=original.filter(r=>r.imageCredit?.kind==='illustration');
   assert.deepEqual(new Set(drawn.map(r=>r.name)),new Set(targets));
-  assert.equal(records.filter(r=>r.image&&r.imageCredit?.kind!=='illustration').length+12,117);
+  assert.equal(original.filter(r=>r.image&&r.imageCredit?.kind!=='illustration').length+12,117);
   for(const r of drawn){
     assert.match(r.image,/^images\/generated\/[\w-]+\.svg$/);
     assert.equal(r.imageCredit.author,'本站原创制图');

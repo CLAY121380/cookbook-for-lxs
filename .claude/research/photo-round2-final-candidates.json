@@ -1,0 +1,53 @@
+{
+  "proposals": [
+    {
+      "id": "htc:微波葱姜黑鳕鱼",
+      "name": "微波葱姜黑鳕鱼",
+      "image": "images/catalog/htc-c2113a4d8b-photo-0562dabf2a.jpg",
+      "imageCredit": {
+        "author": "Dana L. Brown",
+        "title": "Sablefish simmered in ginger, soy, sake, and rice vin. Garnished w/ sesame seeds, dark sesame oil, maldon salt, and scallions",
+        "url": "https://www.flickr.com/photos/danalbrown/49008570738/",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "changes": "按公开许可图源提供的版本转载，未主动裁剪或改作；同菜成品外观参考，调味与份量以本站原文为准，非本次配方实拍。 原图为姜、酱油、清酒炖煮的黑鳕鱼，不能据此推断微波炉操作时长。"
+      }
+    },
+    {
+      "id": "htc:酸梅汤（半成品加工）",
+      "name": "酸梅汤（半成品加工）",
+      "image": "images/catalog/htc-3fb7621abd-photo-3e01e6e484.jpg",
+      "imageCredit": {
+        "author": "Minako Kubo",
+        "title": "Sour Plum Juice Tastes Good",
+        "url": "https://www.flickr.com/photos/minyako/1036571650/",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+        "changes": "按公开许可图源提供的版本转载，未主动裁剪或改作；同菜成品外观参考，调味与份量以本站原文为准，非本次配方实拍。"
+      }
+    },
+    {
+      "id": "htc:奥尔良风味烤鸡腿",
+      "name": "奥尔良风味烤鸡腿",
+      "image": "images/catalog/htc-19cd8258b0-photo-c328af9e1c.jpg",
+      "imageCredit": {
+        "author": "Jan Helebrant",
+        "title": "food_airfryer007_chicken_thigh_french_fries",
+        "url": "https://www.flickr.com/photos/96541566@N06/53611178185/",
+        "license": "CC0 1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "changes": "按公开许可图源提供的图片版本转载，未主动裁剪或改作；同菜成品外观参考，配料和用量以站内原文为准。 原图是空气烤制鸡大腿，未说明奥尔良腌料；本页使用手枪腿和奥尔良调味，以文字为准，不作为本次配方实拍。"
+      }
+    }
+  ],
+  "results": [
+    {
+      "name": "微波葱姜黑鳕鱼",
+      "installed": true
+    },
+    {
+      "name": "酸梅汤（半成品加工）",
+      "installed": true
+    }
+  ]
+}

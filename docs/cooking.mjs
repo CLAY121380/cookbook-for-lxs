@@ -1,38 +1,59 @@
 export function checkedSteps(count, saved) {
-  return new Set(Array.isArray(saved) ? saved.filter(n => Number.isInteger(n) && n >= 0 && n < count) : []);
+    return new Set(Array.isArray(saved) ? saved.filter(n => Number.isInteger(n) && n >= 0 && n < count) : []);
 }
 
 export function initCooking(recipe, read, save) {
-  const steps = [...recipe.detail.querySelectorAll('ol > li')];
-  if (!steps.length) return;
-  const key = `steps:${recipe.id}`, checked = checkedSteps(steps.length, read(key));
-  const panel = document.createElement('div'); panel.className = 'cooking-progress';
-  const status = document.createElement('p'); status.setAttribute('role', 'status');
-  const warning = document.createElement('p'); warning.className = 'feature-warning'; warning.hidden = true;
-  warning.setAttribute('role', 'status');
-  const reset = document.createElement('button'); reset.type = 'button'; reset.textContent = '重新做这道菜';
-  panel.append(status, reset, warning); steps[0].parentElement.before(panel);
-  function render() {
-    const next = steps.findIndex((_, i) => !checked.has(i));
-    status.textContent = `${checked.size}/${steps.length} 步完成${next < 0 ? '，可以开饭了。' : `，下一步：第 ${next + 1} 步。`}`;
-    reset.disabled = !checked.size;
+    const steps = [...recipe.detail.querySelectorAll('ol > li')].filter(step => !step.closest('.source-version'));
+    if (!steps.length) return;
+    const key = `steps:${recipe.id}`, checked = checkedSteps(steps.length, read(key));
+    const panel = document.createElement('div');
+    panel.className = 'cooking-progress';
+    const status = document.createElement('p');
+    status.setAttribute('role', 'status');
+    const warning = document.createElement('p');
+    warning.className = 'feature-warning';
+    warning.hidden = true;
+    warning.setAttribute('role', 'status');
+    const reset = document.createElement('button');
+    reset.type = 'button';
+    reset.textContent = '重新做这道菜';
+    panel.append(status, reset, warning);
+    steps[0].parentElement.before(panel);
+
+    function render() {
+        const next = steps.findIndex((_, i) => !checked.has(i));
+        status.textContent = `${checked.size}/${steps.length} 步完成${next < 0 ? '，可以开饭了。' : `，下一步：第 ${next + 1} 步。`}`;
+        reset.disabled = !checked.size;
+        steps.forEach((step, i) => {
+            step.querySelector('input').checked = checked.has(i);
+            step.classList.toggle('step-done', checked.has(i));
+            step.classList.toggle('step-current', i === next);
+        });
+    }
+
+    function persist() {
+        warning.hidden = save(key, [...checked]);
+        warning.textContent = warning.hidden ? '' : '步骤进度暂时无法保存，刷新后可能丢失。';
+        render();
+    }
+
     steps.forEach((step, i) => {
-      step.querySelector('input').checked = checked.has(i);
-      step.classList.toggle('step-done', checked.has(i)); step.classList.toggle('step-current', i === next);
+        const text = document.createElement('span');
+        text.append(...step.childNodes);
+        const input = document.createElement('input');
+        input.type = 'checkbox';
+        input.setAttribute('aria-label', `${recipe.name}第 ${i + 1} 步完成`);
+        input.onchange = () => {
+            if (input.checked) checked.add(i); else checked.delete(i);
+            persist();
+        };
+        const label = document.createElement('label');
+        label.append(input, text);
+        step.append(label);
     });
-  }
-  function persist() {
-    warning.hidden = save(key, [...checked]);
-    warning.textContent = warning.hidden ? '' : '步骤进度暂时无法保存，刷新后可能丢失。';
+    reset.onclick = () => {
+        checked.clear();
+        persist();
+    };
     render();
-  }
-  steps.forEach((step, i) => {
-    const text = document.createElement('span'); text.append(...step.childNodes);
-    const input = document.createElement('input'); input.type = 'checkbox';
-    input.setAttribute('aria-label', `${recipe.name}第 ${i + 1} 步完成`);
-    input.onchange = () => { if (input.checked) checked.add(i); else checked.delete(i); persist(); };
-    const label = document.createElement('label'); label.append(input, text); step.append(label);
-  });
-  reset.onclick = () => { checked.clear(); persist(); };
-  render();
 }

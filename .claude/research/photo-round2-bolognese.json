@@ -1,0 +1,19 @@
+{
+  "result": {
+    "name": "番茄红酱",
+    "installed": true
+  },
+  "proposal": {
+    "id": "htc:番茄红酱",
+    "name": "番茄红酱",
+    "image": "images/catalog/htc-21cfd00063-photo.jpg",
+    "imageCredit": {
+      "author": "Tommy Leung",
+      "title": "Bolognese sauce",
+      "url": "https://www.flickr.com/photos/gafell/50925319717/",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "changes": "原图为同菜的意式牛肉肉酱成品，不是纯番茄酱；按公开许可转载，未主动裁剪或改作，配料和份量以本站原文为准"
+    }
+  }
+}
