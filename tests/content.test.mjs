@@ -12,7 +12,12 @@ test('每道菜有唯一入口、可选主料、图片、步骤和出处，无�
   for(const [,attrs,body] of details) {
     const attr = key => attrs.match(new RegExp(`\\b${key}="([^"]+)"`))?.[1];
     const id = attr('id'); assert.match(id,/^[\w-]+$/); assert.ok(!ids.has(id)); ids.add(id);
-    for(const main of attr('data-main').split(',')) assert.ok(available.has(main),`${id}：食材库里缺 ${main}`);
+    const required = [...body.matchAll(/<li data-ingredient="([^"]+)">[^<]+<\/li>/g)].map(m => m[1]);
+    assert.ok(required.length > 0 && new Set(required).size === required.length, id);
+    for(const main of attr('data-main').split(',')) {
+      assert.ok(available.has(main),`${id}：食材库里缺 ${main}`);
+      assert.ok(required.includes(main), `${id}：主料 ${main} 没有用量行`);
+    }
     assert.ok(Number(attr('data-minutes'))>0);assert.ok(['neutral','hot','cold'].includes(attr('data-weather')));
     const image = body.match(/<img\b[^>]*\bsrc="(images\/[^"]+)"/)?.[1];assert.ok(image);assert.ok((await stat(asset(image))).size>1000);
     assert.match(body,/class="recipe-name"/);assert.match(body,/<ol\b/);assert.match(body,/href="https:\/\//);

@@ -9,6 +9,23 @@ const recipes = Array.from({length: 6}, (_, i) => ({id: `dish-${i}`, main: ['鸡
 const ranked = rankRecipes(recipes,new Set(),new Set(),null,null);
 const ids = picks => picks.map(item => item.recipe.id);
 
+test('正餐在合格候选内逐日轮换，副推保留饮品；仅有饮品甜品也可主推', () => {
+  const entries = ['饮品', '肉类', '甜品', '蛋类', '酱料'].map((type, id) => ({recipe: {id, type}}));
+  const expected = new Set([1, 3]);
+  const heroes = new Set(), sideTypes = new Set();
+  for (let day = 1; day <= 10; day++) {
+    const picks = dailyPicks(entries, new Date(2026, 0, day));
+    assert.ok(expected.has(picks[0].recipe.id));
+    assert.equal(new Set(ids(picks)).size, 3);
+    heroes.add(picks[0].recipe.id);
+    picks.slice(1).forEach(p => sideTypes.add(p.recipe.type));
+  }
+  assert.deepEqual(heroes, expected);
+  assert.ok(sideTypes.has('饮品'));
+  const treats = entries.filter(p => ['饮品', '甜品'].includes(p.recipe.type));
+  assert.deepEqual(new Set(dailyPicks(treats)), new Set(treats));
+});
+
 test('同一本地日期刷新保持一致，跨UTC日期也不换菜，不修改候选顺序', () => {
   const before = ids(ranked);
   const first = dailyPicks(ranked,new Date(2026,0,31,0));

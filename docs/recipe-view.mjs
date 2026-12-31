@@ -1,5 +1,34 @@
 const node = (tag, text) => { const n = document.createElement(tag); if (text) n.textContent = text; return n; };
 
+function appendBlocks(parent, blocks) {
+  let list, listKind, sourceIndex = 0, actionCount = 0;
+  for (const [index, block] of blocks.entries()) {
+    const step = block.kind === 'step';
+    const numbered = step ? sourceIndex++ : null;
+    // 短分组名称可能也用了原文的列表标记。含动作指示的引导句仍可勾选。
+    const stage = step && index < blocks.length - 1 &&
+      /^[\p{Script=Han}]{1,9}(?:（[^（）]{1,4}）)?[:：]$/u.test(block.text) &&
+      !/^(放入|依次|先把|请|根据|加入|倒入)/.test(block.text);
+    if (stage || (block.kind !== 'item' && !step)) {
+      parent.append(node(stage || block.kind === 'heading' ? 'h4' : 'p', block.text));
+      listKind = null;
+      continue;
+    }
+    if (listKind !== block.kind) {
+      list = node(step ? 'ol' : 'ul');
+      if (step) list.start = actionCount + 1;
+      parent.append(list);
+      listKind = block.kind;
+    }
+    const item = node('li', block.optional ? block.text + '（可选）' : block.text);
+    if (step) {
+      item.dataset.stepIndex = String(numbered);
+      actionCount++;
+    }
+    list.append(item);
+  }
+}
+
 export function makeRecipe(data, aliases = []) {
   const detail = node('details'); detail.className = 'recipe'; detail.id = data.anchor; detail.hidden = true;
   const summary = node('summary'); let image = null;
@@ -15,17 +44,22 @@ export function makeRecipe(data, aliases = []) {
   const meta = node('span', `${data.minutes ? `约 ${data.minutes} 分钟` : '总耗时未提供'} · ${data.type} · 份量按原文${data.imageCredit?.kind === 'illustration' ? ' · 原创插图，非实拍' : ''}`); meta.className = 'recipe-meta';
   copy.append(name, meta); summary.append(copy); detail.append(summary);
   const body = node('div');
-  for (const section of data.sections) {
-    body.append(node('h3', section.title === '计算' ? '用量 · 按原文份量' : section.title === '操作' ? '做法' : section.title));
-    let list = null, currentKind = null;
-    for (const block of section.blocks) {
-      if (block.kind === 'step' || block.kind === 'item') {
-        if (currentKind !== block.kind) { list = node(block.kind === 'step' ? 'ol' : 'ul'); body.append(list); }
-        list.append(node('li', block.text));
-      } else { body.append(node(block.kind === 'heading' ? 'h4' : 'p', block.text)); list = null; }
-      currentKind = block.kind;
+  const notes = node('details'); notes.className = 'recipe-notes';
+  notes.append(node('summary', '备料原文、工具与说明'));
+  for (const title of ['计算', '操作']) {
+    const section = data.sections.find(s => s.title === title);
+    if (!section) continue;
+    body.append(node('h3', title === '计算' ? '用料与份量' : '做法'));
+    appendBlocks(body, section.blocks);
+    if (title === '计算' && data.unquantified?.length) {
+      body.append(node('p', '另备（原文未单列用量）：' + data.unquantified.join('、')));
     }
   }
+  for (const section of data.sections.filter(s => s.title !== '计算' && s.title !== '操作')) {
+    notes.append(node('h4', section.title));
+    appendBlocks(notes, section.blocks);
+  }
+  body.append(notes);
   if (data.contentNote) body.append(node('p', `站内纠错：${data.contentNote}`));
   const source = node('p', data.contentNote ? '做法与用量整理自 ' : '做法与用量转载自 '), link = node('a', `HowToCook · ${data.name}`); link.href = data.source;
   const license = node('a', 'Unlicense'); license.href = './howtocook-LICENSE.txt'; source.append(link, '，', license, '。总耗时按原文估计，泡发、腌制等等待时间仍以步骤为准。'); body.append(source);

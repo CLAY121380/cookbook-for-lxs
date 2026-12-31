@@ -1,16 +1,17 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
+import {readFile} from 'node:fs/promises';
+import {createContext, runInContext} from 'node:vm';
 import {nextBatch} from '../docs/batch.mjs';
 
 const pool = Array.from({length:12}, (_,i) => ({id:`dish-${i}`}));
 test('图文库支持完整六道换批，升级外链菜保留偏好映射，总目录不增加重复权重', async () => {
-  const {readFile} = await import('node:fs/promises');
   const {extraDishes} = await import('../docs/dishes.mjs');
   const html = await readFile(new URL('../docs/index.html',import.meta.url),'utf8');
   const native = [...html.matchAll(/<details\b([^>]*\bclass="recipe"[^>]*)>/g)].map(m=>m[1]);
   assert.ok(native.length >= 12);
   assert.equal(native.filter(attrs => !/\bhidden\b/.test(attrs)).length,6,'不运行脚本时也只显示默认六道');
-  assert.match(html,/<button id="change-batch" class="primary batch-button"[^>]*>换一批<\/button>/);
+  assert.match(html,/<button id="change-batch" class="primary batch-button"[^>]*>\s*换一批\s*<\/button>/);
   const promoted = native.filter(attrs => attrs.includes('data-source-id'));
   assert.equal(promoted.length,6);
   for (const attrs of promoted) {
@@ -19,6 +20,31 @@ test('图文库支持完整六道换批，升级外链菜保留偏好映射，�
     assert.ok(!extraDishes.some(r => r.id === oldId));
   }
   assert.equal(native.length + extraDishes.length,374);
+});
+
+test('批外查看不保存，明确添加只写一次，已有记录和做饭时间继续生效', async () => {
+  const source = await readFile(new URL('../docs/app.mjs', import.meta.url), 'utf8');
+  const functions = ['addRecipe', 'revealRecipe'].map(name =>
+    source.match(new RegExp('^function ' + name + '\\(r\\) \\{[\\s\\S]*?^\\}', 'm'))[0]);
+  const card = id => ({id, detail: {scrollIntoView() {}, querySelector: () => ({focus() {}})}});
+  const saved = new Set(['existing']);
+  const writes = [];
+  const context = createContext({
+    batch: Array.from({length: 6}, (_, i) => card(i)), added: saved,
+    first: card('first'), second: card('second'), search: {value: '菜名'},
+    timeLimit: 20, preview: null, withinTime: () => true,
+    persistIds: (key, ids) => writes.push([key, [...ids]]), renderBatch() {}, featureNotice() {}
+  });
+  runInContext(functions.join('\n') + '\nrevealRecipe(first); revealRecipe(second);', context);
+  assert.equal(context.preview, context.second);
+  assert.equal(context.search.value, '菜名');
+  assert.equal(context.timeLimit, 20);
+  assert.deepEqual([...saved], ['existing']);
+  assert.deepEqual(writes, []);
+  runInContext('addRecipe(second); addRecipe(second);', context);
+  assert.equal(context.preview, null);
+  assert.equal(context.batch.length, 6);
+  assert.deepEqual(writes, [['added:v1', ['existing', 'second']]]);
 });
 test('换一批确实换菜，足够时六道全部不同，且不修改目录', () => {
   const previous = pool.slice(0,6), snapshot = [...pool];

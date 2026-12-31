@@ -5,7 +5,7 @@ import {runInNewContext} from 'node:vm';
 
 const source=await readFile(new URL('../docs/app.mjs',import.meta.url),'utf8');
 const html=await readFile(new URL('../docs/index.html',import.meta.url),'utf8');
-const render=source.slice(source.indexOf('function renderSearch()'),source.indexOf('search.oninput = renderSearch;'));
+const render=source.match(/^function renderSearch\(\) \{[\s\S]*?^\}/m)[0];
 
 function message({query='',count=374,batchCount=6,addedCount=1,eligibleCount=20,matches=[]}={}){
   const nodes=new Map();

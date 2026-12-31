@@ -27,6 +27,7 @@ FINISHED_IMAGES = {
 }
 ALIASES = {'食用盐':'盐','油':'食用油','菜籽油':'食用油','白豆腐':'豆腐','姜末':'姜','蒜末':'蒜','蒜蓉':'蒜','糖':'白糖','干木耳':'木耳','葱段':'葱','小葱花':'葱','生姜片':'姜','生姜末':'姜','葱末':'葱','小香葱':'葱','白熟芝麻':'白芝麻','芝麻香油':'香油','熟松子仁':'松子','熟花生米':'花生','罐头菠萝片':'菠萝','带皮五花肉':'五花肉','五花肉薄片':'五花肉','大鸡腿':'鸡腿','黑椒':'黑胡椒','蒜苔':'蒜薹','土豆干粉条':'粉条','半只鸡':'鸡肉','活虾':'虾','海虾':'虾','黑虎虾':'虾','胡箩卜':'胡萝卜','去壳核桃':'核桃','糯玉米':'玉米','凉白开水':'水','饮用水':'水','热水':'水','冷水':'水','鸡蛋清':'鸡蛋','蛋清':'鸡蛋','一个鸡蛋的鸡蛋清':'鸡蛋','两片姜片':'姜','香菜一颗':'香菜','炒河粉':'河粉','年糕/白粿':'年糕','肉丁/肉末':'猪肉末','猪肉/牛肉':'猪肉','香芹/芹菜':'芹菜','料/黄酒':'料酒'}
 ALIASES.update({'青蟹':'螃蟹', '肉蟹':'螃蟹', '冷冻花卷':'花卷', '冷饭':'米饭', 'espresso':'意式浓缩咖啡'})
+ALIASES.update({'带皮猪五花肉':'五花肉', '羊排肉':'羊排', '鸡':'鸡肉'})
 
 
 def image_links(text):
@@ -50,34 +51,112 @@ def plain(text):
     return text.replace('**', '').replace('`', '').strip()
 
 
-def foods(text, words, quantities=False):
-    result = []; tools = False
-    for line in text.splitlines():
-        if re.match(r'^\s*#+\s*', line) or line.strip() in ('工具', '原料', '材料'):
-            tools = '工具' in line or '可选' in line; continue
-        if tools or not re.match(r'^\s*[-*+]\s+', line) or '可选' in line or '可根据' in line: continue
-        line = plain(re.sub(r'^\s*[-*+]\s+', '', line))
-        while re.search(r'[（(][^（）()]*[）)]', line):
-            line = re.sub(r'[（(][^（）()]*[）)]', '', line)
-        # 逗号后是用量解释；只有明确计量的计算条目才可能补充清单。
-        line = re.split(r'[，,；;]', line)[0]
-        if quantities and not re.search(r'\d[^，,]*?(?:ml|mL|kg|g|L|克|毫升|升|个|根|颗|粒|片|块|瓣|包|袋|只|勺|斤|碗)|[=＝]', line): continue
-        line = re.sub(r'^\d+(?:\.\d+)?\s*(?:ml|mL|kg|g|克|毫升|个|袋|只|根|颗|片|瓣|瓶)?\s*', '', line)
-        line = line.replace('葱姜蒜', '葱、姜、蒜').replace('或者', '或')
-        for token in re.split(r'、|或|\s+\+\s+', line):
-            token = re.sub(r'^NFC\s+', '', token.strip())
-            name = re.split(r'[（(=＝：:\d\s—]', token)[0].strip().removesuffix('约')
-            name = re.sub(r'^(新鲜|适量的|少许的|未过期的一袋)', '', name)
-            if name.startswith(('用于','根据','例如','其中','如','带皮','带骨','带脚','爪','作为','按照','每','总','一份','等','然后','切','选择','预估','约')): continue
+GROUP = re.compile(r'^(工具|厨具|器材|设备|可选(?:食材|配料|原料)?|必备原料|原料|材料|食材|主料|辅料|调味料|调料|配料)(?:\s*[：:]\s*(.*))?$')
+OPTIONAL = re.compile(r'可选(?!用|择)|可省略|非必[需须]|可无|(?:^|[（(，,])\s*可(?:以)?不[加放用]')
+EQUIPMENT_WORDS = (
+    '工具', '锅', '铲', '刀', '砧板', '温度计', '纸', '膜', '电饭', '碗', '盘', '碟', '蒸架', '筷',
+    '冰箱', '燃气灶', '刷', '杯', '盆', '擀面杖', '电饼铛', '蒸笼', '草垫', '粽叶', '烤箱', '模具',
+    '吸管', '锡箔', '筛', '炉', '器', '勺', '滤', '纱布', '机', '搅拌棒', '秤', '克称', '克数称',
+    '手套', '烤网', '塑料', '玻璃瓶', '密封玻璃', '密封袋', '厨房用夹', '炭火',
+)
+
+
+def food_parts(line):
+    start = depth = 0
+    continuation = False
+    for index, char in enumerate(line):
+        if char in '（(': depth += 1
+        elif char in '）)': depth = max(0, depth - 1)
+        elif depth == 0 and char in '、，,；;':
+            yield line[start:index], continuation
+            start = index + 1
+            continuation = continuation or char != '、'
+    yield line[start:], continuation
+
+
+def foods(text, words, quantities=False, *, optional=False):
+    result = []
+    group = ''
+    known = dict(words)
+    for raw in text.splitlines():
+        bullet = re.match(r'^\s*[-*+]\s+', raw)
+        heading = re.match(r'^\s*#+\s*', raw)
+        line = plain(raw[(bullet or heading).end():] if bullet or heading else raw)
+        label = GROUP.fullmatch(line)
+        if label:
+            group, line = label.groups()
+            if not line: continue
+        elif heading:
+            group = line
+            continue
+        elif not bullet:
+            continue
+        if re.search(r'工具|厨具|器材|设备', group): continue
+        if quantities:
+            line = re.split(r'[，,；;]', line)[0]
+            if not re.search(r'\d[^，,]*?(?:ml|mL|kg|g|L|克|毫升|升|个|根|颗|粒|片|块|瓣|包|袋|只|勺|斤|碗)|[=＝]', line): continue
+        else:
+            line = re.sub(r'\s+\+\s+', '、', line)
+        for token, continuation in food_parts(line.replace('葱姜蒜', '葱、姜、蒜')):
+            if bool(OPTIONAL.search(token) or OPTIONAL.search(group)) != optional: continue
+            while re.search(r'[（(][^（）()]*[）)]', token):
+                token = re.sub(r'[（(][^（）()]*[）)]', '', token)
+            # 二选一时取原文首选，完整替代方案仍在用料说明中。
+            token = token.strip().replace('高筋或中筋面粉', '高筋面粉或中筋面粉')
+            token = re.split(r'或者|或', token)[0]
+            token = re.sub(r'^\d+(?:\.\d+)?\s*(?:ml|mL|kg|cm|g|克|毫升|个|袋|只|根|颗|片|瓣|瓶)?\s*', '', token)
+            token = re.sub(r'^(?:NFC\s+|[一二两三四五六七八九十]+段)', '', token)
+            name = re.split(r'[（(=＝：:\d\s—]', token)[0].strip()
+            name = re.sub(r'^(?:熟透的|新鲜的?|适量的|少许的|未过期的一袋|半干(?=荞麦面)|带皮(?=羊排))', '', name)
+            name = re.sub(r'(?:用量(?:通常来说)?为|数量|大约|约|大半个|半只|各|共|量)$', '', name)
+            if name.startswith(('用于','根据','例如','其中','如','带骨','带脚','爪','作为','按照','每','总','一份','等','然后','切','选择','预估','约','直径','参考','推荐','加入','可用','不要','也可','可根据','方法','其他')): continue
+            if name in ('带皮','不锈钢','茶匙','汤匙','菜码','配方','材料') or any(w in name for w in ('总共','可按','各类规格','准备','食量','调味料')): continue
             if not re.fullmatch(r'[\u4e00-\u9fffA-Za-z·/]+', name) or any(w in name for w in ('的','参见','建议','可以','能够','应该','需要','足够','体积','时间','状态','剂量','比例','品牌','依据','任何')): continue
-            if any(w in name for w in ('工具','锅','铲','刀','砧板','温度计','纸','膜','电饭','碗','盘','碟','蒸架','筷','冰箱','燃气灶','刷','杯','盆','擀面杖','电饼铛','蒸笼','草垫','粽叶','烤箱','模具','吸管','锡箔','筛','打蛋器','电磁炉','容器','勺','滤','纱布','机','量酒器','搅拌棒','克称','克数称','吧勺','准备','食量','调味料')): continue
+            if name not in known and not name.endswith('火锅底料') and any(w in name for w in EQUIPMENT_WORDS): continue
             name = ALIASES.get(name, name)
-            name = next((canonical for word, canonical in words if word == name), name)
+            # 逗号后可能是烹饪建议，只接收能对上词库的食材。
+            if continuation and name not in known and name not in ('香果','味精','花椒粉'): continue
+            name = known.get(name, name)
             for word, canonical in words:
-                if name.startswith(word) and re.fullmatch(r'[一二三四五六七八九十两]+[个只根颗片瓣朵]*', name[len(word):]):
+                if name.startswith(word) and re.fullmatch(r'[一二三四五六七八九十两]+[小大]?[个只根颗片瓣朵]*', name[len(word):]):
                     name = canonical; break
             if name not in ('水','清水','开水','温水','沸水') and 0 < len(name) <= 24 and name not in result: result.append(name)
     return result
+
+
+def refresh_foods(record, words, condiments):
+    sections = {s['title']: s['blocks'] for s in record['sections']}
+    def listed_text(title):
+        return '\n'.join({'item': '- ', 'heading': '### '}.get(b['kind'], '') + b['text']
+                         for b in sections.get(title, []))
+
+    required = listed_text('必备原料和工具')
+    calculation = listed_text('计算')
+    named = foods(required, words)
+    optional = set(foods(required, words, optional=True))
+    measured = foods(calculation, words, quantities=True)
+    ingredients = named + [n for n in measured if n not in named and n not in optional]
+    if not ingredients:
+        raise ValueError('原料未成功解析：' + record['name'])
+    record['ingredients'] = ingredients
+    record['main'] = [n for n in ingredients if n not in condiments] or ingredients[:1]
+    for block in sections.get('计算', []):
+        names = foods('- ' + block['text'], words, quantities=True) if block['kind'] == 'item' else []
+        if names and not OPTIONAL.search(block['text']) and all(n in optional and n not in ingredients for n in names):
+            block['optional'] = True
+        else:
+            block.pop('optional', None)
+
+    # 原文计算可能是公式或整段说明，保留全文，只补没有在用量段提及的必备食材。
+    mentioned = set(measured)
+    for word, canonical in [*words, *ALIASES.items()]:
+        if word in calculation:
+            mentioned.add(canonical)
+    extra = [n for n in named if n not in mentioned and n not in calculation]
+    if extra:
+        record['unquantified'] = extra
+    else:
+        record.pop('unquantified', None)
 
 
 def blocks(text, steps=False):
@@ -119,20 +198,15 @@ def parse_recipe(path, upstream, words, condiments):
                 for j in range(1, len(chunks) - 1, 2)]
     intro = re.sub(r'^\s*#\s+[^\n]+\n?', '', chunks[0], count=1)
     if blocks(intro): sections.insert(0, {'title': '原文说明', 'blocks': blocks(intro)})
-    required = next((chunks[j + 1] for j in range(1, len(chunks) - 1, 2) if chunks[j].strip() == '必备原料和工具'), '')
-    calculation = next((chunks[j + 1] for j in range(1, len(chunks) - 1, 2) if chunks[j].strip() == '计算'), '')
-    ingredients = foods(required, words)
-    ingredients += [n for n in foods(calculation, words, quantities=True) if n not in ingredients]
     minutes, minutes_source = duration(chunks[0])
     category = relative.split('/')[0]
     kind = {'vegetable_dish':'蔬菜蛋豆','meat_dish':'肉类','aquatic':'鱼虾','soup':'汤羹','breakfast':'早餐','staple':'主食','condiment':'酱料','dessert':'甜品','drink':'饮品','semi-finished':'半成品'}.get(category, '家常菜')
     record = {'id':'htc:' + name, 'anchor':'htc-' + hashlib.sha1(name.encode()).hexdigest()[:10], 'name':name,
               'minutes':minutes, 'minutesSource':minutes_source,
-              'type':kind, 'weather':'cold' if category == 'soup' else 'neutral', 'ingredients':ingredients,
-              'main':[n for n in ingredients if n not in condiments] or ingredients[:1], 'sections':sections,
+              'type':kind, 'weather':'cold' if category == 'soup' else 'neutral', 'sections':sections,
               'source':SOURCE + 'master/dishes/' + urllib.parse.quote(relative), 'sourceHash':hashlib.sha256(text.encode()).hexdigest(),
               'image':None, 'imageCredit':None}
-    assert ingredients, '原料未成功解析：' + relative
+    refresh_foods(record, words, condiments)
     assert any(s['title'] == '操作' and any(b['kind'] == 'step' for b in s['blocks']) for s in sections), '步骤未成功解析：' + relative
     return record
 
@@ -183,6 +257,8 @@ def version_html(record, anchor):
 
 def photo_report(root=ROOT):
     records = json.loads((root / 'docs/recipes.json').read_text())
+    for record in records:
+        refresh_foods(record, words, condiments)
     manifest = json.loads((root / 'docs/howtocook-coverage.json').read_text())
     missing = [{'id':r['id'], 'name':r['name'], 'source':r['source'], 'reason':r.get('imageNote', '尚未取得可核验且与同菜成品对应的真实照片')} for r in records if not r['image']]
     candidate_path = root / 'docs/howtocook-photo-candidates.json'

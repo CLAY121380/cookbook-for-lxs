@@ -57,11 +57,24 @@ print('63 illustrations deterministic and valid')
 });
 
 class Element {
-  constructor(tag){this.tagName=tag.toUpperCase();this.children=[];this.textContent='';this.style={};}
+  constructor(tag){this.tagName=tag.toUpperCase();this.children=[];this.textContent='';this.style={};this.dataset={};}
   append(...children){this.children.push(...children);}
 }
 const allText=n=>typeof n==='string'?n:n.textContent+' '+n.children.map(allText).join(' ');
 const descendants=n=>[n,...n.children.filter(c=>typeof c!=='string').flatMap(descendants)];
+
+test('鱼的备料份量只展示一次，原文可展开，分组后的十个动作保留旧进度序号', t => {
+  const old=globalThis.document;
+  globalThis.document={createElement:tag=>new Element(tag)};
+  t.after(()=>{if(old===undefined)delete globalThis.document;else globalThis.document=old;});
+  const recipe=records.find(r=>r.name==='清蒸鳜鱼');
+  const nodes=descendants(makeRecipe(recipe).detail);
+  const notes=nodes.find(n=>n.className==='recipe-notes');
+  assert.ok(allText(notes).includes('必备原料和工具'));
+  assert.equal(nodes.filter(n=>n.textContent==='鳜鱼 500g').length,1);
+  assert.ok(nodes.some(n=>n.tagName==='H4'&&n.textContent==='食材处理：'));
+  assert.deepEqual(nodes.filter(n=>n.dataset.stepIndex!==undefined).map(n=>Number(n.dataset.stepIndex)),[1,2,3,4,5,6,8,9,10,11]);
+});
 
 test('生成图在详情、alt和卡片明确标非实拍，检索说明安全渲染', t => {
   const old=globalThis.document;
