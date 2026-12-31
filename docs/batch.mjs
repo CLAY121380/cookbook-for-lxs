@@ -1,5 +1,7 @@
-// 先抽本批没出现的菜；不足一批时才用上一批补齐，不重复凑数。
-export function nextBatch(items, previous = [], size = 6, random = Math.random) {
+import {rankRecipes} from './recommend.mjs';
+
+// 先换新菜，只有新菜不足时才从上一批补位。
+export function nextBatch(items, previous = [], size = 6, random = Math.random, stock) {
   const shown = new Set(previous);
   const shuffle = list => {
     for (let i = list.length - 1; i > 0; i--) {
@@ -8,5 +10,11 @@ export function nextBatch(items, previous = [], size = 6, random = Math.random) 
     }
     return list;
   };
-  return [...shuffle(items.filter(r => !shown.has(r))), ...shuffle(items.filter(r => shown.has(r)))].slice(0,size);
+  const prioritize = list => stock?.size ? rankRecipes(list, stock).map(item => item.recipe) : list;
+  const candidates = shuffle(items.filter(r => !shown.has(r)));
+  if (candidates.length < size) {
+    const repeats = shuffle(items.filter(r => shown.has(r)));
+    candidates.push(...prioritize(repeats).slice(0, size - candidates.length));
+  }
+  return prioritize(candidates).slice(0, size);
 }

@@ -2,7 +2,7 @@ import {initPantry} from './pantry.mjs';
 import {currentChart, dailyPicks, nextMidnightDelay, rankRecipes} from './recommend.mjs';
 import {setupReel} from './wheel.mjs';
 import {extraDishes} from './dishes.mjs';
-import {searchDishes, withinTime} from './search.mjs';
+import {matchesRecipeFilters, searchDishes, syncRecipeFilters} from './search.mjs';
 import {noticeWriter} from './notice.mjs';
 import {nextBatch} from './batch.mjs';
 import {missingIngredients} from './shopping.mjs';
@@ -64,6 +64,8 @@ const recipes = Array.from(document.querySelectorAll('.recipe'), detail => {
         weather: detail.dataset.weather,
         minutes: Number(detail.dataset.minutes),
         type: detail.dataset.type,
+        course: detail.dataset.course,
+        diet: detail.dataset.diet,
         aliases: (detail.dataset.aliases || '').split(',').filter(Boolean),
         sourceId: detail.dataset.sourceId
     };
@@ -72,8 +74,12 @@ try {
     const response = await fetch(new URL('./recipes.json', import.meta.url));
     if (!response.ok) throw Error();
     const data = await response.json();
-    if (!Array.isArray(data) || data.length !== extraDishes.length || data.some(r => !extraDishes.some(d => d.id === r.id) || !Array.isArray(r.sections) || !Array.isArray(r.ingredients))) throw Error();
-    recipes.push(...data.map(r => makeRecipe(r, extraDishes.find(d => d.id === r.id).aliases)));
+    const index = new Map(extraDishes.map(d => [d.id, d]));
+    if (!Array.isArray(data) || data.length !== index.size || data.some(r => !index.has(r.id) || !Array.isArray(r.sections) || !Array.isArray(r.ingredients))) throw Error();
+    recipes.push(...data.map(r => {
+        const {aliases, course, diet} = index.get(r.id);
+        return makeRecipe({...r, course, diet}, aliases);
+    }));
     const missing = recipes.filter(r => !r.image).length;
     const illustrations = recipes.filter(r => r.image && r.imageCredit?.kind === 'illustration').length;
     if (missing || illustrations) {
@@ -94,7 +100,10 @@ function savedIds(key) {
 }
 
 const added = savedIds('added:v1'), shopping = savedIds('shopping:v1');
-let stock = new Set(), weather = null, weekly = null, lastHidden = null, pantryApi, timeLimit = 0;
+let stock = new Set(), weather = null, weekly = null, lastHidden = null, pantryApi;
+const filterControls = {time: $('time-limit'), course: $('course-filter'), diet: $('diet-filter')};
+let filters = syncRecipeFilters(filterControls);
+const fitsFilters = recipe => matchesRecipeFilters(recipe, filters);
 const search = $('dish-search'), warningKeys = new Set();
 const writeFeatureNotice = noticeWriter($('feature-notice'), () => {
     $('feature-notice').hidden = true;
@@ -112,12 +121,12 @@ function persistIds(key, ids) {
     $('feature-warning').textContent = warningKeys.size ? '浏览器暂时无法保存添加的菜或购物单，本次仍可操作，刷新后可能丢失。' : '';
 }
 
-const eligible = () => recipes.filter(r => r.image && !disliked.has(r.id) && !added.has(r.id) && withinTime(r, timeLimit));
-let batch = eligible().slice(0, 6), preview = null;
+const eligible = () => recipes.filter(r => r.image && !disliked.has(r.id) && !added.has(r.id) && fitsFilters(r));
+let batch = [], preview = null;
 
 function renderBatch() {
     const available = eligible(), visible = new Set(batch);
-    const additions = recipes.filter(r => added.has(r.id) && withinTime(r, timeLimit));
+    const additions = recipes.filter(r => added.has(r.id) && fitsFilters(r));
     for (const r of recipes) {
         r.detail.hidden = r !== preview && !visible.has(r) && !additions.includes(r);
         if (r.detail.hidden) r.detail.open = false;
@@ -141,7 +150,7 @@ function addRecipe(r) {
     if (batch.includes(r) || added.has(r.id)) return;
     added.add(r.id);
     persistIds('added:v1', added);
-    preview = withinTime(r, timeLimit) ? null : r;
+    preview = fitsFilters(r) ? null : r;
     search.value = '';
     renderBatch();
     featureNotice(`已添加「${r.name}」，原来六道不变。`);
@@ -150,7 +159,7 @@ function addRecipe(r) {
 }
 
 function revealRecipe(r) {
-    const inList = withinTime(r, timeLimit) && (batch.includes(r) || added.has(r.id));
+    const inList = fitsFilters(r) && (batch.includes(r) || added.has(r.id));
     preview = inList && !search.value.trim() ? null : r;
     renderBatch();
     r.detail.open = true;
@@ -163,11 +172,15 @@ function dismissPreview() {
     preview = null;
 }
 
+function changeBatch(previous = batch) {
+    batch = nextBatch(eligible(), previous, 6, Math.random, stock);
+    renderBatch();
+}
+
 $('change-batch').onclick = () => {
     dismissPreview();
     search.value = '';
-    batch = nextBatch(eligible(), batch);
-    renderBatch();
+    changeBatch();
     if (recipes.some(r => `#${r.detail.id}` === location.hash && r.detail.hidden)) history.replaceState(null, '', '#book');
 };
 const jump = r => {
@@ -204,15 +217,15 @@ function listDishes(node, items) {
 }
 
 function renderSearch() {
-    const q = search.value.trim(), pool = dishes.filter(r => withinTime(r, timeLimit));
+    const q = search.value.trim(), pool = dishes.filter(fitsFilters);
     $('recipes').hidden = !!q;
     $('all-more').hidden = !!q;
     $('clear-search').hidden = !q;
-    $('added-section').hidden = !!q || !recipes.some(r => added.has(r.id) && withinTime(r, timeLimit));
+    $('added-section').hidden = !!q || !recipes.some(r => added.has(r.id) && fitsFilters(r));
     const matches = searchDishes(pool, q),
-        displayedAdded = recipes.filter(r => added.has(r.id) && withinTime(r, timeLimit)).length;
-    const batchHint = !batch.length ? '本批没有符合条件的菜，可取消时间筛选或恢复不喜欢的菜。' : eligible().length <= 6 ? '候选不足，按实际数量展示。' : '不想做这几道？点「换一批」。';
-    $('dish-count').textContent = !q ? `可搜 ${pool.length} 道菜，本批 ${batch.length} 道，另加 ${displayedAdded} 道。${batchHint}` : matches.length ? `找到 ${matches.length} 道菜，点「添加」另行追加。` : '当前条件下没找到这道菜，试试其他关键词或取消时间筛选。';
+        displayedAdded = recipes.filter(r => added.has(r.id) && fitsFilters(r)).length;
+    const batchHint = !batch.length ? '本批没有符合条件的菜，可放宽筛选或恢复不喜欢的菜。' : eligible().length <= 6 ? '候选不足，按实际数量展示。' : '不想做这几道？点「换一批」。';
+    $('dish-count').textContent = !q ? `可搜 ${pool.length} 道菜，本批 ${batch.length} 道，另加 ${displayedAdded} 道。${batchHint}` : matches.length ? `找到 ${matches.length} 道菜，点「添加」另行追加。` : '当前条件下没找到这道菜，试试其他关键词或放宽筛选。';
     listDishes($('dish-matches'), matches);
     $('dish-matches').hidden = !matches.length;
     if ($('all-more').open) listDishes($('more-dishes'), pool);
@@ -228,18 +241,18 @@ $('clear-search').onclick = () => {
     search.focus();
 };
 $('all-more').ontoggle = () => {
-    if ($('all-more').open) listDishes($('more-dishes'), dishes.filter(r => withinTime(r, timeLimit)));
+    if ($('all-more').open) listDishes($('more-dishes'), dishes.filter(fitsFilters));
 };
-$('time-limit').onchange = () => {
+function applyFilters(event) {
     dismissPreview();
-    timeLimit = Number($('time-limit').value);
-    batch = nextBatch(eligible(), batch);
-    renderBatch();
+    filters = syncRecipeFilters(filterControls, event.currentTarget);
+    changeBatch([]);
     render();
     renderChoices();
     const unknown = recipes.filter(r => !Number.isFinite(r.minutes) || r.minutes <= 0).length;
-    $('time-help').textContent = timeLimit ? `已筛选约 ${timeLimit} 分钟内的菜；${unknown} 道未提供总耗时的菜不进入结果。已添加的菜不会删除，取消筛选可恢复显示。` : '筛选同时用于推荐、换批、搜索和随机抽菜；总耗时未知的菜不进入限时结果。';
-};
+    $('time-note').textContent = filters.minutes ? `已筛选约 ${filters.minutes} 分钟内的菜，${unknown} 道未提供总耗时的菜不进入限时结果。放宽筛选可恢复显示已添加的菜。` : '总耗时未知的菜不进入限时结果。';
+}
+for (const control of Object.values(filterControls)) control.onchange = applyFilters;
 
 function renderShopping() {
     const selected = recipes.filter(r => shopping.has(r.id)), needed = missingIngredients(selected, stock);
@@ -374,12 +387,16 @@ function render() {
         day: 'numeric',
         weekday: 'long'
     }).format(today);
-    const chart = currentChart(weekly, today.getTime()),
-        ranked = dailyPicks(rankRecipes(recipes.filter(r => r.image && withinTime(r, timeLimit)), stock, disliked, weather, chart), today),
-        picks = $('picks');
+    const chart = currentChart(weekly, today.getTime());
+    const ranked = rankRecipes(recipes.filter(r => r.image && fitsFilters(r)), stock, disliked, weather, chart);
+    const selected = dailyPicks(ranked, today);
+    const picks = $('picks'), note = $('pick-note');
+    if (!stock.size) note.textContent = '添加手边的食材可更新推荐。空库存时每天 00:00 轮换。';
+    else if (selected.length && !selected[0].have.length) note.textContent = '当前没有符合筛选条件的菜用到这些主料，先看看每日推荐。';
+    else note.textContent = '按已有食材推荐，主料齐全的菜优先。';
     picks.replaceChildren();
-    if (!ranked.length) {
-        const empty = el('div', 'empty', '暂时没有符合条件的有图菜谱，可取消时间筛选或恢复不喜欢的菜。');
+    if (!selected.length) {
+        const empty = el('div', 'empty', '暂时没有符合条件的有图菜谱，可放宽筛选或恢复不喜欢的菜。');
         const a = el('a', '', '管理不喜欢的菜');
         a.href = '#preferences';
         empty.append(a);
@@ -387,7 +404,7 @@ function render() {
         return;
     }
     const sides = el('div', 'picks-sub');
-    for (const [i, item] of ranked.entries()) {
+    for (const [i, item] of selected.entries()) {
         const r = item.recipe, card = el('article', i ? 'side-pick' : 'hero');
         const img = r.image.cloneNode(false);
         img.loading = i ? 'lazy' : 'eager';
@@ -413,7 +430,7 @@ function render() {
 }
 
 function renderChoices() {
-    resetReel(dishes.filter(r => !disliked.has(r.id) && withinTime(r, timeLimit)));
+    resetReel(dishes.filter(r => !disliked.has(r.id) && fitsFilters(r)));
     const list = $('excluded');
     list.replaceChildren();
     $('hidden-count').textContent = `（${disliked.size}）`;
@@ -424,10 +441,6 @@ function renderChoices() {
     }));
 }
 
-for (const id of ['today', 'pantry', 'shopping', 'wheel', 'preferences', 'dish-search-ui']) $(id).hidden = false;
-$('interactive-help').hidden = true;
-renderBatch();
-renderShopping();
 let dailyRefreshTimer;
 
 function refreshDailyPicks() {
@@ -452,15 +465,17 @@ function openHash() {
     }
 }
 
-window.addEventListener('hashchange', openHash);
-openHash();
-refreshDailyPicks();
-renderChoices();
 pantryApi = await initPantry($('pantry-ui'), items => {
     stock = new Set(items);
-    render();
+    changeBatch([]);
+    refreshDailyPicks();
     renderShopping();
 });
+for (const id of ['today', 'pantry', 'shopping', 'wheel', 'preferences', 'dish-search-ui']) $(id).hidden = false;
+$('interactive-help').hidden = true;
+window.addEventListener('hashchange', openHash);
+openHash();
+renderChoices();
 renderShopping();
 fetch(new URL('./weekly.json', import.meta.url)).then(r => r.ok ? r.json() : null).then(data => {
     weekly = data;

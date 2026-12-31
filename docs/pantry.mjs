@@ -105,7 +105,7 @@ export async function initPantry(root, onChange) {
     input.type = 'search';
     input.maxLength = MAX_NAME;
     input.autocomplete = 'off';
-    input.placeholder = '例如：鸡蛋、西红柿';
+    input.placeholder = '每次添加一种，例如鸡蛋';
     input.enterKeyHint = 'done';
     const submit = el('button', '', '添加');
     submit.type = 'submit';
