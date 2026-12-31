@@ -565,8 +565,7 @@
     ],
     "main": [
       "豆腐",
-      "青椒",
-      "鸡精"
+      "青椒"
     ],
     "sections": [
       {
@@ -688,7 +687,10 @@
       "description": "原站照片题名：Stir Fried Tofu with Scallions。原页许可证与图片已核验，画面经人工查看，确认为对应菜品的成品参考。",
       "changes": "仅缩放、压缩",
       "title": "Stir Fried Tofu with Scallions"
-    }
+    },
+    "unquantified": [
+      "青椒"
+    ]
   },
   {
     "id": "htc:脆皮豆腐",
@@ -1174,8 +1176,7 @@
     ],
     "main": [
       "冬瓜",
-      "淀粉",
-      "鸡精"
+      "淀粉"
     ],
     "sections": [
       {
@@ -1342,11 +1343,13 @@
       "生抽",
       "盐",
       "砵",
-      "食用油"
+      "食用油",
+      "香醋"
     ],
     "main": [
       "青椒",
-      "砵"
+      "砵",
+      "香醋"
     ],
     "sections": [
       {
@@ -1474,7 +1477,10 @@
       "licenseUrl": "https://github.com/Anduin2017/HowToCook/blob/master/LICENSE",
       "url": "https://github.com/Anduin2017/HowToCook/blob/master/dishes/vegetable_dish/%E8%99%8E%E7%9A%AE%E9%9D%92%E6%A4%92/%E8%99%8E%E7%9A%AE%E9%9D%92%E6%A4%92.jpg",
       "description": "虎皮青椒"
-    }
+    },
+    "unquantified": [
+      "砵"
+    ]
   },
   {
     "id": "htc:茄子炖土豆",
@@ -1661,19 +1667,13 @@
       "蚝油",
       "盐",
       "番茄酱",
-      "白糖",
-      "火腿肠",
-      "木耳",
-      "洋葱"
+      "白糖"
     ],
     "main": [
       "日本豆腐",
       "青椒",
       "胡萝卜",
-      "淀粉",
-      "火腿肠",
-      "木耳",
-      "洋葱"
+      "淀粉"
     ],
     "sections": [
       {
@@ -1766,11 +1766,13 @@
           },
           {
             "kind": "item",
-            "text": "火腿肠 50 g（约 1 根）"
+            "text": "火腿肠 50 g（约 1 根）",
+            "optional": true
           },
           {
             "kind": "item",
-            "text": "黑木耳 30 g（干黑木耳约 10 g 泡发）"
+            "text": "黑木耳 30 g（干黑木耳约 10 g 泡发）",
+            "optional": true
           },
           {
             "kind": "item",
@@ -1778,7 +1780,8 @@
           },
           {
             "kind": "item",
-            "text": "洋葱 30 g"
+            "text": "洋葱 30 g",
+            "optional": true
           },
           {
             "kind": "item",
@@ -1802,7 +1805,8 @@
           },
           {
             "kind": "item",
-            "text": "鸡精 3 g"
+            "text": "鸡精 3 g",
+            "optional": true
           },
           {
             "kind": "item",
@@ -2035,7 +2039,11 @@
       "url": "./images/generated/htc-e41d828883.svg",
       "description": "按本站菜谱主要食材与成品形态程序绘制的原创SVG插图，非实拍照片；未使用第三方图片。",
       "changes": "原创矢量绘制；示意，不用于判断份量、营养或熟透程度"
-    }
+    },
+    "unquantified": [
+      "日本豆腐",
+      "盐"
+    ]
   },
   {
     "id": "htc:韭菜炒蛋",
@@ -2704,13 +2712,11 @@
       "盐",
       "香油",
       "生抽",
-      "醋",
-      "芥末"
+      "醋"
     ],
     "main": [
       "木耳",
-      "小米椒",
-      "芥末"
+      "小米椒"
     ],
     "sections": [
       {
@@ -3019,11 +3025,7 @@
       "内酯豆腐",
       "生抽",
       "白糖",
-      "醋",
-      "香油",
-      "辣椒油",
-      "葱",
-      "香菜"
+      "醋"
     ],
     "main": [
       "皮蛋",
@@ -3108,19 +3110,23 @@
           },
           {
             "kind": "item",
-            "text": "香油 15 ml"
+            "text": "香油 15 ml",
+            "optional": true
           },
           {
             "kind": "item",
-            "text": "辣椒油 10 ml"
+            "text": "辣椒油 10 ml",
+            "optional": true
           },
           {
             "kind": "item",
-            "text": "花生碎 10 g"
+            "text": "花生碎 10 g",
+            "optional": true
           },
           {
             "kind": "item",
-            "text": "葱花 15 g"
+            "text": "葱花 15 g",
+            "optional": true
           },
           {
             "kind": "item",
@@ -3589,7 +3595,15 @@
       "url": "https://github.com/Anduin2017/HowToCook/blob/master/dishes/vegetable_dish/%E4%B8%8A%E6%B1%A4%E5%A8%83%E5%A8%83%E8%8F%9C/%E4%B8%8A%E6%B1%A4%E5%A8%83%E5%A8%83%E8%8F%9C.png",
       "description": "上汤娃娃菜",
       "changes": "已裁剪合餐中的目标菜、缩放和压缩"
-    }
+    },
+    "unquantified": [
+      "葱",
+      "姜",
+      "蒜",
+      "盐",
+      "白糖",
+      "淀粉"
+    ]
   },
   {
     "id": "htc:手撕包菜",
@@ -3618,7 +3632,6 @@
       "五花肉",
       "小米椒",
       "香醋",
-      "鸡精",
       "蒜苗"
     ],
     "sections": [
@@ -3812,14 +3825,12 @@
       "食用油",
       "白糖",
       "盐",
-      "淀粉",
-      "胡萝卜"
+      "淀粉"
     ],
     "main": [
       "玉米粒",
       "松子",
-      "淀粉",
-      "胡萝卜"
+      "淀粉"
     ],
     "sections": [
       {
@@ -4715,13 +4726,11 @@
       "西葫芦",
       "鸡蛋",
       "盐",
-      "食用油",
-      "番茄"
+      "食用油"
     ],
     "main": [
       "西葫芦",
-      "鸡蛋",
-      "番茄"
+      "鸡蛋"
     ],
     "sections": [
       {
@@ -4762,7 +4771,8 @@
           },
           {
             "kind": "item",
-            "text": "西红柿 100g"
+            "text": "西红柿 100g",
+            "optional": true
           },
           {
             "kind": "item",
@@ -5134,9 +5144,7 @@
     "main": [
       "五花肉",
       "大白菜",
-      "粉条",
-      "十三香",
-      "鸡精"
+      "粉条"
     ],
     "sections": [
       {
@@ -5516,15 +5524,12 @@
       "生抽",
       "白糖",
       "料酒",
-      "花雕酒",
       "盐",
       "白胡椒",
-      "食用油",
-      "老抽"
+      "食用油"
     ],
     "main": [
-      "鸡腿",
-      "花雕酒"
+      "鸡腿"
     ],
     "sections": [
       {
@@ -5613,7 +5618,8 @@
           },
           {
             "kind": "item",
-            "text": "老抽 5ml（上色用，没有可以全用生抽）"
+            "text": "老抽 5ml（上色用，没有可以全用生抽）",
+            "optional": true
           },
           {
             "kind": "item",
@@ -5800,11 +5806,13 @@
       "蒜",
       "生抽",
       "白糖",
-      "食用油"
+      "食用油",
+      "鲮鱼罐头"
     ],
     "main": [
       "油麦菜",
-      "甘竹牌鲮鱼罐头"
+      "甘竹牌鲮鱼罐头",
+      "鲮鱼罐头"
     ],
     "sections": [
       {
@@ -5937,7 +5945,10 @@
       "licenseUrl": "https://github.com/Anduin2017/HowToCook/blob/master/LICENSE",
       "url": "https://github.com/Anduin2017/HowToCook/blob/master/dishes/meat_dish/%E8%B1%86%E8%B1%89%E9%B2%AE%E9%B1%BC%E6%B2%B9%E9%BA%A6%E8%8F%9C/%E8%B1%86%E8%B1%89%E9%B2%AE%E9%B1%BC%E6%B2%B9%E9%BA%A6%E8%8F%9C%E6%88%90%E5%93%81.jpg",
       "description": "豆豉鲮鱼油麦菜"
-    }
+    },
+    "unquantified": [
+      "甘竹牌鲮鱼罐头"
+    ]
   },
   {
     "id": "htc:粉蒸肉",
@@ -5956,14 +5967,12 @@
       "姜",
       "蒜",
       "白糖",
-      "土豆",
-      "南瓜"
+      "土豆"
     ],
     "main": [
       "五花肉",
       "蒸肉米粉",
-      "土豆",
-      "南瓜"
+      "土豆"
     ],
     "sections": [
       {
@@ -6741,13 +6750,15 @@
       "淀粉",
       "黑胡椒",
       "盐",
-      "花生油"
+      "花生油",
+      "黑椒腌料"
     ],
     "main": [
       "牛肉",
       "洋葱",
       "菜椒",
-      "淀粉"
+      "淀粉",
+      "黑椒腌料"
     ],
     "sections": [
       {
@@ -6906,7 +6917,6 @@
       "八角",
       "冰糖",
       "黄酒",
-      "料酒",
       "生抽",
       "老抽",
       "盐",
@@ -6918,7 +6928,6 @@
     "main": [
       "鸡翅",
       "黄酒",
-      "胡椒粉",
       "白芝麻"
     ],
     "sections": [
@@ -7513,7 +7522,10 @@
       "description": "原站照片题名：Stir-fried cucumber with pork。原页许可证与图片已核验，画面经人工查看，确认为对应菜品的成品参考。",
       "changes": "仅缩放、压缩；仅限非商业使用",
       "title": "Stir-fried cucumber with pork"
-    }
+    },
+    "unquantified": [
+      "生抽"
+    ]
   },
   {
     "id": "htc:黄焖鸡",
@@ -7539,8 +7551,7 @@
     "main": [
       "鸡腿",
       "香菇",
-      "青椒",
-      "味精"
+      "青椒"
     ],
     "sections": [
       {
@@ -7729,7 +7740,10 @@
       "url": "https://commons.wikimedia.org/wiki/File:Huangmenji_set_meal_from_CRBJ_on_G13_(20260518170626).jpg",
       "description": "Commons imageinfo extmetadata原描述：CNY 40, cooked at Beijing South Railway Station.。已查看照片：合餐中央独立白碗装棕色焖鸡块，可辨鸡皮、土豆块和香菇，文件名明确为Huangmenji黄焖鸡套餐。必须裁剪中央鸡肉碗；旁边米饭、白菜和其他配菜不是黄焖鸡。未采用画面像切片白切鸡的Yellow braised chicken候选，也未采用仅标通用Braised chicken的西式鸡肉候选。 作者与许可已核对Commons公开元数据；下载URL已实际GET成功，Content-Type=image/jpeg，JPEG实测尺寸960×640，最大边不超过960像素。",
       "changes": "已裁剪合餐中的目标菜、缩放和压缩"
-    }
+    },
+    "unquantified": [
+      "味精"
+    ]
   },
   {
     "id": "htc:回锅肉",
@@ -7753,8 +7767,7 @@
     "main": [
       "五花肉",
       "青红椒",
-      "蒜苗",
-      "味精"
+      "蒜苗"
     ],
     "sections": [
       {
@@ -8247,8 +8260,7 @@
     "main": [
       "茭白",
       "瘦肉",
-      "淀粉",
-      "鸡精"
+      "淀粉"
     ],
     "sections": [
       {
@@ -8420,12 +8432,12 @@
       "醋",
       "味精",
       "食用油",
+      "花椒粉",
       "香菜"
     ],
     "main": [
       "鸡肉",
-      "花生",
-      "味精"
+      "花生"
     ],
     "sections": [
       {
@@ -8628,11 +8640,12 @@
       "蚝油",
       "蒜",
       "姜",
-      "酱油"
+      "肉"
     ],
     "main": [
       "青椒",
-      "猪肉"
+      "猪肉",
+      "肉"
     ],
     "sections": [
       {
@@ -8717,11 +8730,13 @@
           },
           {
             "kind": "item",
-            "text": "酱油 = 份数 * 2ml。"
+            "text": "酱油 = 份数 * 2ml。",
+            "optional": true
           },
           {
             "kind": "item",
-            "text": "豆豉 = 份数 * 3g。 使用上述条件，计算出计划使用的原材料比例。"
+            "text": "豆豉 = 份数 * 3g。 使用上述条件，计算出计划使用的原材料比例。",
+            "optional": true
           }
         ]
       },
@@ -8786,7 +8801,10 @@
       "url": "https://commons.wikimedia.org/wiki/File:Lajiao_Chaorou_at_Xiangzhongyuan_Hunan_Cuisine,_Beijing_(20240131171407).jpg",
       "description": "2026-12-14 通过 Commons imageinfo/extmetadata 核验：文件名为 Lajiao Chaorou，分类为 Sautéed pork with chili pepper，来源 Own work，作者 N509FZ，许可 CC BY-SA 4.0，要求署名。已实际查看并成功加载 960×640 照片，可见小锅内炒熟的猪肉片与大量青辣椒；文件正文为价格及辣椒品种备注，菜名由文件名、分类和画面共同确认。",
       "changes": "仅缩放、压缩"
-    }
+    },
+    "unquantified": [
+      "猪肉"
+    ]
   },
   {
     "id": "htc:锅包肉",
@@ -8801,7 +8819,6 @@
       "大葱",
       "姜",
       "蒜",
-      "胡萝卜",
       "香菜",
       "白醋",
       "白糖",
@@ -8811,18 +8828,16 @@
       "土豆淀粉",
       "中筋面粉",
       "小苏打",
-      "白芝麻",
       "食用油",
-      "生抽"
+      "生抽",
+      "玉米淀粉"
     ],
     "main": [
       "猪通脊肉",
-      "胡萝卜",
-      "味精",
       "土豆淀粉",
       "中筋面粉",
       "小苏打",
-      "白芝麻"
+      "玉米淀粉"
     ],
     "sections": [
       {
@@ -9175,7 +9190,10 @@
       "licenseUrl": "https://github.com/Anduin2017/HowToCook/blob/master/LICENSE",
       "url": "https://github.com/Anduin2017/HowToCook/blob/master/dishes/meat_dish/%E8%80%81%E5%BC%8F%E9%94%85%E5%8C%85%E8%82%89/%E8%80%81%E5%BC%8F%E9%94%85%E5%8C%85%E8%82%89.jpg",
       "description": "老式锅包肉"
-    }
+    },
+    "unquantified": [
+      "味精"
+    ]
   },
   {
     "id": "htc:凉拌鸡丝",
@@ -9358,7 +9376,10 @@
       "licenseUrl": "https://github.com/Anduin2017/HowToCook/blob/master/LICENSE",
       "url": "https://github.com/Anduin2017/HowToCook/blob/master/dishes/meat_dish/%E5%87%89%E6%8B%8C%E9%B8%A1%E4%B8%9D/%E5%87%89%E6%8B%8C%E9%B8%A1%E4%B8%9D.jpg",
       "description": "凉拌鸡丝成品"
-    }
+    },
+    "unquantified": [
+      "料酒"
+    ]
   },
   {
     "id": "htc:蚂蚁上树",
@@ -9569,8 +9590,7 @@
       "五花肉",
       "梅菜",
       "五香粉",
-      "小米椒",
-      "鸡精"
+      "小米椒"
     ],
     "sections": [
       {
@@ -9777,7 +9797,6 @@
     "main": [
       "鸭肉",
       "啤酒",
-      "鸡精",
       "丁香"
     ],
     "sections": [
@@ -10654,11 +10673,12 @@
       "鸡精",
       "白糖",
       "葱",
-      "绿豆芽"
+      "红油瓣酱",
+      "绿豆芽",
+      "小米辣干辣椒"
     ],
     "main": [
       "猪里脊肉",
-      "胡椒粉",
       "鸡蛋",
       "土豆淀粉",
       "豆芽",
@@ -10668,8 +10688,9 @@
       "红泡椒",
       "青花椒",
       "红油豆瓣",
-      "鸡精",
-      "绿豆芽"
+      "红油瓣酱",
+      "绿豆芽",
+      "小米辣干辣椒"
     ],
     "sections": [
       {
@@ -10959,7 +10980,11 @@
       "url": "https://commons.wikimedia.org/wiki/File:%E5%AE%B6%E5%BA%AD%E6%B0%B4%E7%85%AE%E8%82%89%E7%89%87.jpg",
       "description": "2026-12-14 通过 Commons imageinfo/extmetadata 核验：描述明确为水煮肉片，分类包含 Shuizhu roupian，来源 Own work，作者 zhantongz，许可 CC BY-SA 3.0，要求署名。已实际查看并成功加载 854×640 原图，可见成品肉片浸于红油汤汁中，配干辣椒及葱花；不是生肉片。原图最大边小于 960，无需放大。",
       "changes": "仅缩放、压缩"
-    }
+    },
+    "unquantified": [
+      "猪里脊肉",
+      "红油豆瓣"
+    ]
   },
   {
     "id": "htc:蒜苔炒肉末",
@@ -11600,21 +11625,17 @@
     "ingredients": [
       "番茄",
       "牛腩",
-      "姜",
       "葱",
-      "姜各",
+      "姜",
       "生抽",
       "白胡椒",
       "白糖",
       "料酒",
-      "八角三小片",
       "食用油"
     ],
     "main": [
       "番茄",
-      "牛腩",
-      "姜各",
-      "八角三小片"
+      "牛腩"
     ],
     "sections": [
       {
@@ -11741,7 +11762,15 @@
       "url": "https://www.flickr.com/photos/onlinepastrychef/5266131173/",
       "description": "已核验原页许可、实际图片与菜品主体。照片为青番茄酱炖牛腩版本；本站按红番茄原文制作。",
       "changes": "仅缩放、压缩；照片为青番茄酱炖牛腩版本；本站按红番茄原文制作。；仅非商业使用"
-    }
+    },
+    "unquantified": [
+      "葱",
+      "姜",
+      "生抽",
+      "白胡椒",
+      "白糖",
+      "料酒"
+    ]
   },
   {
     "id": "htc:香干芹菜炒肉",
@@ -11757,19 +11786,18 @@
       "猪肉",
       "蒜",
       "辣椒",
-      "红椒都可以",
       "盐",
       "老抽",
       "蚝油",
       "食用油",
-      "花椒"
+      "香芹"
     ],
     "main": [
       "豆腐干",
       "芹菜",
       "猪肉",
       "辣椒",
-      "红椒都可以"
+      "香芹"
     ],
     "sections": [
       {
@@ -11854,7 +11882,8 @@
           },
           {
             "kind": "item",
-            "text": "花椒：6 粒（不喜欢可以不放，或者放花椒水）"
+            "text": "花椒：6 粒（不喜欢可以不放，或者放花椒水）",
+            "optional": true
           },
           {
             "kind": "item",
@@ -11862,7 +11891,8 @@
           },
           {
             "kind": "item",
-            "text": "鸡精：3g"
+            "text": "鸡精：3g",
+            "optional": true
           },
           {
             "kind": "item",
@@ -11954,7 +11984,10 @@
       "licenseUrl": "https://github.com/Anduin2017/HowToCook/blob/master/LICENSE",
       "url": "https://github.com/Anduin2017/HowToCook/blob/master/dishes/meat_dish/%E9%A6%99%E5%B9%B2%E8%8A%B9%E8%8F%9C%E7%82%92%E8%82%89/%E9%A6%99%E5%B9%B2%E8%8A%B9%E8%8F%9C%E7%82%92%E8%82%89.jpg",
       "description": "香干芹菜炒肉"
-    }
+    },
+    "unquantified": [
+      "芹菜"
+    ]
   },
   {
     "id": "htc:香干肉丝",
@@ -11972,14 +12005,15 @@
       "淀粉",
       "蒜",
       "青椒",
-      "鸡精"
+      "鸡精",
+      "肉"
     ],
     "main": [
       "猪里脊",
       "豆腐干",
       "淀粉",
       "青椒",
-      "鸡精"
+      "肉"
     ],
     "sections": [
       {
@@ -12139,7 +12173,10 @@
       "description": "已核验原页许可、实际图片与菜品主体。照片版本另有芹菜，本站用量按原文。",
       "changes": "按原站提供图片原样保存，未裁剪、未改作；照片版本另有芹菜，本站用量按原文。；仅非商业使用",
       "sourceSha256": "206bf208584923896df96c7135343f191e104058183e1512b6e4716d0c9c8d4c"
-    }
+    },
+    "unquantified": [
+      "猪里脊"
+    ]
   },
   {
     "id": "htc:香菇滑鸡",
@@ -12496,7 +12533,6 @@
       "花椒",
       "香叶",
       "香果",
-      "干线椒",
       "蒜",
       "大葱",
       "食用油",
@@ -12507,14 +12543,13 @@
       "白糖",
       "鸡肉",
       "土豆",
-      "菜椒和甜椒"
+      "干线椒"
     ],
     "main": [
       "香果",
-      "干线椒",
       "鸡肉",
       "土豆",
-      "菜椒和甜椒"
+      "干线椒"
     ],
     "sections": [
       {
@@ -12634,7 +12669,16 @@
       "licenseUrl": "https://github.com/Anduin2017/HowToCook/blob/master/LICENSE",
       "url": "https://github.com/Anduin2017/HowToCook/blob/master/dishes/meat_dish/%E6%96%B0%E7%96%86%E5%A4%A7%E7%9B%98%E9%B8%A1/%E5%A4%A7%E7%9B%98%E9%B8%A1.jpeg",
       "description": "大盘鸡"
-    }
+    },
+    "unquantified": [
+      "花椒",
+      "香叶",
+      "香果",
+      "盐",
+      "生抽",
+      "蚝油",
+      "料酒"
+    ]
   },
   {
     "id": "htc:鱼香茄子",
@@ -12654,18 +12698,12 @@
       "老抽",
       "醋",
       "水淀粉",
-      "豆瓣酱",
-      "葱",
-      "姜",
-      "蒜",
-      "小米椒"
+      "豆瓣酱"
     ],
     "main": [
       "茄子",
       "肉末",
-      "味精",
-      "水淀粉",
-      "小米椒"
+      "水淀粉"
     ],
     "sections": [
       {
@@ -13072,7 +13110,24 @@
       "url": "https://commons.wikimedia.org/wiki/File:%E9%B1%BC%E9%A6%99%E8%82%89%E4%B8%9D.jpg",
       "description": "2026-12-14 通过 Commons imageinfo/extmetadata 核验：文件名为鱼香肉丝，分类为 Yuxiang rousi，作者字段为 Дмитрий Журавлев (dejur)，来源栏为 http://dejur.livejournal.com/107482.html，Commons 文件页许可为 CC BY-SA 3.0，要求署名。已实际查看并成功加载 536×800 原图，可见盛碗的熟肉丝与木耳、蔬菜丝及酱汁；不是鱼肉或生肉。描述正文仅写俄文“中国菜”，具体菜名由文件名、分类及画面共同确认。未另行核验外链博客当前状态。原图最大边小于 960，无需放大。",
       "changes": "仅缩放、压缩"
-    }
+    },
+    "unquantified": [
+      "里脊肉",
+      "胡萝卜",
+      "青椒",
+      "木耳",
+      "生抽",
+      "料酒",
+      "鸡蛋",
+      "淀粉",
+      "醋",
+      "白糖",
+      "盐",
+      "姜",
+      "葱",
+      "蒜",
+      "豆瓣酱"
+    ]
   },
   {
     "id": "htc:孜然牛肉",
@@ -13084,7 +13139,6 @@
     "weather": "neutral",
     "ingredients": [
       "牛柳",
-      "牛肩肉",
       "青椒",
       "孜然",
       "小米椒",
@@ -13092,14 +13146,17 @@
       "淀粉",
       "食用油",
       "盐",
-      "葱"
+      "葱",
+      "牛肉",
+      "盐量"
     ],
     "main": [
       "牛柳",
-      "牛肩肉",
       "青椒",
       "小米椒",
-      "淀粉"
+      "淀粉",
+      "牛肉",
+      "盐量"
     ],
     "sections": [
       {
@@ -13241,7 +13298,10 @@
       "description": "原站照片题名：Cumin beef。原页许可证与图片已核验，画面经人工查看，确认为对应菜品的成品参考。",
       "changes": "仅缩放、压缩",
       "title": "Cumin beef"
-    }
+    },
+    "unquantified": [
+      "牛柳"
+    ]
   },
   {
     "id": "htc:白灼虾",
@@ -13463,9 +13523,6 @@
       "料酒",
       "生抽",
       "盐",
-      "桂皮",
-      "八角",
-      "香叶",
       "食用油"
     ],
     "main": [
@@ -13575,7 +13632,8 @@
           },
           {
             "kind": "item",
-            "text": "桂皮：1 块"
+            "text": "桂皮：1 块",
+            "optional": true
           },
           {
             "kind": "item",
@@ -13599,11 +13657,13 @@
           },
           {
             "kind": "item",
-            "text": "八角：1 个"
+            "text": "八角：1 个",
+            "optional": true
           },
           {
             "kind": "item",
-            "text": "香叶：1-3 片"
+            "text": "香叶：1-3 片",
+            "optional": true
           },
           {
             "kind": "item",
@@ -13704,8 +13764,7 @@
     ],
     "main": [
       "鱼",
-      "小米椒",
-      "味精"
+      "小米椒"
     ],
     "sections": [
       {
@@ -13890,7 +13949,10 @@
       "url": "https://commons.wikimedia.org/wiki/File:%E4%B8%AD%E5%9B%BD%E7%BA%A2%E7%83%A7%E9%B1%BC.jpg",
       "description": "Commons imageinfo extmetadata原描述：​中国红烧鱼。已查看照片：白色椭圆盘内为熟鱼，鱼皮、鱼头与躯干可辨，表面挂深棕色红烧汁；原中文描述明确为中国红烧鱼。照片较暗、清晰度一般，非生鱼或烹饪过程照。 作者与许可已核对Commons公开元数据；下载URL已实际GET成功，Content-Type=image/jpeg，JPEG实测尺寸500×501，最大边不超过960像素。",
       "changes": "仅缩放、压缩"
-    }
+    },
+    "unquantified": [
+      "料酒"
+    ]
   },
   {
     "id": "htc:烤鱼",
@@ -13913,6 +13975,7 @@
       "青花椒",
       "干辣椒段",
       "彩椒",
+      "火锅底料",
       "豆腐皮",
       "绿豆芽",
       "洋葱",
@@ -14206,7 +14269,15 @@
       "licenseUrl": "https://github.com/Anduin2017/HowToCook/blob/master/LICENSE",
       "url": "https://github.com/Anduin2017/HowToCook/blob/master/dishes/aquatic/%E6%B7%B7%E5%90%88%E7%83%A4%E9%B1%BC/%E7%83%A4%E9%B1%BC.jpg",
       "description": "烤鱼-预览图-1"
-    }
+    },
+    "unquantified": [
+      "火锅底料",
+      "绿豆芽",
+      "豆瓣酱",
+      "花生",
+      "白芝麻",
+      "香菜"
+    ]
   },
   {
     "id": "htc:清蒸鲈鱼",
@@ -15062,7 +15133,11 @@
       "licenseUrl": "https://github.com/Anduin2017/HowToCook/blob/master/LICENSE",
       "url": "https://github.com/Anduin2017/HowToCook/blob/master/dishes/aquatic/%E7%B3%96%E9%86%8B%E9%B2%A4%E9%B1%BC/%E6%88%90%E5%93%81.jpg",
       "description": "糖醋鲤鱼-预览图-2"
-    }
+    },
+    "unquantified": [
+      "香菜",
+      "笊篱一个"
+    ]
   },
   {
     "id": "htc:油焖大虾",
@@ -15080,10 +15155,12 @@
       "盐",
       "冰糖",
       "食用油",
-      "花椒"
+      "花椒",
+      "黄酒"
     ],
     "main": [
-      "虾"
+      "虾",
+      "黄酒"
     ],
     "sections": [
       {
@@ -15228,7 +15305,10 @@
       "licenseUrl": "https://github.com/Anduin2017/HowToCook/blob/master/LICENSE",
       "url": "https://github.com/Anduin2017/HowToCook/blob/master/dishes/aquatic/%E6%B2%B9%E7%84%96%E5%A4%A7%E8%99%BE/%E6%B2%B9%E7%84%96%E5%A4%A7%E8%99%BE.jpg",
       "description": "油焖大虾-预览图-1"
-    }
+    },
+    "unquantified": [
+      "料酒"
+    ]
   },
   {
     "id": "htc:番茄豆腐羹",
@@ -15253,8 +15333,7 @@
       "番茄",
       "鸡蛋",
       "豆腐",
-      "淀粉",
-      "鸡精"
+      "淀粉"
     ],
     "sections": [
       {
@@ -15409,7 +15488,6 @@
     ],
     "main": [
       "白萝卜",
-      "味精",
       "猪油"
     ],
     "sections": [
@@ -15631,7 +15709,8 @@
           },
           {
             "kind": "item",
-            "text": "鸡精 0.5-1 g"
+            "text": "鸡精 0.5-1 g",
+            "optional": true
           },
           {
             "kind": "item",
@@ -15715,7 +15794,8 @@
     "ingredients": [
       "金针菇",
       "鸡蛋",
-      "盐"
+      "盐",
+      "味精"
     ],
     "main": [
       "金针菇",
@@ -15806,7 +15886,10 @@
       "description": "原站照片题名：enoki-egg-drop-soup。原页许可证与图片已核验，画面经人工查看，确认为对应菜品的成品参考。",
       "changes": "仅缩放、压缩",
       "title": "enoki-egg-drop-soup"
-    }
+    },
+    "unquantified": [
+      "鸡蛋"
+    ]
   },
   {
     "id": "htc:苦瓜排骨汤",
@@ -16201,27 +16284,22 @@
       "盐",
       "胡椒粉",
       "葱姜花椒水",
-      "鸡蛋",
       "土豆淀粉",
       "熟豆油",
       "木耳",
       "黄花",
       "葱",
-      "泡好的粉丝",
       "鸡粉",
       "香油",
       "香菜"
     ],
     "main": [
       "前腿肉",
-      "胡椒粉",
       "葱姜花椒水",
-      "鸡蛋",
       "土豆淀粉",
       "熟豆油",
       "木耳",
       "黄花",
-      "泡好的粉丝",
       "鸡粉"
     ],
     "sections": [
@@ -16437,7 +16515,18 @@
       "url": "https://www.flickr.com/photos/25379849@N04/4016306950/",
       "description": "已核验原页许可、实际图片与菜品主体。照片为肉丸清汤成品参考，图中另有豆腐；肉种和具体用量请以本站原文为准。",
       "changes": "仅缩放、压缩；照片为肉丸清汤成品参考，图中另有豆腐；肉种和具体用量请以本站原文为准。；仅非商业使用"
-    }
+    },
+    "unquantified": [
+      "前腿肉",
+      "葱姜花椒水",
+      "熟豆油",
+      "木耳",
+      "黄花",
+      "葱",
+      "鸡粉",
+      "香油",
+      "香菜"
+    ]
   },
   {
     "id": "htc:西红柿鸡蛋汤",
@@ -16590,18 +16679,14 @@
     "weather": "cold",
     "ingredients": [
       "羊肉",
-      "羊杂",
       "食用油",
       "料酒",
       "大葱",
       "白胡椒",
-      "盐",
-      "孜然",
-      "香菜"
+      "盐"
     ],
     "main": [
-      "羊肉",
-      "羊杂"
+      "羊肉"
     ],
     "sections": [
       {
@@ -16678,11 +16763,13 @@
           },
           {
             "kind": "item",
-            "text": "孜然粉 1g"
+            "text": "孜然粉 1g",
+            "optional": true
           },
           {
             "kind": "item",
-            "text": "香菜 20g"
+            "text": "香菜 20g",
+            "optional": true
           }
         ]
       },
@@ -16763,8 +16850,7 @@
       "醋",
       "料酒",
       "黑胡椒",
-      "盐",
-      "葱"
+      "盐"
     ],
     "main": [
       "排骨",
@@ -16946,7 +17032,10 @@
       "licenseUrl": "https://github.com/Anduin2017/HowToCook/blob/master/LICENSE",
       "url": "https://github.com/Anduin2017/HowToCook/blob/master/dishes/soup/%E7%8E%89%E7%B1%B3%E6%8E%92%E9%AA%A8%E6%B1%A4/%E7%8E%89%E7%B1%B3%E6%8E%92%E9%AA%A8%E6%B1%A4.jpeg",
       "description": "玉米排骨汤-预览图-1"
-    }
+    },
+    "unquantified": [
+      "姜"
+    ]
   },
   {
     "id": "htc:紫菜蛋花汤",
@@ -17074,7 +17163,12 @@
       "description": "原站照片题名：豆腐紫菜鸡蛋汤 (tofu seaweed egg drop soup) at Dumpling Monkey, Glasgow。原页许可证与图片已核验，画面经人工查看，确认为对应菜品的成品参考。照片版本另加豆腐，本站用量以原文为准。",
       "changes": "仅缩放、压缩；照片版本另加豆腐，本站用量以原文为准。；仅限非商业使用",
       "title": "豆腐紫菜鸡蛋汤 (tofu seaweed egg drop soup) at Dumpling Monkey, Glasgow"
-    }
+    },
+    "unquantified": [
+      "葱",
+      "食用油",
+      "虾仁"
+    ]
   },
   {
     "id": "htc:茶叶蛋",
@@ -17474,7 +17568,11 @@
       "url": "https://commons.wikimedia.org/wiki/File:%E7%85%8E%E9%A5%BA.jpg",
       "description": "2026-12-14 通过 Commons imageinfo/extmetadata 核验：标题为煎饺，分类为 Jian jiao，描述为面皮包馅的饺子，来源 Own work，作者 Yangbinlive，许可 CC BY-SA 3.0，要求署名。已实际查看并成功加载 960×960 成品照片，盘中多只饺子表面有明显煎成的金黄焦底；不是生饺子或单纯水饺。",
       "changes": "仅缩放、压缩"
-    }
+    },
+    "unquantified": [
+      "芝麻",
+      "葱"
+    ]
   },
   {
     "id": "htc:炒河粉",
@@ -17498,18 +17596,19 @@
       "鸡蛋",
       "蒜",
       "葱",
-      "淀粉"
+      "淀粉",
+      "黄瓜丝"
     ],
     "main": [
       "河粉",
       "猪肉",
       "炒料",
-      "味精",
       "黄瓜",
       "面筋块",
       "绿豆芽",
       "鸡蛋",
-      "淀粉"
+      "淀粉",
+      "黄瓜丝"
     ],
     "sections": [
       {
@@ -17679,7 +17778,10 @@
       "url": "https://commons.wikimedia.org/wiki/File:Beefchowfoon.jpg",
       "description": "2026-12-14 核验。先查询“炒河粉”，排除主要命中的泰式 Pad see ew；再查询“\"chow fun\" filetype:bitmap”命中此图。原图页面中文描述明确为“乾炒牛河 / 干炒牛河”，英文为 Beef chow fun (Dry Fried Version)。已看图为炒制宽扁河粉、牛肉片与豆芽，属于目标泛称“炒河粉”的牛肉版本，而非其他种类面条。采用范围仅为牛肉版炒河粉，不声称与 HowToCook 配料完全相同。页面记录 Flickr 原图由 FlickreviewR 于 2007-06-16 确认 CC BY-SA 2.0，作者 stu_spivack。缩略图实际 GET HTTP 200、image/jpeg，实测 960×720 像素。",
       "changes": "仅缩放、压缩"
-    }
+    },
+    "unquantified": [
+      "猪肉"
+    ]
   },
   {
     "id": "htc:炒年糕",
@@ -17692,9 +17794,9 @@
     "ingredients": [
       "年糕",
       "葱",
+      "酱油",
       "盐",
-      "食用油",
-      "酱油"
+      "食用油"
     ],
     "main": [
       "年糕"
@@ -17839,11 +17941,10 @@
       "胡萝卜",
       "玉米粒",
       "火腿肠",
-      "鸡胸肉",
       "米饭",
       "番茄酱",
       "食用油",
-      "牛奶"
+      "玉米粒和青豆总"
     ],
     "main": [
       "鸡蛋",
@@ -17851,9 +17952,8 @@
       "胡萝卜",
       "玉米粒",
       "火腿肠",
-      "鸡胸肉",
       "米饭",
-      "牛奶"
+      "玉米粒和青豆总"
     ],
     "sections": [
       {
@@ -17946,7 +18046,8 @@
           },
           {
             "kind": "item",
-            "text": "牛奶 10ml（与鸡蛋混合）"
+            "text": "牛奶 10ml（与鸡蛋混合）",
+            "optional": true
           }
         ]
       },
@@ -18055,10 +18156,7 @@
     "main": [
       "面条",
       "肉",
-      "豆角",
-      "鸡精",
-      "味精",
-      "十三香"
+      "豆角"
     ],
     "sections": [
       {
@@ -18588,7 +18686,10 @@
       "licenseUrl": "https://github.com/Anduin2017/HowToCook/blob/master/LICENSE",
       "url": "https://github.com/Anduin2017/HowToCook/blob/master/dishes/staple/%E7%83%99%E9%A5%BC/%E6%88%90%E5%93%81.jpg",
       "description": "烙饼-预览图-1"
-    }
+    },
+    "unquantified": [
+      "食用油"
+    ]
   },
   {
     "id": "htc:油泼面",
@@ -18607,13 +18708,15 @@
       "食用油",
       "生抽",
       "香醋",
-      "青菜"
+      "青菜",
+      "豆芽"
     ],
     "main": [
       "面条",
       "干辣椒面",
       "香醋",
-      "青菜"
+      "青菜",
+      "豆芽"
     ],
     "sections": [
       {
@@ -18807,7 +18910,10 @@
       "url": "https://github.com/Anduin2017/HowToCook/blob/master/dishes/staple/%E9%99%95%E8%A5%BF%E6%B2%B9%E6%B3%BC%E9%9D%A2/%E6%88%90%E5%93%81.png",
       "description": "陕西油泼面",
       "changes": "仅缩放、压缩"
-    }
+    },
+    "unquantified": [
+      "面条"
+    ]
   },
   {
     "id": "htc:手工水饺",
@@ -18819,8 +18925,9 @@
     "weather": "neutral",
     "ingredients": [
       "面粉",
-      "直径",
       "香油",
+      "瘦肉末",
+      "肥肉末",
       "姜",
       "葱",
       "盐",
@@ -18830,7 +18937,8 @@
     ],
     "main": [
       "面粉",
-      "直径",
+      "瘦肉末",
+      "肥肉末",
       "鸡蛋"
     ],
     "sections": [
@@ -19106,24 +19214,20 @@
     "weather": "neutral",
     "ingredients": [
       "面条",
-      "鲜面条也行",
       "番茄",
       "盐",
       "鸡蛋",
       "葱",
       "酱油",
       "蚝油",
-      "鸡精",
       "白糖",
       "青椒",
       "香油"
     ],
     "main": [
       "面条",
-      "鲜面条也行",
       "番茄",
       "鸡蛋",
-      "鸡精",
       "青椒"
     ],
     "sections": [
@@ -19346,7 +19450,11 @@
       "url": "https://github.com/Anduin2017/HowToCook/blob/master/dishes/staple/%E8%A5%BF%E7%BA%A2%E6%9F%BF%E9%B8%A1%E8%9B%8B%E6%8C%82%E9%9D%A2/tomatoNoodle.jpg",
       "description": "西红柿鸡蛋面",
       "changes": "仅缩放、压缩"
-    }
+    },
+    "unquantified": [
+      "葱",
+      "青椒"
+    ]
   },
   {
     "id": "htc:炸酱面",
@@ -19509,7 +19617,10 @@
       "url": "https://commons.wikimedia.org/wiki/File:Zhajiangmian_in_Handan.jpg",
       "description": "2026-12-14 核验。查询“炸酱面”命中；排除同批搜索中的韩式 Jajangmyeon，选择来源明确为中国邯郸的照片。实际 API 描述为“zhajiangmian in Handan.”，分类含 Zha jiang mian 和 Food in Handan。已查看原图页面成品照片：面碗中有深色炸酱、黄瓜丝及其他菜码，符合中式炸酱面。作者及 CC BY-SA 4.0 取自实际 extmetadata。请求宽 720、高限 960 的 API 虽标示 720×960，但所返回 960px URL 实测为 960×1280；故采用 API 返回的 500px 版本，实际 GET HTTP 200、image/jpeg，实测 500×667，最长边小于 960。",
       "changes": "仅缩放、压缩"
-    }
+    },
+    "unquantified": [
+      "蒜"
+    ]
   },
   {
     "id": "htc:鲜肉烧卖",
@@ -19529,23 +19640,17 @@
       "盐",
       "香油",
       "高汤",
-      "浓汤宝",
       "猪油",
       "复配食品增稠剂",
-      "白糖",
-      "白胡椒",
-      "香菇",
-      "虾仁"
+      "浓汤宝"
     ],
     "main": [
       "烧卖皮",
       "猪肉末",
       "高汤",
-      "浓汤宝",
       "猪油",
       "复配食品增稠剂",
-      "香菇",
-      "虾仁"
+      "浓汤宝"
     ],
     "sections": [
       {
@@ -19666,11 +19771,13 @@
           },
           {
             "kind": "item",
-            "text": "糖 2-3 g"
+            "text": "糖 2-3 g",
+            "optional": true
           },
           {
             "kind": "item",
-            "text": "白胡椒粉 2 g"
+            "text": "白胡椒粉 2 g",
+            "optional": true
           },
           {
             "kind": "item",
@@ -19686,19 +19793,23 @@
           },
           {
             "kind": "item",
-            "text": "冬笋 50 g"
+            "text": "冬笋 50 g",
+            "optional": true
           },
           {
             "kind": "item",
-            "text": "皮冻 100 g"
+            "text": "皮冻 100 g",
+            "optional": true
           },
           {
             "kind": "item",
-            "text": "香菇 75 g（或干香菇 30 g 泡发）"
+            "text": "香菇 75 g（或干香菇 30 g 泡发）",
+            "optional": true
           },
           {
             "kind": "item",
-            "text": "虾仁 100-200 g（约 20-25 个）"
+            "text": "虾仁 100-200 g（约 20-25 个）",
+            "optional": true
           },
           {
             "kind": "item",
@@ -19841,10 +19952,7 @@
       "大米",
       "青菜",
       "咸肉",
-      "猪油",
-      "料酒",
-      "白糖",
-      "白胡椒"
+      "猪油"
     ],
     "main": [
       "大米",
@@ -19919,7 +20027,8 @@
           },
           {
             "kind": "item",
-            "text": "冬笋 100 g"
+            "text": "冬笋 100 g",
+            "optional": true
           },
           {
             "kind": "item",
@@ -19927,15 +20036,18 @@
           },
           {
             "kind": "item",
-            "text": "料酒 15 ml"
+            "text": "料酒 15 ml",
+            "optional": true
           },
           {
             "kind": "item",
-            "text": "白糖 0-3 g"
+            "text": "白糖 0-3 g",
+            "optional": true
           },
           {
             "kind": "item",
-            "text": "白胡椒粉 1 g"
+            "text": "白胡椒粉 1 g",
+            "optional": true
           }
         ]
       },
@@ -20029,15 +20141,13 @@
       "八角",
       "冰糖",
       "白胡椒",
-      "米饭",
-      "鸡蛋"
+      "米饭"
     ],
     "main": [
       "红葱头",
       "五花肉",
       "米酒",
-      "米饭",
-      "鸡蛋"
+      "米饭"
     ],
     "sections": [
       {
@@ -20114,7 +20224,8 @@
           },
           {
             "kind": "item",
-            "text": "鸡蛋 4 个（可任意修改鸡蛋个数）"
+            "text": "鸡蛋 4 个（可任意修改鸡蛋个数）",
+            "optional": true
           },
           {
             "kind": "item",
@@ -20150,7 +20261,8 @@
           },
           {
             "kind": "item",
-            "text": "五香粉 6 g"
+            "text": "五香粉 6 g",
+            "optional": true
           },
           {
             "kind": "item",
@@ -20291,8 +20403,7 @@
       "皮蛋",
       "瘦肉",
       "大米",
-      "生菜",
-      "胡椒粉"
+      "生菜"
     ],
     "sections": [
       {
@@ -20621,39 +20732,14 @@
       "糯米",
       "花生",
       "红豆",
-      "红枣",
-      "薏米",
-      "黑米",
-      "小米",
-      "莲子",
-      "绿豆",
-      "黄豆",
-      "豌豆",
-      "红腰豆",
-      "桂圆",
-      "栗子",
-      "核桃",
-      "葡萄干",
-      "冰糖"
+      "红枣"
     ],
     "main": [
       "大米",
       "糯米",
       "花生",
       "红豆",
-      "红枣",
-      "薏米",
-      "黑米",
-      "小米",
-      "莲子",
-      "绿豆",
-      "黄豆",
-      "豌豆",
-      "红腰豆",
-      "桂圆",
-      "栗子",
-      "核桃",
-      "葡萄干"
+      "红枣"
     ],
     "sections": [
       {
@@ -20778,23 +20864,28 @@
           },
           {
             "kind": "item",
-            "text": "薏米 50 g"
+            "text": "薏米 50 g",
+            "optional": true
           },
           {
             "kind": "item",
-            "text": "黑米 50 g"
+            "text": "黑米 50 g",
+            "optional": true
           },
           {
             "kind": "item",
-            "text": "小米 50 g"
+            "text": "小米 50 g",
+            "optional": true
           },
           {
             "kind": "item",
-            "text": "莲子 25 g"
+            "text": "莲子 25 g",
+            "optional": true
           },
           {
             "kind": "item",
-            "text": "绿豆 25 g"
+            "text": "绿豆 25 g",
+            "optional": true
           },
           {
             "kind": "item",
@@ -20806,11 +20897,13 @@
           },
           {
             "kind": "item",
-            "text": "黄豆 25 g"
+            "text": "黄豆 25 g",
+            "optional": true
           },
           {
             "kind": "item",
-            "text": "豌豆 25 g"
+            "text": "豌豆 25 g",
+            "optional": true
           },
           {
             "kind": "item",
@@ -20818,27 +20911,33 @@
           },
           {
             "kind": "item",
-            "text": "桂圆 25 g"
+            "text": "桂圆 25 g",
+            "optional": true
           },
           {
             "kind": "item",
-            "text": "栗子 25 g"
+            "text": "栗子 25 g",
+            "optional": true
           },
           {
             "kind": "item",
-            "text": "去壳核桃 25 g"
+            "text": "去壳核桃 25 g",
+            "optional": true
           },
           {
             "kind": "item",
-            "text": "葡萄干 25 g"
+            "text": "葡萄干 25 g",
+            "optional": true
           },
           {
             "kind": "item",
-            "text": "红腰豆 25 g"
+            "text": "红腰豆 25 g",
+            "optional": true
           },
           {
             "kind": "item",
-            "text": "冰糖 10~25 g 以上原料分量可以按照自己的口味偏好适当调整，对于米类，不建议超过 150 g ，对于其他豆类，不建议超过 50 g 。"
+            "text": "冰糖 10~25 g 以上原料分量可以按照自己的口味偏好适当调整，对于米类，不建议超过 150 g ，对于其他豆类，不建议超过 50 g 。",
+            "optional": true
           }
         ]
       },
@@ -21086,7 +21185,10 @@
       "license": "CC BY 2.0",
       "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
       "changes": "转载公开许可原图，未裁剪或改作；同菜成品外观参考，配料与份量以站内原文为准"
-    }
+    },
+    "unquantified": [
+      "淀粉"
+    ]
   },
   {
     "id": "htc:响油鳝丝",
@@ -21113,7 +21215,6 @@
     ],
     "main": [
       "鳝丝",
-      "胡椒粉",
       "淀粉",
       "猪油"
     ],
@@ -21833,13 +21934,11 @@
       "料酒",
       "酱油",
       "香油",
-      "花生油",
-      "密封袋"
+      "花生油"
     ],
     "main": [
       "黑鳕鱼",
-      "青葱",
-      "密封袋"
+      "青葱"
     ],
     "sections": [
       {
@@ -22062,7 +22161,6 @@
     "main": [
       "注",
       "美人椒",
-      "鸡精",
       "鱼头一个"
     ],
     "sections": [
@@ -22305,7 +22403,17 @@
       "license": "CC BY-SA 2.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
       "changes": "转载公开许可原图，未裁剪或改作；同菜成品外观参考，配料与份量以站内原文为准"
-    }
+    },
+    "unquantified": [
+      "食用油",
+      "盐",
+      "鸡精",
+      "生抽",
+      "老抽",
+      "陈醋",
+      "黑胡椒",
+      "料酒"
+    ]
   },
   {
     "id": "htc:红烧鲤鱼",
@@ -22552,7 +22660,16 @@
       "license": "CC BY-SA 2.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
       "changes": "转载公开许可原图，未裁剪或改作；同菜成品外观参考，配料与份量以站内原文为准"
-    }
+    },
+    "unquantified": [
+      "食用油",
+      "盐",
+      "生抽",
+      "老抽",
+      "陈醋",
+      "蚝油",
+      "料酒"
+    ]
   },
   {
     "id": "htc:肉蟹煲",
@@ -22582,11 +22699,7 @@
       "生抽",
       "老抽",
       "啤酒",
-      "虾",
-      "食用油",
-      "海鲜酱",
-      "黄豆酱",
-      "甜面酱"
+      "食用油"
     ],
     "main": [
       "螃蟹",
@@ -22596,10 +22709,7 @@
       "青椒",
       "红椒",
       "淀粉",
-      "鸡精",
-      "啤酒",
-      "虾",
-      "海鲜酱"
+      "啤酒"
     ],
     "sections": [
       {
@@ -22737,7 +22847,8 @@
           },
           {
             "kind": "item",
-            "text": "虾 200 g"
+            "text": "虾 200 g",
+            "optional": true
           },
           {
             "kind": "item",
@@ -22781,15 +22892,18 @@
           },
           {
             "kind": "item",
-            "text": "海鲜酱 15 g（替代：蚝油 12 g + 白砂糖 3 g）"
+            "text": "海鲜酱 15 g（替代：蚝油 12 g + 白砂糖 3 g）",
+            "optional": true
           },
           {
             "kind": "item",
-            "text": "黄豆酱 15 g（替代：生抽 12 ml + 老抽 2 ml + 白糖 1 g）"
+            "text": "黄豆酱 15 g（替代：生抽 12 ml + 老抽 2 ml + 白糖 1 g）",
+            "optional": true
           },
           {
             "kind": "item",
-            "text": "甜面酱 10 g（替代：白糖 5.5 g + 生抽 4 ml + 老抽 0.5 ml）"
+            "text": "甜面酱 10 g（替代：白糖 5.5 g + 生抽 4 ml + 老抽 0.5 ml）",
+            "optional": true
           },
           {
             "kind": "item",
@@ -22937,7 +23051,6 @@
       "盐",
       "料酒",
       "朗姆酒",
-      "啤酒",
       "香菜",
       "蒜"
     ],
@@ -22945,8 +23058,7 @@
       "罗氏虾",
       "黄油",
       "芥末",
-      "朗姆酒",
-      "啤酒"
+      "朗姆酒"
     ],
     "sections": [
       {
@@ -23139,14 +23251,12 @@
       "料酒",
       "食用油",
       "盐",
-      "蒸鱼豉油",
-      "一次性手套"
+      "蒸鱼豉油"
     ],
     "main": [
       "桂鱼",
       "小米椒",
-      "蒸鱼豉油",
-      "一次性手套"
+      "蒸鱼豉油"
     ],
     "sections": [
       {
@@ -23574,14 +23684,12 @@
       "无盐黄油",
       "蒜",
       "柠檬",
-      "厨房用夹",
       "橄榄油"
     ],
     "main": [
       "虾",
       "无盐黄油",
-      "柠檬",
-      "厨房用夹"
+      "柠檬"
     ],
     "sections": [
       {
@@ -23756,8 +23864,7 @@
       "蛏子",
       "鸡蛋",
       "洋葱",
-      "淀粉",
-      "鸡精"
+      "淀粉"
     ],
     "sections": [
       {
@@ -23921,18 +24028,12 @@
       "菜油",
       "番茄酱",
       "料酒",
-      "老姜",
-      "葱",
-      "冰糖",
-      "鸡蛋",
-      "猪肉末"
+      "姜",
+      "葱"
     ],
     "main": [
       "螃蟹",
-      "菜油",
-      "老姜",
-      "鸡蛋",
-      "猪肉末"
+      "菜油"
     ],
     "sections": [
       {
@@ -24022,7 +24123,8 @@
           },
           {
             "kind": "item",
-            "text": "冰糖 0-15 g"
+            "text": "冰糖 0-15 g",
+            "optional": true
           },
           {
             "kind": "item",
@@ -24050,11 +24152,13 @@
           },
           {
             "kind": "item",
-            "text": "鸡蛋 1 个（约 50 g）"
+            "text": "鸡蛋 1 个（约 50 g）",
+            "optional": true
           },
           {
             "kind": "item",
-            "text": "猪肉末 50 g"
+            "text": "猪肉末 50 g",
+            "optional": true
           },
           {
             "kind": "item",
@@ -24130,7 +24234,6 @@
     "weather": "neutral",
     "ingredients": [
       "剑骨鱼",
-      "鲤鱼",
       "漓泉啤酒",
       "番茄",
       "青椒",
@@ -24148,7 +24251,6 @@
     ],
     "main": [
       "剑骨鱼",
-      "鲤鱼",
       "漓泉啤酒",
       "番茄",
       "青椒",
@@ -24637,7 +24739,11 @@
       "url": "https://github.com/Anduin2017/HowToCook/blob/d9766cbec47531dd500a3b4585a2d89115606c2e/dishes/aquatic/%E9%A6%99%E7%85%8E%E7%BF%98%E5%98%B4%E9%B1%BC/%E9%A6%99%E7%85%8E%E7%BF%98%E5%98%B4%E9%B1%BC.jpeg",
       "title": "香煎翘嘴鱼",
       "changes": "按上游仓库 Unlicense 声明转载，等比例缩放、转换为 JPEG；未裁剪"
-    }
+    },
+    "unquantified": [
+      "青椒",
+      "豆瓣酱"
+    ]
   },
   {
     "id": "htc:鲤鱼炖白菜",
@@ -24848,7 +24954,10 @@
       "url": "https://github.com/Anduin2017/HowToCook/blob/d9766cbec47531dd500a3b4585a2d89115606c2e/dishes/aquatic/%E9%B2%A4%E9%B1%BC%E7%82%96%E7%99%BD%E8%8F%9C/%E9%B2%A4%E9%B1%BC%E7%82%96%E7%99%BD%E8%8F%9C.jpeg",
       "title": "鲤鱼炖白菜",
       "changes": "按上游仓库 Unlicense 声明转载，等比例缩放、转换为 JPEG；未裁剪"
-    }
+    },
+    "unquantified": [
+      "白菜心/娃娃菜"
+    ]
   },
   {
     "id": "htc:黄油煎虾",
@@ -25143,16 +25252,10 @@
     "ingredients": [
       "鸡蛋",
       "盐",
-      "食用油",
-      "分可控火候微波炉",
-      "不可控火候微波炉",
-      "牙签"
+      "食用油"
     ],
     "main": [
-      "鸡蛋",
-      "分可控火候微波炉",
-      "不可控火候微波炉",
-      "牙签"
+      "鸡蛋"
     ],
     "sections": [
       {
@@ -25318,12 +25421,10 @@
     "type": "早餐",
     "weather": "neutral",
     "ingredients": [
-      "鸡蛋",
-      "定时器"
+      "鸡蛋"
     ],
     "main": [
-      "鸡蛋",
-      "定时器"
+      "鸡蛋"
     ],
     "sections": [
       {
@@ -25609,15 +25710,11 @@
     "weather": "neutral",
     "ingredients": [
       "鸡蛋",
-      "高汤",
       "盐",
-      "香油",
-      "微波炉专用盖"
+      "香油"
     ],
     "main": [
-      "鸡蛋",
-      "高汤",
-      "微波炉专用盖"
+      "鸡蛋"
     ],
     "sections": [
       {
@@ -25787,14 +25884,12 @@
     "type": "早餐",
     "weather": "neutral",
     "ingredients": [
-      "微波炉",
       "黄油",
       "面粉",
       "泡打粉",
       "鸡蛋"
     ],
     "main": [
-      "微波炉",
       "黄油",
       "面粉",
       "泡打粉",
@@ -25997,7 +26092,10 @@
       "license": "CC BY 2.0",
       "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
       "changes": "转载公开许可原图，未裁剪或改作；同菜成品外观参考，配料与份量以站内原文为准"
-    }
+    },
+    "unquantified": [
+      "黄油"
+    ]
   },
   {
     "id": "htc:意式香肠北非蛋",
@@ -26016,7 +26114,8 @@
       "洋葱",
       "橄榄油",
       "面包",
-      "肉类"
+      "肉类",
+      "百味来拿坡里意面酱"
     ],
     "main": [
       "意式猪肉香肠",
@@ -26026,7 +26125,8 @@
       "彩椒",
       "洋葱",
       "面包",
-      "肉类"
+      "肉类",
+      "百味来拿坡里意面酱"
     ],
     "sections": [
       {
@@ -26209,7 +26309,12 @@
       "license": "Public Domain Mark",
       "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
       "changes": "转载公开许可原图，未裁剪或改作；同菜成品外观参考，配料与份量以站内原文为准"
-    }
+    },
+    "unquantified": [
+      "意式猪肉香肠",
+      "辣香肠",
+      "面包"
+    ]
   },
   {
     "id": "htc:手抓饼",
@@ -26713,7 +26818,11 @@
       "license": "CC BY 2.0",
       "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
       "changes": "转载公开许可原图，未裁剪或改作；同菜成品外观参考，配料与份量以站内原文为准"
-    }
+    },
+    "unquantified": [
+      "昆布酱油",
+      "葱"
+    ]
   },
   {
     "id": "htc:溏心蛋",
@@ -26724,12 +26833,10 @@
     "type": "早餐",
     "weather": "neutral",
     "ingredients": [
-      "鸡蛋",
-      "更多"
+      "鸡蛋"
     ],
     "main": [
-      "鸡蛋",
-      "更多"
+      "鸡蛋"
     ],
     "sections": [
       {
@@ -27576,7 +27683,10 @@
       "url": "https://github.com/Anduin2017/HowToCook/blob/d9766cbec47531dd500a3b4585a2d89115606c2e/dishes/breakfast/%E8%8B%8F%E6%A0%BC%E5%85%B0%E8%9B%8B/egg3.png",
       "title": "苏格兰蛋-预览图-3",
       "changes": "按上游仓库 Unlicense 声明转载，等比例缩放、转换为 JPEG；未裁剪"
-    }
+    },
+    "unquantified": [
+      "手抓饼皮"
+    ]
   },
   {
     "id": "htc:蒸水蛋",
@@ -28122,7 +28232,10 @@
       "license": "CC BY 2.0",
       "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
       "changes": "转载公开许可原图，未裁剪或改作；同菜成品外观参考，配料与份量以站内原文为准"
-    }
+    },
+    "unquantified": [
+      "水浸金枪鱼罐头"
+    ]
   },
   {
     "id": "htc:韩国麻药鸡蛋",
@@ -28304,7 +28417,11 @@
       "description": "酱油腌制的半熟鸡蛋切半，配葱和辣椒；根据本站原文程序绘制，非实拍照片。",
       "changes": "原创 SVG 矢量绘制，不使用或描摹第三方照片；示意，不用于判断份量、营养或熟透程度",
       "searchNote": "已检索公开图源和许可缓存，未取得经画面与许可核验的可用图片；不代表全网不存在授权照片。"
-    }
+    },
+    "unquantified": [
+      "韩式酱油",
+      "日式味淋"
+    ]
   },
   {
     "id": "htc:鸡蛋三明治",
@@ -28483,8 +28600,7 @@
       "食用油"
     ],
     "main": [
-      "番茄",
-      "鸡精"
+      "番茄"
     ],
     "sections": [
       {
@@ -29122,13 +29238,9 @@
     ],
     "main": [
       "干辣椒面",
-      "胡椒粉",
       "五香粉",
-      "花椒粉",
-      "十三香",
       "麻辣鲜",
-      "白芝麻",
-      "鸡精"
+      "白芝麻"
     ],
     "sections": [
       {
@@ -29453,7 +29565,8 @@
       "白糖",
       "白醋/米醋",
       "料酒",
-      "生抽"
+      "生抽",
+      "白醋"
     ],
     "main": [
       "白醋/米醋"
@@ -29565,7 +29678,10 @@
       "description": "浅棕色糖醋汁，不额外画原文没有的番茄；根据本站原文程序绘制，非实拍照片。",
       "changes": "原创 SVG 矢量绘制，不使用或描摹第三方照片；示意，不用于判断份量、营养或熟透程度",
       "searchNote": "已下载并核图，但照片为含配菜的红色糖醋版本，与本站糖醋汁原料不能明确对应，未采用；采用原创插图，非实拍。"
-    }
+    },
+    "unquantified": [
+      "白醋/米醋"
+    ]
   },
   {
     "id": "htc:草莓酱",
@@ -29697,12 +29813,10 @@
       "葱",
       "姜",
       "洋葱",
-      "料酒",
-      "虾米"
+      "料酒"
     ],
     "main": [
-      "洋葱",
-      "虾米"
+      "洋葱"
     ],
     "sections": [
       {
@@ -29780,7 +29894,8 @@
           },
           {
             "kind": "item",
-            "text": "开洋 50g"
+            "text": "开洋 50g",
+            "optional": true
           }
         ]
       },
@@ -30084,7 +30199,6 @@
     "ingredients": [
       "荔浦芋头",
       "白糖",
-      "冰糖",
       "葱"
     ],
     "main": [
@@ -30203,7 +30317,10 @@
       "url": "https://github.com/Anduin2017/HowToCook/blob/d9766cbec47531dd500a3b4585a2d89115606c2e/dishes/dessert/%E5%8F%8D%E6%B2%99%E8%8A%8B%E5%A4%B4/%E5%8F%8D%E6%B2%99%E8%8A%8B%E5%A4%B4%E6%88%90%E5%93%81.jpg",
       "title": "反沙芋头成品",
       "changes": "按上游仓库 Unlicense 声明转载，等比例缩放、转换为 JPEG；未裁剪"
-    }
+    },
+    "unquantified": [
+      "葱"
+    ]
   },
   {
     "id": "htc:咖啡椰奶冻",
@@ -30524,7 +30641,11 @@
       "license": "CC BY 2.0",
       "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
       "changes": "转载公开许可原图，未裁剪或改作；同菜成品外观参考，配料与份量以站内原文为准"
-    }
+    },
+    "unquantified": [
+      "原味奥利奥",
+      "一个容量在"
+    ]
   },
   {
     "id": "htc:戚风蛋糕",
@@ -30971,16 +31092,14 @@
       "放凉浓缩咖啡",
       "无菌鸡蛋",
       "白糖",
-      "可可粉",
-      "朗姆酒"
+      "可可粉"
     ],
     "main": [
       "马斯卡彭芝士",
       "手指饼干",
       "放凉浓缩咖啡",
       "无菌鸡蛋",
-      "可可粉",
-      "朗姆酒"
+      "可可粉"
     ],
     "sections": [
       {
@@ -31070,7 +31189,8 @@
           },
           {
             "kind": "item",
-            "text": "朗姆酒 35ml"
+            "text": "朗姆酒 35ml",
+            "optional": true
           }
         ]
       },
@@ -31337,7 +31457,18 @@
       "url": "https://github.com/Anduin2017/HowToCook/blob/d9766cbec47531dd500a3b4585a2d89115606c2e/dishes/dessert/%E6%97%A0%E5%8E%A8%E5%B8%88%E6%9C%BA%E8%9C%82%E8%9C%9C%E9%9D%A2%E5%8C%85/%E6%97%A0%E5%8E%A8%E5%B8%88%E6%9C%BA%E8%9C%82%E8%9C%9C%E9%9D%A2%E5%8C%85.jpg",
       "title": "自家成品",
       "changes": "按上游仓库 Unlicense 声明转载，等比例缩放、转换为 JPEG；未裁剪"
-    }
+    },
+    "unquantified": [
+      "高筋面粉",
+      "牛奶",
+      "酵母",
+      "鸡蛋",
+      "白糖",
+      "盐",
+      "黄油",
+      "蜂蜜",
+      "芝麻"
+    ]
   },
   {
     "id": "htc:炸鲜奶",
@@ -31351,21 +31482,17 @@
       "牛奶",
       "玉米淀粉",
       "低筋面粉",
-      "面粉",
       "面包糠",
       "鸡蛋",
       "白糖",
-      "大",
       "食用油"
     ],
     "main": [
       "牛奶",
       "玉米淀粉",
       "低筋面粉",
-      "面粉",
       "面包糠",
-      "鸡蛋",
-      "大"
+      "鸡蛋"
     ],
     "sections": [
       {
@@ -31560,7 +31687,6 @@
       "鸡蛋",
       "鸡蛋黄",
       "淡奶油",
-      "低筋面粉",
       "巧克力"
     ],
     "main": [
@@ -31568,7 +31694,6 @@
       "鸡蛋",
       "鸡蛋黄",
       "淡奶油",
-      "低筋面粉",
       "巧克力"
     ],
     "sections": [
@@ -31688,7 +31813,15 @@
       "url": "https://github.com/Anduin2017/HowToCook/blob/d9766cbec47531dd500a3b4585a2d89115606c2e/dishes/dessert/%E7%83%A4%E7%AE%B1%E7%89%88%E5%B7%B4%E6%96%AF%E5%85%8B%E8%8A%9D%E5%A3%AB%E8%9B%8B%E7%B3%95/%E7%83%A4%E7%AE%B1%E7%89%88%E5%B7%B4%E6%96%AF%E5%85%8B%E8%8A%9D%E5%A3%AB%E8%9B%8B%E7%B3%95.jpg",
       "title": "自家成品",
       "changes": "按上游仓库 Unlicense 声明转载，等比例缩放、转换为 JPEG；未裁剪"
-    }
+    },
+    "unquantified": [
+      "奶油奶酪",
+      "白糖",
+      "鸡蛋",
+      "鸡蛋黄",
+      "淡奶油",
+      "巧克力"
+    ]
   },
   {
     "id": "htc:烤蛋挞",
@@ -31703,17 +31836,13 @@
       "鸡蛋",
       "牛奶",
       "淡奶油",
-      "白糖",
-      "搅拌器",
-      "超市即有售"
+      "白糖"
     ],
     "main": [
       "蛋挞皮",
       "鸡蛋",
       "牛奶",
-      "淡奶油",
-      "搅拌器",
-      "超市即有售"
+      "淡奶油"
     ],
     "sections": [
       {
@@ -32277,8 +32406,7 @@
       "小豆蔻粉",
       "腰果",
       "杏仁",
-      "葡萄干",
-      "刨丝器"
+      "葡萄干"
     ],
     "main": [
       "胡萝卜",
@@ -32287,8 +32415,7 @@
       "小豆蔻粉",
       "腰果",
       "杏仁",
-      "葡萄干",
-      "刨丝器"
+      "葡萄干"
     ],
     "sections": [
       {
@@ -32714,16 +32841,14 @@
       "盐",
       "泡打粉",
       "鸡蛋",
-      "淡奶油",
-      "奶油奶酪"
+      "淡奶油"
     ],
     "main": [
       "无盐黄油",
       "低筋面粉",
       "泡打粉",
       "鸡蛋",
-      "淡奶油",
-      "奶油奶酪"
+      "淡奶油"
     ],
     "sections": [
       {
@@ -32821,7 +32946,8 @@
           },
           {
             "kind": "item",
-            "text": "奶油奶酪 50g"
+            "text": "奶油奶酪 50g",
+            "optional": true
           }
         ]
       },
@@ -33820,7 +33946,11 @@
       "url": "https://github.com/Anduin2017/HowToCook/blob/d9766cbec47531dd500a3b4585a2d89115606c2e/dishes/dessert/%E9%BE%9F%E8%8B%93%E8%86%8F/%E9%BE%9F%E8%8B%93%E8%86%8F%E6%88%90%E5%93%81.jpg",
       "title": "龟苓膏成品",
       "changes": "按上游仓库 Unlicense 声明转载，等比例缩放、转换为 JPEG；未裁剪"
-    }
+    },
+    "unquantified": [
+      "龟苓膏粉",
+      "白糖"
+    ]
   },
   {
     "id": "htc:B52轰炸机",
@@ -33969,7 +34099,6 @@
     "weather": "neutral",
     "ingredients": [
       "冰镇苏打水",
-      "压汁器",
       "研杵",
       "糖浆",
       "金色朗姆酒",
@@ -33977,7 +34106,6 @@
     ],
     "main": [
       "冰镇苏打水",
-      "压汁器",
       "研杵",
       "糖浆",
       "金色朗姆酒",
@@ -34124,7 +34252,11 @@
       "license": "CC BY 2.0",
       "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
       "changes": "转载公开许可原图，未裁剪或改作；同菜成品外观参考，配料与份量以站内原文为准"
-    }
+    },
+    "unquantified": [
+      "冰镇苏打水",
+      "研杵"
+    ]
   },
   {
     "id": "htc:冬瓜茶",
@@ -34651,15 +34783,13 @@
       "波旁威士忌",
       "可口可乐",
       "冰块",
-      "威士忌",
-      "柠檬"
+      "威士忌"
     ],
     "main": [
       "波旁威士忌",
       "可口可乐",
       "冰块",
-      "威士忌",
-      "柠檬"
+      "威士忌"
     ],
     "sections": [
       {
@@ -34725,7 +34855,8 @@
           },
           {
             "kind": "item",
-            "text": "柠檬 1 个"
+            "text": "柠檬 1 个",
+            "optional": true
           },
           {
             "kind": "item",
@@ -34794,7 +34925,10 @@
       "license": "CC BY 2.0",
       "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
       "changes": "转载公开许可原图，未裁剪或改作；同菜成品外观参考，配料与份量以站内原文为准"
-    }
+    },
+    "unquantified": [
+      "波旁威士忌"
+    ]
   },
   {
     "id": "htc:奇异果菠菜特调",
@@ -34805,14 +34939,12 @@
     "type": "饮品",
     "weather": "neutral",
     "ingredients": [
-      "原料",
       "奇异果",
       "苹果",
       "菠菜叶",
       "白糖"
     ],
     "main": [
-      "原料",
       "奇异果",
       "苹果",
       "菠菜叶"
@@ -34979,14 +35111,12 @@
     "ingredients": [
       "袋泡红茶",
       "全脂奶粉",
-      "淡奶",
       "奶粉",
       "砂糖"
     ],
     "main": [
       "袋泡红茶",
       "全脂奶粉",
-      "淡奶",
       "奶粉",
       "砂糖"
     ],
@@ -35091,7 +35221,10 @@
       "license": "CC BY 2.0",
       "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
       "changes": "按公开许可图源提供的版本转载，未主动裁剪或改作；同菜成品外观参考，用料与份量以原文为准。"
-    }
+    },
+    "unquantified": [
+      "全脂奶粉"
+    ]
   },
   {
     "id": "htc:杨枝甘露",
@@ -35252,12 +35385,10 @@
     "type": "饮品",
     "weather": "neutral",
     "ingredients": [
-      "原料",
       "柠檬",
       "果蜜"
     ],
     "main": [
-      "原料",
       "柠檬",
       "果蜜"
     ],
@@ -35767,11 +35898,13 @@
     "weather": "neutral",
     "ingredients": [
       "原味酸奶",
+      "牛油果",
       "蜂蜜",
       "冷牛奶"
     ],
     "main": [
       "原味酸奶",
+      "牛油果",
       "冷牛奶"
     ],
     "sections": [
@@ -35925,23 +36058,18 @@
     "type": "饮品",
     "weather": "neutral",
     "ingredients": [
-      "原料",
       "百香果",
       "橙子",
       "茉莉绿茶茶叶/苏打气泡水二选一",
       "白糖",
       "冰块",
-      "手动压汁器",
-      "茉莉绿茶茶叶",
-      "蜂蜜"
+      "茉莉绿茶茶叶"
     ],
     "main": [
-      "原料",
       "百香果",
       "橙子",
       "茉莉绿茶茶叶/苏打气泡水二选一",
       "冰块",
-      "手动压汁器",
       "茉莉绿茶茶叶"
     ],
     "sections": [
@@ -36044,7 +36172,8 @@
           },
           {
             "kind": "item",
-            "text": "蜂蜜 10 克（如果没有可以用 5 克白砂糖代替）"
+            "text": "蜂蜜 10 克（如果没有可以用 5 克白砂糖代替）",
+            "optional": true
           }
         ]
       },
@@ -36153,7 +36282,10 @@
       "url": "https://github.com/Anduin2017/HowToCook/blob/d9766cbec47531dd500a3b4585a2d89115606c2e/dishes/drink/%E7%99%BE%E9%A6%99%E6%9E%9C%E6%A9%99%E5%AD%90%E7%89%B9%E8%B0%83/soda-version.jpg",
       "title": "百香果橙子特调-预览图-2",
       "changes": "按上游仓库 Unlicense 声明转载，等比例缩放、转换为 JPEG；未裁剪"
-    }
+    },
+    "unquantified": [
+      "茉莉绿茶茶叶/苏打气泡水二选一"
+    ]
   },
   {
     "id": "htc:砂糖椰子冰沙",
@@ -36278,7 +36410,10 @@
       "url": "https://github.com/Anduin2017/HowToCook/blob/d9766cbec47531dd500a3b4585a2d89115606c2e/dishes/drink/%E7%A0%82%E7%B3%96%E6%A4%B0%E5%AD%90%E5%86%B0%E6%B2%99/%E7%A0%82%E7%B3%96%E6%A4%B0%E5%AD%90%E5%86%B0%E6%B2%99-1.jpg",
       "title": "alt text",
       "changes": "按上游仓库 Unlicense 声明转载，等比例缩放、转换为 JPEG；未裁剪"
-    }
+    },
+    "unquantified": [
+      "瓶装椰汁"
+    ]
   },
   {
     "id": "htc:耙耙柑茶",
@@ -36289,13 +36424,11 @@
     "type": "饮品",
     "weather": "neutral",
     "ingredients": [
-      "原料",
       "耙耙柑",
       "茉莉绿茶",
       "冰块"
     ],
     "main": [
-      "原料",
       "耙耙柑",
       "茉莉绿茶",
       "冰块"
@@ -36466,9 +36599,7 @@
       "苏打水",
       "奶油",
       "牛奶",
-      "白糖",
-      "海盐",
-      "朗姆酒"
+      "白糖"
     ],
     "main": [
       "咖啡液",
@@ -36476,9 +36607,7 @@
       "冰块",
       "苏打水",
       "奶油",
-      "牛奶",
-      "海盐",
-      "朗姆酒"
+      "牛奶"
     ],
     "sections": [
       {
@@ -36580,11 +36709,13 @@
           },
           {
             "kind": "item",
-            "text": "海盐 0.5g"
+            "text": "海盐 0.5g",
+            "optional": true
           },
           {
             "kind": "item",
-            "text": "朗姆酒 5ml"
+            "text": "朗姆酒 5ml",
+            "optional": true
           }
         ]
       },
@@ -36649,13 +36780,11 @@
     "weather": "neutral",
     "ingredients": [
       "糯米",
-      "安琪甜酒曲一包",
-      "干净密封玻璃"
+      "安琪甜酒曲一包"
     ],
     "main": [
       "糯米",
-      "安琪甜酒曲一包",
-      "干净密封玻璃"
+      "安琪甜酒曲一包"
     ],
     "sections": [
       {
@@ -36818,7 +36947,11 @@
       "url": "https://github.com/Anduin2017/HowToCook/blob/d9766cbec47531dd500a3b4585a2d89115606c2e/dishes/drink/%E9%85%92%E9%85%BF%E9%86%AA%E7%B3%9F/%E9%85%92%E9%85%BF%E9%86%AA%E7%B3%9F.jpeg",
       "title": "酒酿成品",
       "changes": "按上游仓库 Unlicense 声明转载，等比例缩放、转换为 JPEG；未裁剪"
-    }
+    },
+    "unquantified": [
+      "糯米",
+      "安琪甜酒曲一包"
+    ]
   },
   {
     "id": "htc:酸梅汤",
@@ -37008,12 +37141,10 @@
     "type": "饮品",
     "weather": "neutral",
     "ingredients": [
-      "酸梅晶固体饮料",
-      "方糖"
+      "酸梅晶固体饮料"
     ],
     "main": [
-      "酸梅晶固体饮料",
-      "方糖"
+      "酸梅晶固体饮料"
     ],
     "sections": [
       {
@@ -37063,7 +37194,8 @@
           },
           {
             "kind": "item",
-            "text": "方糖 9 克"
+            "text": "方糖 9 克",
+            "optional": true
           },
           {
             "kind": "item",
@@ -38401,7 +38533,6 @@
       "猪肉末",
       "鸡蛋",
       "葱姜末",
-      "胡椒粉",
       "淀粉",
       "水淀粉"
     ],
@@ -38618,50 +38749,18 @@
       "白蔻",
       "小茴香",
       "白芝麻",
-      "盐量",
-      "味精量",
-      "蚝油量",
-      "料酒量",
-      "油量",
-      "蒜量",
-      "姜量",
-      "小葱/大葱/洋葱总量",
-      "干辣椒量",
-      "青花椒量",
-      "八角量",
-      "桂皮量",
-      "香叶量",
-      "山奈量",
-      "白蔻量",
-      "小茴香量",
-      "白芝麻量"
+      "食用油",
+      "小葱/大葱/洋葱总"
     ],
     "main": [
       "兔肉",
-      "味精",
       "小葱/大葱/洋葱",
       "青花椒",
       "山奈",
       "白蔻",
       "小茴香",
       "白芝麻",
-      "盐量",
-      "味精量",
-      "蚝油量",
-      "料酒量",
-      "油量",
-      "蒜量",
-      "姜量",
-      "小葱/大葱/洋葱总量",
-      "干辣椒量",
-      "青花椒量",
-      "八角量",
-      "桂皮量",
-      "香叶量",
-      "山奈量",
-      "白蔻量",
-      "小茴香量",
-      "白芝麻量"
+      "小葱/大葱/洋葱总"
     ],
     "sections": [
       {
@@ -39416,6 +39515,7 @@
     "type": "肉类",
     "weather": "neutral",
     "ingredients": [
+      "五花肉",
       "商芝",
       "葱",
       "姜",
@@ -39432,8 +39532,8 @@
       "熟猪油"
     ],
     "main": [
+      "五花肉",
       "商芝",
-      "味精",
       "摊鸡蛋皮",
       "精盐",
       "鸡汤",
@@ -39820,7 +39920,10 @@
       "license": "CC0 1.0",
       "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
       "changes": "按公开许可图源提供的图片版本转载，未主动裁剪或改作；同菜成品外观参考，配料和用量以站内原文为准。 原图是空气烤制鸡大腿，未说明奥尔良腌料；本页使用手枪腿和奥尔良调味，以文字为准，不作为本次配方实拍。"
-    }
+    },
+    "unquantified": [
+      "豉油调味汁"
+    ]
   },
   {
     "id": "htc:奶酪培根通心粉",
@@ -39839,8 +39942,7 @@
       "面粉",
       "牛奶",
       "蒜",
-      "培根",
-      "其他肉类"
+      "培根"
     ],
     "main": [
       "通心粉",
@@ -39850,8 +39952,7 @@
       "黄油",
       "面粉",
       "牛奶",
-      "培根",
-      "其他肉类"
+      "培根"
     ],
     "sections": [
       {
@@ -40061,7 +40162,7 @@
     "type": "肉类",
     "weather": "neutral",
     "ingredients": [
-      "鸡",
+      "鸡肉",
       "姜",
       "啤酒",
       "生抽",
@@ -40074,7 +40175,7 @@
       "食用油"
     ],
     "main": [
-      "鸡",
+      "鸡肉",
       "啤酒",
       "小米椒",
       "美人辣",
@@ -40646,9 +40747,7 @@
     "main": [
       "生鸡肝",
       "蒜苗",
-      "鸡精",
-      "五香粉",
-      "胡椒粉"
+      "五香粉"
     ],
     "sections": [
       {
@@ -40910,7 +41009,6 @@
     "main": [
       "小米椒",
       "五花肉/瘦肉",
-      "鸡精",
       "姜蒜"
     ],
     "sections": [
@@ -41084,9 +41182,9 @@
     "type": "肉类",
     "weather": "neutral",
     "ingredients": [
-      "去皮猪肉",
+      "猪肉",
       "食用油",
-      "老姜",
+      "姜",
       "葱",
       "料酒",
       "盐",
@@ -41094,27 +41192,17 @@
       "胡椒粉",
       "味精",
       "鸡精",
-      "花椒碎",
-      "花椒粒",
+      "花椒",
       "生抽",
       "鸡蛋",
       "面粉",
-      "红薯淀粉",
-      "猪肉"
+      "红薯淀粉"
     ],
     "main": [
-      "去皮猪肉",
-      "老姜",
-      "十三香",
-      "胡椒粉",
-      "味精",
-      "鸡精",
-      "花椒碎",
-      "花椒粒",
+      "猪肉",
       "鸡蛋",
       "面粉",
-      "红薯淀粉",
-      "猪肉"
+      "红薯淀粉"
     ],
     "sections": [
       {
@@ -41404,7 +41492,10 @@
       "description": "细长金黄色裹粉猪肉条，不画成炸鸡；根据本站原文程序绘制，非实拍照片。",
       "changes": "原创 SVG 矢量绘制，不使用或描摹第三方照片；示意，不用于判断份量、营养或熟透程度",
       "searchNote": "已检索公开图源和许可缓存，未取得经画面与许可核验的可用图片；不代表全网不存在授权照片。"
-    }
+    },
+    "unquantified": [
+      "食用油"
+    ]
   },
   {
     "id": "htc:尖叫牛蛙",
@@ -41429,8 +41520,6 @@
       "料酒",
       "葱",
       "牛蛙肉块",
-      "藤椒油",
-      "猪油",
       "食用油"
     ],
     "main": [
@@ -41440,12 +41529,9 @@
       "野山椒",
       "青红辣椒",
       "盐巴",
-      "胡椒粉",
       "淀粉",
       "啤酒",
-      "牛蛙肉块",
-      "藤椒油",
-      "猪油"
+      "牛蛙肉块"
     ],
     "sections": [
       {
@@ -41587,7 +41673,8 @@
           },
           {
             "kind": "item",
-            "text": "藤椒油 5-10ml"
+            "text": "藤椒油 5-10ml",
+            "optional": true
           },
           {
             "kind": "item",
@@ -41595,7 +41682,8 @@
           },
           {
             "kind": "item",
-            "text": "猪油 20ml（没有猪油也可，用食用油替代）"
+            "text": "猪油 20ml（没有猪油也可，用食用油替代）",
+            "optional": true
           },
           {
             "kind": "item",
@@ -41694,13 +41782,11 @@
       "尖椒",
       "酱油",
       "盐",
-      "白糖",
-      "牛肉用量为"
+      "白糖"
     ],
     "main": [
       "牛肉",
-      "尖椒",
-      "牛肉用量为"
+      "尖椒"
     ],
     "sections": [
       {
@@ -41874,7 +41960,11 @@
       "description": "牛肉条与青椒丝快炒；根据本站原文程序绘制，非实拍照片。",
       "changes": "原创 SVG 矢量绘制，不使用或描摹第三方照片；示意，不用于判断份量、营养或熟透程度",
       "searchNote": "已检索公开图源和许可缓存，未取得经画面与许可核验的可用图片；不代表全网不存在授权照片。"
-    }
+    },
+    "unquantified": [
+      "蒜",
+      "尖椒"
+    ]
   },
   {
     "id": "htc:山西过油肉",
@@ -41901,8 +41991,7 @@
       "陈醋",
       "花椒粉",
       "鸡精",
-      "生抽",
-      "其他调料"
+      "生抽"
     ],
     "main": [
       "猪里脊",
@@ -41910,10 +41999,7 @@
       "鸡蛋",
       "淀粉",
       "木耳",
-      "葱头",
-      "花椒粉",
-      "鸡精",
-      "其他调料"
+      "葱头"
     ],
     "sections": [
       {
@@ -42107,7 +42193,14 @@
       "description": "里脊肉片与蒜薹短段同炒；根据本站原文程序绘制，非实拍照片。",
       "changes": "原创 SVG 矢量绘制，不使用或描摹第三方照片；示意，不用于判断份量、营养或熟透程度",
       "searchNote": "已检索公开图源和许可缓存，未取得经画面与许可核验的可用图片；不代表全网不存在授权照片。"
-    }
+    },
+    "unquantified": [
+      "酱油",
+      "料酒",
+      "陈醋",
+      "花椒粉",
+      "鸡精"
+    ]
   },
   {
     "id": "htc:巴基斯坦牛肉咖喱",
@@ -42123,8 +42216,7 @@
       "螺丝椒",
       "原味酸奶",
       "蒜粉",
-      "姜粉",
-      "Masala"
+      "姜粉"
     ],
     "main": [
       "牛肉",
@@ -42132,8 +42224,7 @@
       "螺丝椒",
       "原味酸奶",
       "蒜粉",
-      "姜粉",
-      "Masala"
+      "姜粉"
     ],
     "sections": [
       {
@@ -42219,7 +42310,8 @@
           },
           {
             "kind": "item",
-            "text": "Masala 粉一包 50g"
+            "text": "Masala 粉一包 50g",
+            "optional": true
           },
           {
             "kind": "item",
@@ -42557,16 +42649,14 @@
       "淀粉",
       "郫县红油豆瓣酱",
       "白糖",
-      "花椒碎"
+      "花椒"
     ],
     "main": [
       "鸡腿",
       "土豆",
       "青椒",
-      "胡椒粉",
       "淀粉",
-      "郫县红油豆瓣酱",
-      "花椒碎"
+      "郫县红油豆瓣酱"
     ],
     "sections": [
       {
@@ -43011,26 +43101,12 @@
       "橄榄油",
       "蒜",
       "柠檬汁",
-      "欧芹",
-      "鸡腿肉用量通常来说为",
-      "盐用量为",
-      "黑胡椒用量为",
-      "橄榄油用量为",
-      "蒜用量为",
-      "柠檬汁用量为",
-      "欧芹用量为"
+      "欧芹"
     ],
     "main": [
       "鸡腿",
       "柠檬汁",
-      "欧芹",
-      "鸡腿肉用量通常来说为",
-      "盐用量为",
-      "黑胡椒用量为",
-      "橄榄油用量为",
-      "蒜用量为",
-      "柠檬汁用量为",
-      "欧芹用量为"
+      "欧芹"
     ],
     "sections": [
       {
@@ -43772,7 +43848,6 @@
       "姜",
       "香菇",
       "洋葱",
-      "红葱头",
       "蒜",
       "香叶",
       "八角",
@@ -43791,7 +43866,6 @@
       "南乳",
       "香菇",
       "洋葱",
-      "红葱头",
       "其余配菜例如马蹄",
       "土豆",
       "炸腐竹",
@@ -44078,7 +44152,13 @@
       "license": "CC BY 2.0",
       "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
       "changes": "按公开许可图源提供的图片版本转载，未主动裁剪或改作；同菜成品外观参考，配料和用量以站内原文为准。"
-    }
+    },
+    "unquantified": [
+      "料酒",
+      "蚝油",
+      "其余配菜例如马蹄",
+      "土豆"
+    ]
   },
   {
     "id": "htc:柱候牛腩",
@@ -44090,31 +44170,33 @@
     "weather": "neutral",
     "ingredients": [
       "牛腩",
-      "花雕酒",
-      "姜",
-      "香叶",
-      "花椒",
-      "八角",
-      "丁香",
-      "甘草",
-      "南腐乳",
-      "豆瓣酱",
-      "冰糖",
-      "白酒",
       "柱候酱",
+      "豆瓣酱",
       "蚝油",
       "老抽",
       "生抽",
+      "花雕酒",
+      "香叶",
+      "花椒",
+      "八角",
+      "干辣椒",
+      "姜",
+      "蒜",
+      "丁香",
+      "甘草",
+      "南腐乳",
+      "冰糖",
+      "白酒",
       "叉烧酱"
     ],
     "main": [
       "牛腩",
+      "柱候酱",
       "花雕酒",
       "丁香",
       "甘草",
       "南腐乳",
       "白酒",
-      "柱候酱",
       "叉烧酱"
     ],
     "sections": [
@@ -44181,7 +44263,8 @@
           },
           {
             "kind": "item",
-            "text": "小米辣 1 条（可根据口味调整用量）"
+            "text": "小米辣 1 条（可根据口味调整用量）",
+            "optional": true
           },
           {
             "kind": "item",
@@ -44690,7 +44773,30 @@
       "url": "https://github.com/Anduin2017/HowToCook/blob/d9766cbec47531dd500a3b4585a2d89115606c2e/dishes/meat_dish/%E6%A1%82%E6%9E%97%E5%8D%81%E5%85%AB%E9%85%BF/%E8%8B%A6%E7%93%9C%E9%85%BF.png",
       "title": "苦瓜酿",
       "changes": "按上游仓库 Unlicense 声明转载，等比例缩放、转换为 JPEG；未裁剪"
-    }
+    },
+    "unquantified": [
+      "青椒",
+      "苦瓜",
+      "茄子",
+      "田螺",
+      "豆腐",
+      "香菇",
+      "南瓜花",
+      "柚子",
+      "竹笋",
+      "冬瓜",
+      "香芋",
+      "蒜",
+      "番茄",
+      "豆芽",
+      "蛋",
+      "香菌",
+      "原则",
+      "猪肉末",
+      "虾滑馅",
+      "鱼肉馅",
+      "混合馅"
+    ]
   },
   {
     "id": "htc:椒盐排条",
@@ -44914,12 +45020,21 @@
       "洋葱",
       "猪肉片",
       "蕃茄酱",
-      "香油"
+      "香油",
+      "猪肉",
+      "蒜",
+      "食用油",
+      "黑胡椒",
+      "酱油",
+      "白糖",
+      "番茄酱",
+      "料酒"
     ],
     "main": [
       "洋葱",
       "猪肉片",
-      "蕃茄酱"
+      "蕃茄酱",
+      "猪肉"
     ],
     "sections": [
       {
@@ -45073,7 +45188,11 @@
       "description": "猪肉片与弧形洋葱片同炒；根据本站原文程序绘制，非实拍照片。",
       "changes": "原创 SVG 矢量绘制，不使用或描摹第三方照片；示意，不用于判断份量、营养或熟透程度",
       "searchNote": "已检索公开图源和许可缓存，未取得经画面与许可核验的可用图片；不代表全网不存在授权照片。"
-    }
+    },
+    "unquantified": [
+      "猪肉片",
+      "蕃茄酱"
+    ]
   },
   {
     "id": "htc:淄博烧烤",
@@ -45089,20 +45208,12 @@
       "大葱",
       "芝麻酱",
       "甜面酱",
-      "芝麻盐",
-      "烧烤炉",
-      "烤网",
-      "炭火",
-      "燃气"
+      "芝麻盐"
     ],
     "main": [
       "猪五花肉",
       "小薄饼",
-      "芝麻盐",
-      "烧烤炉",
-      "烤网",
-      "炭火",
-      "燃气"
+      "芝麻盐"
     ],
     "sections": [
       {
@@ -45261,7 +45372,10 @@
       "url": "https://github.com/Anduin2017/HowToCook/blob/d9766cbec47531dd500a3b4585a2d89115606c2e/dishes/meat_dish/%E6%B7%84%E5%8D%9A%E7%83%A7%E7%83%A4/%E6%B7%84%E5%8D%9A%E7%83%A7%E7%83%A4.jpg",
       "title": "淄博烧烤",
       "changes": "按上游仓库 Unlicense 声明转载，等比例缩放、转换为 JPEG；未裁剪"
-    }
+    },
+    "unquantified": [
+      "芝麻盐"
+    ]
   },
   {
     "id": "htc:清蒸鳜鱼",
@@ -45464,6 +45578,7 @@
     "type": "肉类",
     "weather": "neutral",
     "ingredients": [
+      "五花肉",
       "姜",
       "生抽",
       "老抽",
@@ -45473,8 +45588,7 @@
       "冰糖",
       "料酒",
       "盐",
-      "食用油",
-      "五花肉"
+      "食用油"
     ],
     "main": [
       "五花肉"
@@ -46100,7 +46214,12 @@
       "url": "https://github.com/Anduin2017/HowToCook/blob/d9766cbec47531dd500a3b4585a2d89115606c2e/dishes/meat_dish/%E6%BE%B3%E9%97%A8%E6%B9%BF%E7%89%88%E5%85%8D%E6%B2%BB%E7%89%9B%E8%82%89%E9%A5%AD/%E6%BE%B3%E9%97%A8%E6%B9%BF%E7%89%88%E5%85%8D%E6%B2%BB%E7%89%9B%E8%82%89%E9%A5%AD.jpg",
       "title": "澳门湿版免治牛肉饭",
       "changes": "按上游仓库 Unlicense 声明转载，等比例缩放、转换为 JPEG；未裁剪"
-    }
+    },
+    "unquantified": [
+      "黄油",
+      "黑胡椒",
+      "米饭"
+    ]
   },
   {
     "id": "htc:烤鸡翅",
@@ -46116,11 +46235,11 @@
       "黑胡椒",
       "酱油",
       "料酒",
-      "鸡翅用量为"
+      "鸡翅"
     ],
     "main": [
       "鸡翅中",
-      "鸡翅用量为"
+      "鸡翅"
     ],
     "sections": [
       {
@@ -46255,7 +46374,10 @@
       "license": "CC BY 2.0",
       "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
       "changes": "转载公开许可原图，未裁剪或改作；同菜成品外观参考，配料与份量以站内原文为准"
-    }
+    },
+    "unquantified": [
+      "鸡翅中"
+    ]
   },
   {
     "id": "htc:煎烤羊排",
@@ -46528,7 +46650,6 @@
     "type": "肉类",
     "weather": "neutral",
     "ingredients": [
-      "汤匙",
       "牛排",
       "橄榄油",
       "黄油",
@@ -46541,7 +46662,6 @@
       "百里香"
     ],
     "main": [
-      "汤匙",
       "牛排",
       "黄油",
       "口蘑",
@@ -46881,8 +47001,7 @@
       "丁香",
       "香叶",
       "小茴香",
-      "主料",
-      "调料",
+      "盐",
       "味精",
       "鸡精",
       "生抽",
@@ -46896,10 +47015,6 @@
       "白芷",
       "丁香",
       "小茴香",
-      "主料",
-      "调料",
-      "味精",
-      "鸡精",
       "香料包"
     ],
     "sections": [
@@ -47007,7 +47122,14 @@
       "url": "https://github.com/Anduin2017/HowToCook/blob/d9766cbec47531dd500a3b4585a2d89115606c2e/dishes/meat_dish/%E7%8C%AA%E7%9A%AE%E5%86%BB/%E7%8C%AA%E7%9A%AE%E5%86%BB.jpg",
       "title": "无骨鸡爪成品",
       "changes": "按上游仓库 Unlicense 声明转载，等比例缩放、转换为 JPEG；未裁剪"
-    }
+    },
+    "unquantified": [
+      "白芷",
+      "桂皮",
+      "丁香",
+      "香叶",
+      "小茴香"
+    ]
   },
   {
     "id": "htc:猪肉烩酸菜",
@@ -47019,7 +47141,6 @@
     "weather": "neutral",
     "ingredients": [
       "猪五花肉",
-      "猪肉排骨",
       "东北酸菜",
       "大葱",
       "姜",
@@ -47029,16 +47150,13 @@
       "五香粉",
       "料酒",
       "八角",
-      "排骨",
-      "五花肉"
+      "排骨"
     ],
     "main": [
       "猪五花肉",
-      "猪肉排骨",
       "东北酸菜",
       "五香粉",
-      "排骨",
-      "五花肉"
+      "排骨"
     ],
     "sections": [
       {
@@ -47236,7 +47354,10 @@
       "description": "酸菜丝、五花肉片和排骨共炖；根据本站原文程序绘制，非实拍照片。",
       "changes": "原创 SVG 矢量绘制，不使用或描摹第三方照片；示意，不用于判断份量、营养或熟透程度",
       "searchNote": "已检索公开图源和许可缓存，未取得经画面与许可核验的可用图片；不代表全网不存在授权照片。"
-    }
+    },
+    "unquantified": [
+      "猪五花肉"
+    ]
   },
   {
     "id": "htc:甜辣烤全翅",
@@ -47261,7 +47382,6 @@
     "main": [
       "鸡全翅",
       "蒜粉",
-      "胡椒粉",
       "甜椒粉"
     ],
     "sections": [
@@ -47867,7 +47987,6 @@
       "胡萝卜",
       "芹菜",
       "洋葱",
-      "胡椒粉",
       "牛奶"
     ],
     "sections": [
@@ -48243,8 +48362,7 @@
       "黑胡椒",
       "中筋面粉",
       "淀粉",
-      "食用油",
-      "泡打粉"
+      "食用油"
     ],
     "main": [
       "鸡翅中",
@@ -48252,8 +48370,7 @@
       "paprika",
       "洋葱粉",
       "中筋面粉",
-      "淀粉",
-      "泡打粉"
+      "淀粉"
     ],
     "sections": [
       {
@@ -48383,7 +48500,8 @@
           },
           {
             "kind": "item",
-            "text": "泡打粉 1g"
+            "text": "泡打粉 1g",
+            "optional": true
           },
           {
             "kind": "item",
@@ -48527,8 +48645,8 @@
     "weather": "neutral",
     "ingredients": [
       "注",
-      "主料",
-      "辅料",
+      "五花肉",
+      "食用油",
       "冰糖",
       "老抽",
       "料酒",
@@ -48541,13 +48659,11 @@
       "蒜",
       "花椒",
       "猪五花肉",
-      "食用油",
       "白糖"
     ],
     "main": [
       "注",
-      "主料",
-      "辅料",
+      "五花肉",
       "凉水",
       "猪五花肉"
     ],
@@ -48762,6 +48878,7 @@
     "type": "肉类",
     "weather": "neutral",
     "ingredients": [
+      "羊排",
       "青椒",
       "彩椒",
       "大葱",
@@ -48772,6 +48889,7 @@
       "老抽"
     ],
     "main": [
+      "羊排",
       "青椒",
       "彩椒"
     ],
@@ -48960,7 +49078,15 @@
       "url": "https://github.com/Anduin2017/HowToCook/blob/d9766cbec47531dd500a3b4585a2d89115606c2e/dishes/meat_dish/%E7%BE%8A%E6%8E%92%E7%84%96%E9%9D%A2/%E7%BE%8A%E6%8E%92%E7%84%96%E9%9D%A2.jpg",
       "title": "羊排焖面",
       "changes": "按上游仓库 Unlicense 声明转载，等比例缩放、转换为 JPEG；未裁剪"
-    }
+    },
+    "unquantified": [
+      "大葱",
+      "花椒",
+      "干辣椒",
+      "姜",
+      "白糖",
+      "老抽"
+    ]
   },
   {
     "id": "htc:老妈蹄花",
@@ -48984,18 +49110,15 @@
       "白胡椒",
       "香醋",
       "花椒油",
-      "白芸豆",
-      "当归"
+      "白芸豆"
     ],
     "main": [
       "猪蹄",
       "白芷",
-      "鸡精",
       "小米椒",
       "香醋",
       "花椒油",
-      "白芸豆",
-      "当归"
+      "白芸豆"
     ],
     "sections": [
       {
@@ -49101,7 +49224,8 @@
           },
           {
             "kind": "item",
-            "text": "当归：2g"
+            "text": "当归：2g",
+            "optional": true
           },
           {
             "kind": "item",
@@ -49113,7 +49237,8 @@
           },
           {
             "kind": "item",
-            "text": "当归：2g"
+            "text": "当归：2g",
+            "optional": true
           },
           {
             "kind": "item",
@@ -49185,7 +49310,15 @@
       "url": "https://github.com/Anduin2017/HowToCook/blob/d9766cbec47531dd500a3b4585a2d89115606c2e/dishes/meat_dish/%E8%80%81%E5%A6%88%E8%B9%84%E8%8A%B1/result2.jpg",
       "title": "老妈蹄花-预览图-3",
       "changes": "按上游仓库 Unlicense 声明转载，等比例缩放、转换为 JPEG；未裁剪"
-    }
+    },
+    "unquantified": [
+      "料酒",
+      "白芷",
+      "盐",
+      "小米椒",
+      "香醋",
+      "花椒油"
+    ]
   },
   {
     "id": "htc:腐乳肉",
@@ -49196,6 +49329,7 @@
     "type": "肉类",
     "weather": "neutral",
     "ingredients": [
+      "五花肉",
       "红腐乳",
       "冰糖",
       "老抽",
@@ -49203,10 +49337,10 @@
       "姜",
       "食用油",
       "腐乳汁",
-      "葱白",
-      "葱"
+      "葱白"
     ],
     "main": [
+      "五花肉",
       "红腐乳",
       "腐乳汁",
       "葱白"
@@ -49311,7 +49445,8 @@
           },
           {
             "kind": "item",
-            "text": "葱花 5 g"
+            "text": "葱花 5 g",
+            "optional": true
           },
           {
             "kind": "item",
@@ -49423,7 +49558,6 @@
       "罗氏虾",
       "青芥末",
       "淀粉",
-      "胡椒粉",
       "小米椒",
       "黄油"
     ],
@@ -49666,7 +49800,6 @@
       "菠萝",
       "鸡蛋",
       "淀粉",
-      "鸡精",
       "芝麻",
       "香醋",
       "蟹味菇"
@@ -49897,14 +50030,12 @@
       "花椒",
       "姜",
       "料酒",
-      "黄酒",
       "盐",
       "冰糖"
     ],
     "main": [
       "羊排",
-      "白萝卜",
-      "黄酒"
+      "白萝卜"
     ],
     "sections": [
       {
@@ -50109,18 +50240,14 @@
       "葱",
       "姜",
       "蒜",
-      "料酒",
-      "汤匙",
-      "茶匙"
+      "料酒"
     ],
     "main": [
       "猪前肘",
       "食用植物油",
       "肉桂皮",
       "豆蔻",
-      "淀粉",
-      "汤匙",
-      "茶匙"
+      "淀粉"
     ],
     "sections": [
       {
@@ -50435,7 +50562,6 @@
       "蒜仔",
       "辣椒",
       "酒",
-      "鸡精",
       "高度白酒",
       "啤酒",
       "米酒"
@@ -50653,7 +50779,8 @@
       "黑胡椒",
       "土豆",
       "番茄",
-      "洋葱"
+      "洋葱",
+      "食用油"
     ],
     "main": [
       "牛肉",
@@ -50950,13 +51077,11 @@
       "生抽",
       "老抽",
       "白糖",
-      "香油",
-      "红椒"
+      "香油"
     ],
     "main": [
       "白鱔",
-      "豆豉",
-      "红椒"
+      "豆豉"
     ],
     "sections": [
       {
@@ -51102,7 +51227,8 @@
           },
           {
             "kind": "item",
-            "text": "红椒 10g （切丝，装饰用）"
+            "text": "红椒 10g （切丝，装饰用）",
+            "optional": true
           }
         ]
       },
@@ -51441,7 +51567,13 @@
       "url": "https://github.com/Anduin2017/HowToCook/blob/d9766cbec47531dd500a3b4585a2d89115606c2e/dishes/meat_dish/%E8%B4%B5%E5%B7%9E%E8%BE%A3%E5%AD%90%E9%B8%A1/%E8%B4%B5%E5%B7%9E%E8%BE%A3%E5%AD%90%E9%B8%A1.jpg",
       "title": "贵州辣子鸡",
       "changes": "按上游仓库 Unlicense 声明转载，等比例缩放、转换为 JPEG；未裁剪"
-    }
+    },
+    "unquantified": [
+      "农村玉米鸡",
+      "花椒",
+      "豆瓣酱",
+      "酒糟"
+    ]
   },
   {
     "id": "htc:酱排骨",
@@ -52055,7 +52187,11 @@
       "五花肉条",
       "生菜",
       "酱油",
-      "食用油"
+      "盐",
+      "味精",
+      "料酒",
+      "食用油",
+      "豆瓣酱"
     ],
     "main": [
       "五花肉条",
@@ -52170,7 +52306,14 @@
       "url": "https://github.com/Anduin2017/HowToCook/blob/d9766cbec47531dd500a3b4585a2d89115606c2e/dishes/meat_dish/%E9%A6%99%E7%85%8E%E4%BA%94%E8%8A%B1%E8%82%89/%E9%A6%99%E7%85%8E%E4%BA%94%E8%8A%B1%E8%82%89.jpg",
       "title": "香煎五花肉",
       "changes": "按上游仓库 Unlicense 声明转载，等比例缩放、转换为 JPEG；未裁剪"
-    }
+    },
+    "unquantified": [
+      "酱油",
+      "盐",
+      "味精",
+      "料酒",
+      "豆瓣酱"
+    ]
   },
   {
     "id": "htc:香辣鸡爪煲",
@@ -52199,8 +52342,7 @@
     "main": [
       "鸡爪",
       "小米椒",
-      "五香粉",
-      "鸡精"
+      "五香粉"
     ],
     "sections": [
       {
@@ -52370,7 +52512,15 @@
       "url": "https://github.com/Anduin2017/HowToCook/blob/d9766cbec47531dd500a3b4585a2d89115606c2e/dishes/meat_dish/%E9%A6%99%E8%BE%A3%E9%B8%A1%E7%88%AA%E7%85%B2/result2.jpg",
       "title": "香辣鸡爪煲",
       "changes": "按上游仓库 Unlicense 声明转载，等比例缩放、转换为 JPEG；未裁剪"
-    }
+    },
+    "unquantified": [
+      "料酒",
+      "生抽",
+      "老抽",
+      "五香粉",
+      "盐",
+      "鸡精"
+    ]
   },
   {
     "id": "htc:麻辣香锅",
@@ -52579,8 +52729,7 @@
       "白糖",
       "盐",
       "食用油",
-      "柠檬汁",
-      "干葫芦巴叶"
+      "柠檬汁"
     ],
     "main": [
       "鸡腿",
@@ -52595,8 +52744,7 @@
       "印度综合香料粉",
       "香菜粉",
       "小豆蔻粉",
-      "柠檬汁",
-      "干葫芦巴叶"
+      "柠檬汁"
     ],
     "sections": [
       {
@@ -52806,7 +52954,8 @@
           },
           {
             "kind": "item",
-            "text": "干葫芦巴叶 3g（用手搓碎）"
+            "text": "干葫芦巴叶 3g（用手搓碎）",
+            "optional": true
           },
           {
             "kind": "item",
@@ -53114,18 +53263,15 @@
       "黄瓜",
       "蒜",
       "绿豆芽",
-      "蒜臼",
-      "凉皮用量为"
+      "蒜臼"
     ],
     "main": [
       "凉皮",
       "面筋",
-      "鸡精",
       "香醋",
       "黄瓜",
       "绿豆芽",
-      "蒜臼",
-      "凉皮用量为"
+      "蒜臼"
     ],
     "sections": [
       {
@@ -53308,7 +53454,19 @@
       "license": "CC BY 2.0",
       "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
       "changes": "转载公开许可原图，未裁剪或改作；同菜成品外观参考，配料与份量以站内原文为准"
-    }
+    },
+    "unquantified": [
+      "面筋",
+      "盐",
+      "鸡精",
+      "蚝油",
+      "生抽",
+      "老抽",
+      "香油",
+      "香醋",
+      "蒜",
+      "蒜臼"
+    ]
   },
   {
     "id": "htc:半成品意面",
@@ -53320,12 +53478,10 @@
     "weather": "neutral",
     "ingredients": [
       "半成品意大利面",
-      "微波炉",
       "人"
     ],
     "main": [
       "半成品意大利面",
-      "微波炉",
       "人"
     ],
     "sections": [
@@ -53457,7 +53613,10 @@
       "license": "CC BY 2.0",
       "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
       "changes": "转载公开许可原图，未裁剪或改作；同菜成品外观参考，配料与份量以站内原文为准"
-    }
+    },
+    "unquantified": [
+      "半成品意大利面"
+    ]
   },
   {
     "id": "htc:懒人蛋挞",
@@ -53468,13 +53627,11 @@
     "type": "半成品",
     "weather": "neutral",
     "ingredients": [
-      "隔热手套",
       "网购蛋挞液",
       "蛋挞皮",
       "蛋挞液"
     ],
     "main": [
-      "隔热手套",
       "网购蛋挞液",
       "蛋挞皮",
       "蛋挞液"
@@ -53576,7 +53733,10 @@
       "url": "https://github.com/Anduin2017/HowToCook/blob/d9766cbec47531dd500a3b4585a2d89115606c2e/dishes/semi-finished/%E6%87%92%E4%BA%BA%E8%9B%8B%E6%8C%9E/%E6%87%92%E4%BA%BA%E8%9B%8B%E6%8C%9E.png",
       "title": "蛋挞成品",
       "changes": "按上游仓库 Unlicense 声明转载，等比例缩放、转换为 JPEG；未裁剪"
-    }
+    },
+    "unquantified": [
+      "网购蛋挞液"
+    ]
   },
   {
     "id": "htc:炸薯条",
@@ -53725,7 +53885,10 @@
       "url": "https://github.com/Anduin2017/HowToCook/blob/d9766cbec47531dd500a3b4585a2d89115606c2e/dishes/semi-finished/%E7%82%B8%E8%96%AF%E6%9D%A1/%E7%82%B8%E8%96%AF%E6%9D%A1.jpg",
       "title": "炸薯条",
       "changes": "按上游仓库 Unlicense 声明转载，等比例缩放、转换为 JPEG；未裁剪"
-    }
+    },
+    "unquantified": [
+      "半成品薯条"
+    ]
   },
   {
     "id": "htc:牛油火锅底料",
@@ -53740,7 +53903,7 @@
       "纯猪油",
       "豆瓣",
       "糍粑辣椒",
-      "老姜",
+      "姜",
       "大葱",
       "洋葱",
       "蒜",
@@ -53772,7 +53935,6 @@
       "纯猪油",
       "豆瓣",
       "糍粑辣椒",
-      "老姜",
       "洋葱",
       "豆鼓",
       "豆母子",
@@ -54079,7 +54241,38 @@
       "description": "红色牛油底料中有辣椒和香辛料，非整桌火锅；根据本站原文程序绘制，非实拍照片。",
       "changes": "原创 SVG 矢量绘制，不使用或描摹第三方照片；示意，不用于判断份量、营养或熟透程度",
       "searchNote": "已检索公开图源和许可缓存，未取得经画面与许可核验的可用图片；不代表全网不存在授权照片。"
-    }
+    },
+    "unquantified": [
+      "牛油",
+      "纯猪油",
+      "豆瓣",
+      "糍粑辣椒",
+      "姜",
+      "大葱",
+      "洋葱",
+      "蒜",
+      "豆鼓",
+      "豆母子",
+      "红花椒",
+      "麦芽粉",
+      "白酒",
+      "山奈",
+      "八角",
+      "草果",
+      "肉桂",
+      "丁香",
+      "小茴香",
+      "白芷",
+      "荜拨",
+      "香草",
+      "香果",
+      "山楂",
+      "陈皮",
+      "香茅",
+      "砂仁",
+      "白蔻",
+      "香叶"
+    ]
   },
   {
     "id": "htc:空气炸锅羊排",
@@ -54092,16 +54285,12 @@
     "ingredients": [
       "必备",
       "羊排",
-      "蒜蓉酱",
-      "黄油",
-      "烧烤料"
+      "蒜蓉酱"
     ],
     "main": [
       "必备",
       "羊排",
-      "蒜蓉酱",
-      "黄油",
-      "烧烤料"
+      "蒜蓉酱"
     ],
     "sections": [
       {
@@ -54175,7 +54364,8 @@
           },
           {
             "kind": "item",
-            "text": "黄油 1 小盒 10g 或 烧烤料 20g"
+            "text": "黄油 1 小盒 10g 或 烧烤料 20g",
+            "optional": true
           }
         ]
       },
@@ -54220,7 +54410,10 @@
       "url": "https://github.com/Anduin2017/HowToCook/blob/d9766cbec47531dd500a3b4585a2d89115606c2e/dishes/semi-finished/%E7%A9%BA%E6%B0%94%E7%82%B8%E9%94%85%E7%BE%8A%E6%8E%92/%E7%BE%8A%E6%8E%92.jpg",
       "title": "空气炸锅羊排-预览图-1",
       "changes": "按上游仓库 Unlicense 声明转载，等比例缩放、转换为 JPEG；未裁剪"
-    }
+    },
+    "unquantified": [
+      "必备"
+    ]
   },
   {
     "id": "htc:空气炸锅鸡翅中",
@@ -54319,7 +54512,10 @@
       "url": "https://github.com/Anduin2017/HowToCook/blob/d9766cbec47531dd500a3b4585a2d89115606c2e/dishes/semi-finished/%E7%A9%BA%E6%B0%94%E7%82%B8%E9%94%85%E9%B8%A1%E7%BF%85%E4%B8%AD/%E9%B8%A1%E7%BF%85%E4%B8%AD_1.jpg",
       "title": "鸡翅中",
       "changes": "按上游仓库 Unlicense 声明转载，等比例缩放、转换为 JPEG；未裁剪"
-    }
+    },
+    "unquantified": [
+      "必备"
+    ]
   },
   {
     "id": "htc:速冻水饺",
@@ -54469,7 +54665,10 @@
       "description": "原文件页注明作者Prattflora，GFDL经迁移再许可为CC BY-SA 3.0；已看图，为湿润熟制水饺的近照，不是煎饺或蒸笼中的生饺。成品近照供外观参考，不保证照片馅料与本页用料相同。",
       "changes": "仅保存、压缩；同菜的水煮饺子成品参考，非所购速冻产品实拍，具体馅料以包装为准",
       "title": "Jiaozi-close-look"
-    }
+    },
+    "unquantified": [
+      "速冻水饺"
+    ]
   },
   {
     "id": "htc:速冻汤圆",
@@ -54480,12 +54679,10 @@
     "type": "半成品",
     "weather": "neutral",
     "ingredients": [
-      "速冻汤圆",
-      "微波炉"
+      "速冻汤圆"
     ],
     "main": [
-      "速冻汤圆",
-      "微波炉"
+      "速冻汤圆"
     ],
     "sections": [
       {
@@ -54598,9 +54795,7 @@
       "香油"
     ],
     "main": [
-      "速冻馄饨",
-      "鸡精",
-      "胡椒粉"
+      "速冻馄饨"
     ],
     "sections": [
       {
@@ -54746,7 +54941,14 @@
       "description": "熟制馄饨折叠面皮在清汤中，非水饺；根据本站原文程序绘制，非实拍照片。",
       "changes": "原创 SVG 矢量绘制，不使用或描摹第三方照片；示意，不用于判断份量、营养或熟透程度",
       "searchNote": "已检索公开图源和许可缓存，未取得经画面与许可核验的可用图片；不代表全网不存在授权照片。"
-    }
+    },
+    "unquantified": [
+      "速冻馄饨",
+      "盐",
+      "鸡精",
+      "胡椒粉",
+      "香油"
+    ]
   },
   {
     "id": "htc:勾芡香菇汤",
@@ -54766,7 +54968,6 @@
     ],
     "main": [
       "香菇",
-      "鸡精",
       "淀粉"
     ],
     "sections": [
@@ -55290,7 +55491,6 @@
     "weather": "cold",
     "ingredients": [
       "昂刺鱼",
-      "沙光鱼",
       "豆腐",
       "葱",
       "姜",
@@ -55301,9 +55501,7 @@
     ],
     "main": [
       "昂刺鱼",
-      "沙光鱼",
-      "豆腐",
-      "胡椒粉"
+      "豆腐"
     ],
     "sections": [
       {
@@ -55441,7 +55639,10 @@
       "url": "https://github.com/Anduin2017/HowToCook/blob/d9766cbec47531dd500a3b4585a2d89115606c2e/dishes/soup/%E6%98%82%E5%88%BA%E9%B1%BC%E8%B1%86%E8%85%90%E6%B1%A4/%E6%98%82%E5%88%BA%E9%B1%BC%E8%B1%86%E8%85%90%E6%B1%A402.jpg",
       "title": "昂刺鱼豆腐汤-预览图-3",
       "changes": "按上游仓库 Unlicense 声明转载，等比例缩放、转换为 JPEG；未裁剪"
-    }
+    },
+    "unquantified": [
+      "料酒"
+    ]
   },
   {
     "id": "htc:朱雀汤",
@@ -55586,23 +55787,12 @@
       "姜",
       "蒜",
       "盐",
-      "胡椒粉",
-      "牛肉用量为",
-      "番茄用量为",
-      "鸡蛋用量为",
-      "盐用量为",
-      "胡椒粉用量为"
+      "胡椒粉"
     ],
     "main": [
       "牛肉",
       "番茄",
-      "鸡蛋",
-      "胡椒粉",
-      "牛肉用量为",
-      "番茄用量为",
-      "鸡蛋用量为",
-      "盐用量为",
-      "胡椒粉用量为"
+      "鸡蛋"
     ],
     "sections": [
       {
@@ -55772,7 +55962,12 @@
       "description": "汤中有番茄块、牛肉片和浅黄色蛋花；根据本站原文程序绘制，非实拍照片。",
       "changes": "原创 SVG 矢量绘制，不使用或描摹第三方照片；示意，不用于判断份量、营养或熟透程度",
       "searchNote": "已检索公开图源和许可缓存，未取得经画面与许可核验的可用图片；不代表全网不存在授权照片。"
-    }
+    },
+    "unquantified": [
+      "葱",
+      "姜",
+      "蒜"
+    ]
   },
   {
     "id": "htc:米粥",
@@ -55990,7 +56185,8 @@
           },
           {
             "kind": "item",
-            "text": "牛肉 250 g （可选用牛腩肉或牛尾肉）"
+            "text": "牛肉 250 g （可选用牛腩肉或牛尾肉）",
+            "optional": true
           },
           {
             "kind": "item",
@@ -56139,7 +56335,10 @@
       "license": "CC BY 2.0",
       "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
       "changes": "转载公开许可原图，未裁剪或改作；同菜成品外观参考，配料与份量以站内原文为准"
-    }
+    },
+    "unquantified": [
+      "蔬菜高汤"
+    ]
   },
   {
     "id": "htc:菌菇炖乳鸽",
@@ -56284,7 +56483,10 @@
       "url": "https://github.com/Anduin2017/HowToCook/blob/d9766cbec47531dd500a3b4585a2d89115606c2e/dishes/soup/%E8%8F%8C%E8%8F%87%E7%82%96%E4%B9%B3%E9%B8%BD/%E8%8F%8C%E8%8F%87%E7%82%96%E4%B9%B3%E9%B8%BD.jpg",
       "title": "菌菇炖乳鸽-预览图-1",
       "changes": "按上游仓库 Unlicense 声明转载，等比例缩放、转换为 JPEG；未裁剪"
-    }
+    },
+    "unquantified": [
+      "瓦罐"
+    ]
   },
   {
     "id": "htc:银耳莲子粥",
@@ -56298,14 +56500,12 @@
       "银耳",
       "去心莲子",
       "红枣",
-      "冰糖",
-      "枸杞"
+      "冰糖"
     ],
     "main": [
       "银耳",
       "去心莲子",
-      "红枣",
-      "枸杞"
+      "红枣"
     ],
     "sections": [
       {
@@ -56371,7 +56571,8 @@
           },
           {
             "kind": "item",
-            "text": "枸杞 5-6g"
+            "text": "枸杞 5-6g",
+            "optional": true
           },
           {
             "kind": "item",
@@ -56641,14 +56842,12 @@
       "淀粉",
       "酱油",
       "蒜",
-      "大葱",
-      "风味调料"
+      "大葱"
     ],
     "main": [
       "面粉",
       "肉沫",
-      "淀粉",
-      "风味调料"
+      "淀粉"
     ],
     "sections": [
       {
@@ -56766,7 +56965,8 @@
           },
           {
             "kind": "item",
-            "text": "风味调料 3g"
+            "text": "风味调料 3g",
+            "optional": true
           },
           {
             "kind": "item",
@@ -56920,7 +57120,6 @@
     "main": [
       "豌豆淀粉",
       "小米椒",
-      "鸡精",
       "花生碎"
     ],
     "sections": [
@@ -57137,7 +57336,6 @@
       "芝麻",
       "酥油",
       "盐",
-      "明火",
       "柠檬汁",
       "香菜叶"
     ],
@@ -57156,7 +57354,6 @@
       "红辣椒粉",
       "芝麻",
       "酥油",
-      "明火",
       "柠檬汁",
       "香菜叶"
     ],
@@ -57534,7 +57731,6 @@
       "白糖",
       "盐",
       "酥油",
-      "黄油",
       "干酵母",
       "食用油"
     ],
@@ -57543,7 +57739,6 @@
       "酸奶",
       "酵母",
       "酥油",
-      "黄油",
       "干酵母"
     ],
     "sections": [
@@ -57885,7 +58080,6 @@
       "柠檬汁",
       "巴斯马蒂香米",
       "香叶",
-      "温牛奶",
       "香菜叶"
     ],
     "main": [
@@ -57909,7 +58103,6 @@
       "面团",
       "柠檬汁",
       "巴斯马蒂香米",
-      "温牛奶",
       "香菜叶"
     ],
     "sections": [
@@ -58293,7 +58486,13 @@
       "license": "CC BY-SA 2.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
       "changes": "转载公开许可原图，未裁剪或改作；同菜成品外观参考，配料与份量以站内原文为准"
-    }
+    },
+    "unquantified": [
+      "巴斯马蒂长粒香米",
+      "番茄",
+      "全香料",
+      "面团"
+    ]
   },
   {
     "id": "htc:可乐炒饭",
@@ -58312,16 +58511,12 @@
       "老抽",
       "蚝油",
       "葱",
-      "胡椒粉",
-      "火腿肠",
-      "豆瓣酱"
+      "胡椒粉"
     ],
     "main": [
       "米饭",
       "可乐",
-      "鸡蛋",
-      "胡椒粉",
-      "火腿肠"
+      "鸡蛋"
     ],
     "sections": [
       {
@@ -58415,7 +58610,8 @@
           },
           {
             "kind": "item",
-            "text": "火腿肠 20-100 g"
+            "text": "火腿肠 20-100 g",
+            "optional": true
           },
           {
             "kind": "item",
@@ -58431,7 +58627,8 @@
           },
           {
             "kind": "item",
-            "text": "豆瓣酱 7.5 ml"
+            "text": "豆瓣酱 7.5 ml",
+            "optional": true
           },
           {
             "kind": "item",
@@ -58522,31 +58719,23 @@
     "type": "主食",
     "weather": "neutral",
     "ingredients": [
-      "高筋",
-      "中筋面粉",
+      "高筋面粉",
       "鸡蛋",
       "白糖",
       "干酵母",
       "盐",
       "牛奶",
-      "淡奶油",
-      "炼乳",
-      "奶粉",
       "黄油",
-      "玉米油",
+      "面粉",
       "酵母"
     ],
     "main": [
-      "高筋",
-      "中筋面粉",
+      "高筋面粉",
       "鸡蛋",
       "干酵母",
       "牛奶",
-      "淡奶油",
-      "炼乳",
-      "奶粉",
       "黄油",
-      "玉米油",
+      "面粉",
       "酵母"
     ],
     "sections": [
@@ -59018,7 +59207,12 @@
       "url": "https://github.com/Anduin2017/HowToCook/blob/d9766cbec47531dd500a3b4585a2d89115606c2e/dishes/staple/%E5%9F%BA%E7%A1%80%E7%89%9B%E5%A5%B6%E9%9D%A2%E5%8C%85/1-1%E6%88%90%E5%93%81.jpg",
       "title": "牛奶面包成品",
       "changes": "按上游仓库 Unlicense 声明转载，等比例缩放、转换为 JPEG；未裁剪"
-    }
+    },
+    "unquantified": [
+      "高筋面粉",
+      "干酵母",
+      "牛奶"
+    ]
   },
   {
     "id": "htc:微波炉腊肠煲仔饭",
@@ -59029,8 +59223,6 @@
     "type": "主食",
     "weather": "neutral",
     "ingredients": [
-      "微波炉",
-      "原料",
       "米",
       "香肠",
       "鸡蛋",
@@ -59041,8 +59233,6 @@
       "葱"
     ],
     "main": [
-      "微波炉",
-      "原料",
       "米",
       "香肠",
       "鸡蛋",
@@ -59216,7 +59406,17 @@
       "url": "https://github.com/Anduin2017/HowToCook/blob/d9766cbec47531dd500a3b4585a2d89115606c2e/dishes/staple/%E5%BE%AE%E6%B3%A2%E7%82%89%E8%85%8A%E8%82%A0%E7%85%B2%E4%BB%94%E9%A5%AD/%E5%BE%AE%E6%B3%A2%E7%82%89%E8%85%8A%E8%82%A0%E7%85%B2%E4%BB%94%E9%A5%AD.png",
       "title": "微波炉腊肠煲仔饭",
       "changes": "按上游仓库 Unlicense 声明转载，等比例缩放、转换为 JPEG；未裁剪"
-    }
+    },
+    "unquantified": [
+      "米",
+      "香肠",
+      "鸡蛋",
+      "红萝卜",
+      "盐",
+      "食用油",
+      "生抽",
+      "葱"
+    ]
   },
   {
     "id": "htc:意式肉酱面",
@@ -59231,13 +59431,15 @@
       "意大利面酱",
       "肉沫",
       "白洋葱",
+      "洋葱",
       "食用油"
     ],
     "main": [
       "意大利面",
       "意大利面酱",
       "肉沫",
-      "白洋葱"
+      "白洋葱",
+      "洋葱"
     ],
     "sections": [
       {
@@ -59372,7 +59574,10 @@
       "url": "https://github.com/Anduin2017/HowToCook/blob/d9766cbec47531dd500a3b4585a2d89115606c2e/dishes/staple/%E6%84%8F%E5%BC%8F%E8%82%89%E9%85%B1%E9%9D%A2/final.jpg",
       "title": "意式肉酱面-预览图-1",
       "changes": "按上游仓库 Unlicense 声明转载，等比例缩放、转换为 JPEG；未裁剪"
-    }
+    },
+    "unquantified": [
+      "白洋葱"
+    ]
   },
   {
     "id": "htc:扬州炒饭",
@@ -59392,8 +59597,7 @@
       "葱",
       "食用油",
       "盐",
-      "冷冻去头去皮基围虾",
-      "玉米粒"
+      "冷冻去头去皮基围虾"
     ],
     "main": [
       "米饭",
@@ -59402,8 +59606,7 @@
       "午餐肉罐头",
       "青豆",
       "胡萝卜",
-      "冷冻去头去皮基围虾",
-      "玉米粒"
+      "冷冻去头去皮基围虾"
     ],
     "sections": [
       {
@@ -59505,7 +59708,8 @@
           },
           {
             "kind": "item",
-            "text": "玉米粒 30g"
+            "text": "玉米粒 30g",
+            "optional": true
           },
           {
             "kind": "item",
@@ -59626,7 +59830,10 @@
       "changes": "原创 SVG 矢量绘制，不使用或描摹第三方照片；示意，不用于判断份量、营养或熟透程度",
       "searchNote": "已检索公开图源和许可缓存，未取得经画面与许可核验的可用图片；不代表全网不存在授权照片。"
     },
-    "imageNote": "上游仅有原料包装照，非菜品成品"
+    "imageNote": "上游仅有原料包装照，非菜品成品",
+    "unquantified": [
+      "冷冻去皮基围虾"
+    ]
   },
   {
     "id": "htc:披萨饼皮",
@@ -59870,7 +60077,12 @@
       "url": "https://github.com/Anduin2017/HowToCook/blob/d9766cbec47531dd500a3b4585a2d89115606c2e/dishes/staple/%E6%8A%AB%E8%90%A8%E9%A5%BC%E7%9A%AE/001.jpeg",
       "title": "示例是青红椒火腿披萨",
       "changes": "按上游仓库 Unlicense 声明转载，等比例缩放、转换为 JPEG；未裁剪"
-    }
+    },
+    "unquantified": [
+      "中筋面粉",
+      "安琪干酵母粉",
+      "披萨石"
+    ]
   },
   {
     "id": "htc:日式咖喱饭",
@@ -59889,8 +60101,7 @@
       "蒜",
       "菜花",
       "培根",
-      "煎蛋",
-      "太阳蛋"
+      "煎蛋"
     ],
     "main": [
       "土豆",
@@ -59899,8 +60110,7 @@
       "肉",
       "菜花",
       "培根",
-      "煎蛋",
-      "太阳蛋"
+      "煎蛋"
     ],
     "sections": [
       {
@@ -60159,7 +60369,12 @@
       "url": "https://github.com/Anduin2017/HowToCook/blob/d9766cbec47531dd500a3b4585a2d89115606c2e/dishes/staple/%E6%97%A5%E5%BC%8F%E5%92%96%E5%96%B1%E9%A5%AD/%E6%88%90%E5%93%81.jpg",
       "title": "日式咖喱饭成品",
       "changes": "按上游仓库 Unlicense 声明转载，等比例缩放、转换为 JPEG；未裁剪"
-    }
+    },
+    "unquantified": [
+      "菜花",
+      "培根",
+      "煎蛋"
+    ]
   },
   {
     "id": "htc:日式肥牛丼饭",
@@ -60171,20 +60386,20 @@
     "weather": "neutral",
     "ingredients": [
       "洋葱",
+      "肥牛",
+      "葱",
       "白芝麻",
       "味淋",
       "温泉蛋",
-      "出汁",
-      "肥牛",
-      "葱"
+      "出汁"
     ],
     "main": [
       "洋葱",
+      "肥牛",
       "白芝麻",
       "味淋",
       "温泉蛋",
-      "出汁",
-      "肥牛"
+      "出汁"
     ],
     "sections": [
       {
@@ -60443,7 +60658,12 @@
       "url": "https://github.com/Anduin2017/HowToCook/blob/d9766cbec47531dd500a3b4585a2d89115606c2e/dishes/staple/%E6%97%A5%E5%BC%8F%E8%82%A5%E7%89%9B%E4%B8%BC%E9%A5%AD/%E6%88%90%E5%93%81.png",
       "title": "日式肥牛丼饭",
       "changes": "按上游仓库 Unlicense 声明转载，等比例缩放、转换为 JPEG；未裁剪"
-    }
+    },
+    "unquantified": [
+      "味淋",
+      "温泉蛋",
+      "出汁"
+    ]
   },
   {
     "id": "htc:汤面",
@@ -60602,7 +60822,17 @@
       "license": "CC BY 2.0",
       "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
       "changes": "按公开许可图源提供的图片版本转载，未主动裁剪或改作；同菜成品外观参考，配料和用量以站内原文为准。原图为阳春面清汤面版本；配料及用量以站内正文为准。"
-    }
+    },
+    "unquantified": [
+      "面食材料",
+      "龙须面",
+      "面鱼",
+      "菜类材料",
+      "牛羊鱼虾等肉类",
+      "鸡蛋鸭蛋鹅蛋鸵鸟蛋等蛋类",
+      "豆块豆筋豆腐皮等豆制品类",
+      "生菜菠菜油麦菜"
+    ]
   },
   {
     "id": "htc:河南蒸面条",
@@ -60634,8 +60864,6 @@
       "面条",
       "五花肉",
       "蒜薹",
-      "鸡精",
-      "十三香",
       "蒸篦子"
     ],
     "sections": [
@@ -60903,7 +61131,10 @@
       "url": "https://github.com/Anduin2017/HowToCook/blob/d9766cbec47531dd500a3b4585a2d89115606c2e/dishes/staple/%E6%B2%B3%E5%8D%97%E8%92%B8%E9%9D%A2%E6%9D%A1/%E6%B2%B3%E5%8D%97%E8%92%B8%E9%9D%A2%E6%9D%A1.png",
       "title": "河南蒸面条-预览图-1",
       "changes": "按上游仓库 Unlicense 声明转载，等比例缩放、转换为 JPEG；未裁剪"
-    }
+    },
+    "unquantified": [
+      "蒸篦子"
+    ]
   },
   {
     "id": "htc:滕州菜煎饼",
@@ -60924,8 +61155,7 @@
       "盐",
       "孜然",
       "黑胡椒",
-      "鏊子",
-      "白面煎饼数量"
+      "鏊子"
     ],
     "main": [
       "白面煎饼",
@@ -60934,8 +61164,7 @@
       "豆腐",
       "胡萝卜",
       "鸡蛋",
-      "鏊子",
-      "白面煎饼数量"
+      "鏊子"
     ],
     "sections": [
       {
@@ -61173,7 +61402,10 @@
       "description": "折叠薄煎饼，切边可见白菜、豆腐和粉条馅；根据本站原文程序绘制，非实拍照片。",
       "changes": "原创 SVG 矢量绘制，不使用或描摹第三方照片；示意，不用于判断份量、营养或熟透程度",
       "searchNote": "已检索公开图源和许可缓存，未取得经画面与许可核验的可用图片；不代表全网不存在授权照片。"
-    }
+    },
+    "unquantified": [
+      "鏊子"
+    ]
   },
   {
     "id": "htc:火腿饭团",
@@ -61268,15 +61500,18 @@
           },
           {
             "kind": "item",
-            "text": "冷冻青豆(30g)"
+            "text": "冷冻青豆(30g)",
+            "optional": true
           },
           {
             "kind": "item",
-            "text": "冷冻玉米粒(30g)"
+            "text": "冷冻玉米粒(30g)",
+            "optional": true
           },
           {
             "kind": "item",
-            "text": "海苔碎(10g)"
+            "text": "海苔碎(10g)",
+            "optional": true
           },
           {
             "kind": "item",
@@ -61371,7 +61606,6 @@
     "main": [
       "凉粉",
       "玉米油",
-      "十三香",
       "中粗辣椒面",
       "矿泉水"
     ],
@@ -61670,7 +61904,11 @@
       "url": "https://github.com/Anduin2017/HowToCook/blob/d9766cbec47531dd500a3b4585a2d89115606c2e/dishes/staple/%E7%82%92%E6%84%8F%E5%A4%A7%E5%88%A9%E9%9D%A2/a.jpg",
       "title": "意大利面",
       "changes": "按上游仓库 Unlicense 声明转载，等比例缩放、转换为 JPEG；未裁剪"
-    }
+    },
+    "unquantified": [
+      "肥牛片",
+      "番茄酱"
+    ]
   },
   {
     "id": "htc:炒方便面",
@@ -61682,13 +61920,11 @@
     "weather": "neutral",
     "ingredients": [
       "方便面",
-      "鸡蛋",
-      "方便面用量为"
+      "鸡蛋"
     ],
     "main": [
       "方便面",
-      "鸡蛋",
-      "方便面用量为"
+      "鸡蛋"
     ],
     "sections": [
       {
@@ -62113,8 +62349,7 @@
     ],
     "main": [
       "面粉",
-      "酵母粉",
-      "十三香"
+      "酵母粉"
     ],
     "sections": [
       {
@@ -62217,7 +62452,14 @@
       "url": "https://github.com/Anduin2017/HowToCook/blob/d9766cbec47531dd500a3b4585a2d89115606c2e/dishes/staple/%E7%83%A7%E9%A5%BC/%E8%8A%9D%E9%BA%BB%E7%83%A7%E9%A5%BC.jpg",
       "title": "芝麻烧饼-预览图-1",
       "changes": "按上游仓库 Unlicense 声明转载，等比例缩放、转换为 JPEG；未裁剪"
-    }
+    },
+    "unquantified": [
+      "面粉",
+      "酵母粉",
+      "白糖",
+      "十三香",
+      "食用油"
+    ]
   },
   {
     "id": "htc:热干面",
@@ -62246,9 +62488,7 @@
       "肉末",
       "蒜水",
       "肉汤汁",
-      "萝卜干",
-      "胡椒粉",
-      "鸡精"
+      "萝卜干"
     ],
     "sections": [
       {
@@ -62458,8 +62698,7 @@
       "蒜",
       "姜",
       "食用油",
-      "米饭",
-      "蜂蜜"
+      "米饭"
     ],
     "main": [
       "鸡腿",
@@ -62577,7 +62816,8 @@
           },
           {
             "kind": "item",
-            "text": "蜂蜜 15 ml（没有时使用白糖 20 g + 玉米淀粉 5 g + 0.5 ml 柠檬汁或醋代替）"
+            "text": "蜂蜜 15 ml（没有时使用白糖 20 g + 玉米淀粉 5 g + 0.5 ml 柠檬汁或醋代替）",
+            "optional": true
           },
           {
             "kind": "item",
@@ -62862,15 +63102,11 @@
       "米饭",
       "猪油",
       "生抽",
-      "老抽",
-      "蚝油",
-      "葱",
-      "猪油渣"
+      "老抽"
     ],
     "main": [
       "米饭",
-      "猪油",
-      "猪油渣"
+      "猪油"
     ],
     "sections": [
       {
@@ -62952,15 +63188,18 @@
           },
           {
             "kind": "item",
-            "text": "蚝油 8 g"
+            "text": "蚝油 8 g",
+            "optional": true
           },
           {
             "kind": "item",
-            "text": "葱花 0-12 g（初始建议 5 g）"
+            "text": "葱花 0-12 g（初始建议 5 g）",
+            "optional": true
           },
           {
             "kind": "item",
-            "text": "猪油渣 5 g"
+            "text": "猪油渣 5 g",
+            "optional": true
           }
         ]
       },
@@ -63164,7 +63403,10 @@
       "url": "https://github.com/Anduin2017/HowToCook/blob/d9766cbec47531dd500a3b4585a2d89115606c2e/dishes/staple/%E7%94%B5%E9%A5%AD%E7%85%B2%E4%B8%89%E6%96%87%E9%B1%BC%E7%82%8A%E9%A5%AD/%E7%94%B5%E9%A5%AD%E7%85%B2%E4%B8%89%E6%96%87%E9%B1%BC%E7%82%8A%E9%A5%AD.webp",
       "title": "电饭煲三文鱼炊饭示例菜成品",
       "changes": "按上游仓库 Unlicense 声明转载，等比例缩放、转换为 JPEG；未裁剪"
-    }
+    },
+    "unquantified": [
+      "有盐牛油"
+    ]
   },
   {
     "id": "htc:空气炸锅照烧鸡饭",
@@ -63431,7 +63673,10 @@
       "url": "https://github.com/Anduin2017/HowToCook/blob/d9766cbec47531dd500a3b4585a2d89115606c2e/dishes/staple/%E7%B1%B3%E9%A5%AD/rice_regularPot.jpeg",
       "title": "煮锅蒸米饭-预览图-1",
       "changes": "按上游仓库 Unlicense 声明转载，等比例缩放、转换为 JPEG；未裁剪"
-    }
+    },
+    "unquantified": [
+      "北方大米"
+    ]
   },
   {
     "id": "htc:电饭煲蒸米饭",
@@ -63442,12 +63687,10 @@
     "type": "主食",
     "weather": "neutral",
     "ingredients": [
-      "江南米",
-      "北方大米"
+      "江南米"
     ],
     "main": [
-      "江南米",
-      "北方大米"
+      "江南米"
     ],
     "sections": [
       {
@@ -63583,7 +63826,6 @@
     "ingredients": [
       "红芸豆",
       "巴斯马蒂香米",
-      "普通大米",
       "洋葱",
       "番茄",
       "姜",
@@ -63591,7 +63833,6 @@
       "青椒",
       "香菜",
       "食用油",
-      "酥油",
       "姜黄粉",
       "红辣椒粉",
       "香菜粉",
@@ -63606,11 +63847,9 @@
     "main": [
       "红芸豆",
       "巴斯马蒂香米",
-      "普通大米",
       "洋葱",
       "番茄",
       "青椒",
-      "酥油",
       "姜黄粉",
       "红辣椒粉",
       "香菜粉",
@@ -63952,7 +64191,10 @@
       "license": "CC BY-SA 2.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
       "changes": "按公开许可图源提供的版本转载，未主动裁剪或改作；同菜成品外观参考，用料与份量以原文为准。原图为同菜的红芸豆咖喱拌饭，份量以站内原文为准。"
-    }
+    },
+    "unquantified": [
+      "巴斯马蒂香米"
+    ]
   },
   {
     "id": "htc:老友猪肉粉",
@@ -63984,8 +64226,7 @@
       "酸笋",
       "剁椒",
       "豆豉",
-      "淀粉",
-      "胡椒粉"
+      "淀粉"
     ],
     "sections": [
       {
@@ -64193,13 +64434,11 @@
     "ingredients": [
       "面",
       "老干妈",
-      "酱油",
-      "面量"
+      "酱油"
     ],
     "main": [
       "面",
-      "老干妈",
-      "面量"
+      "老干妈"
     ],
     "sections": [
       {
@@ -64706,17 +64945,18 @@
       "芹菜",
       "面条",
       "葱",
+      "姜",
+      "蒜",
       "食用油",
       "生抽",
+      "老抽",
+      "料酒",
+      "盐",
       "花椒",
       "干辣椒",
       "青椒",
       "五花肉",
-      "蒜",
-      "姜",
-      "盐",
-      "五香粉",
-      "老抽"
+      "五香粉"
     ],
     "main": [
       "猪五花肉",
@@ -64959,7 +65199,12 @@
       "license": "CC BY-SA 2.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
       "changes": "按公开许可图源提供的图片版本转载，未主动裁剪或改作；同菜成品外观参考，配料和用量以站内原文为准。"
-    }
+    },
+    "unquantified": [
+      "猪五花肉",
+      "食用油",
+      "料酒"
+    ]
   },
   {
     "id": "htc:螺蛳粉",
@@ -65142,7 +65387,19 @@
       "license": "CC BY 2.0",
       "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
       "changes": "转载公开许可原图，未裁剪或改作；同菜成品外观参考，配料与份量以站内原文为准"
-    }
+    },
+    "unquantified": [
+      "袋装螺蛳粉一包",
+      "米粉",
+      "螺蛳肉包",
+      "汤料包",
+      "酸笋包",
+      "花生包",
+      "豆皮包",
+      "木耳包等配料包",
+      "醋包",
+      "辣椒油等调味包"
+    ]
   },
   {
     "id": "htc:酱拌荞麦面",
@@ -65489,7 +65746,10 @@
       "license": "CC BY 2.0",
       "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
       "changes": "转载公开许可原图，未裁剪或改作；同菜成品外观参考，配料与份量以站内原文为准"
-    }
+    },
+    "unquantified": [
+      "香醋"
+    ]
   },
   {
     "id": "htc:醪糟小汤圆",
@@ -65502,13 +65762,11 @@
     "ingredients": [
       "小汤圆",
       "醪糟",
-      "白糖",
-      "枸杞"
+      "白糖"
     ],
     "main": [
       "小汤圆",
-      "醪糟",
-      "枸杞"
+      "醪糟"
     ],
     "sections": [
       {
@@ -65574,7 +65832,8 @@
           },
           {
             "kind": "item",
-            "text": "枸杞 5 颗 * 份数"
+            "text": "枸杞 5 颗 * 份数",
+            "optional": true
           },
           {
             "kind": "item",
@@ -65962,7 +66221,10 @@
       "url": "https://github.com/Anduin2017/HowToCook/blob/d9766cbec47531dd500a3b4585a2d89115606c2e/dishes/staple/%E9%B2%A3%E9%B1%BC%E6%B5%B7%E8%8B%94%E7%8E%89%E7%B1%B3%E9%A5%AD/%E7%B1%B3%E9%A5%AD.jpg",
       "title": "鲣鱼海苔玉米饭-预览图-1",
       "changes": "按上游仓库 Unlicense 声明转载，等比例缩放、转换为 JPEG；未裁剪"
-    }
+    },
+    "unquantified": [
+      "必备"
+    ]
   },
   {
     "id": "htc:鹰嘴豆炸饼",
@@ -66417,7 +66679,6 @@
       "快熟面"
     ],
     "main": [
-      "胡椒粉",
       "快熟面"
     ],
     "sections": [
@@ -66559,26 +66820,23 @@
     "type": "主食",
     "weather": "neutral",
     "ingredients": [
+      "火锅底料",
       "花生酱",
       "全脂牛奶",
       "生抽",
       "辣椒油",
       "醋",
       "花椒油",
-      "原料",
+      "荞麦面",
       "娃娃菜",
-      "生菜",
-      "直径",
-      "半干荞麦面"
+      "生菜"
     ],
     "main": [
       "全脂牛奶",
       "花椒油",
-      "原料",
+      "荞麦面",
       "娃娃菜",
-      "生菜",
-      "直径",
-      "半干荞麦面"
+      "生菜"
     ],
     "sections": [
       {
@@ -67100,7 +67358,10 @@
       "description": "长条油麦菜叶淋芝麻酱，非煮汤；根据本站原文程序绘制，非实拍照片。",
       "changes": "原创 SVG 矢量绘制，不使用或描摹第三方照片；示意，不用于判断份量、营养或熟透程度",
       "searchNote": "已检索公开图源和许可缓存，未取得经画面与许可核验的可用图片；不代表全网不存在授权照片。"
-    }
+    },
+    "unquantified": [
+      "盐"
+    ]
   },
   {
     "id": "htc:印度土豆花菜",
@@ -67914,7 +68175,6 @@
       "芝麻",
       "食用油",
       "淀粉",
-      "两个塑料簸箕",
       "椒盐粉"
     ],
     "main": [
@@ -67922,7 +68182,6 @@
       "椒盐",
       "芝麻",
       "淀粉",
-      "两个塑料簸箕",
       "椒盐粉"
     ],
     "sections": [
@@ -68086,7 +68345,10 @@
       "url": "https://github.com/Anduin2017/HowToCook/blob/d9766cbec47531dd500a3b4585a2d89115606c2e/dishes/vegetable_dish/%E6%A4%92%E7%9B%90%E7%8E%89%E7%B1%B3/%E6%A4%92%E7%9B%90%E7%8E%89%E7%B1%B3.jpeg",
       "title": "椒盐玉米",
       "changes": "按上游仓库 Unlicense 声明转载，等比例缩放、转换为 JPEG；未裁剪"
-    }
+    },
+    "unquantified": [
+      "食用油"
+    ]
   },
   {
     "id": "htc:水油焖蔬菜",
@@ -68220,7 +68482,11 @@
       "description": "熟绿色叶菜保留菜梗，表面薄油光；根据本站原文程序绘制，非实拍照片。",
       "changes": "原创 SVG 矢量绘制，不使用或描摹第三方照片；示意，不用于判断份量、营养或熟透程度",
       "searchNote": "已检索公开图源和许可缓存，未取得经画面与许可核验的可用图片；不代表全网不存在授权照片。"
-    }
+    },
+    "unquantified": [
+      "食用油",
+      "盐"
+    ]
   },
   {
     "id": "htc:油醋爆蛋",
@@ -68237,9 +68503,7 @@
       "蒜",
       "食用油",
       "香醋",
-      "生抽",
-      "蚝油",
-      "白糖"
+      "生抽"
     ],
     "main": [
       "鸡蛋",
@@ -68346,11 +68610,13 @@
           },
           {
             "kind": "item",
-            "text": "蚝油 10 g"
+            "text": "蚝油 10 g",
+            "optional": true
           },
           {
             "kind": "item",
-            "text": "白糖 0-5 g"
+            "text": "白糖 0-5 g",
+            "optional": true
           }
         ]
       },
@@ -68429,7 +68695,6 @@
     "main": [
       "土豆",
       "胡萝卜",
-      "味精",
       "蒜粒"
     ],
     "sections": [
@@ -68716,21 +68981,10 @@
     "ingredients": [
       "茄子",
       "酱油",
-      "食用油",
-      "花生油",
-      "茄子数量",
-      "八角",
-      "虾皮",
-      "葱",
-      "肉末",
-      "白糖",
-      "醋"
+      "食用油"
     ],
     "main": [
-      "茄子",
-      "茄子数量",
-      "虾皮",
-      "肉末"
+      "茄子"
     ],
     "sections": [
       {
@@ -68808,19 +69062,23 @@
           },
           {
             "kind": "item",
-            "text": "八角 = 份数 * 1 个"
+            "text": "八角 = 份数 * 1 个",
+            "optional": true
           },
           {
             "kind": "item",
-            "text": "虾皮 = 份数 * 正常男子手抓半把"
+            "text": "虾皮 = 份数 * 正常男子手抓半把",
+            "optional": true
           },
           {
             "kind": "item",
-            "text": "香葱 = 份数 * 2 颗"
+            "text": "香葱 = 份数 * 2 颗",
+            "optional": true
           },
           {
             "kind": "item",
-            "text": "肉末 = 份数 * 50 g"
+            "text": "肉末 = 份数 * 50 g",
+            "optional": true
           },
           {
             "kind": "item",
@@ -68828,11 +69086,13 @@
           },
           {
             "kind": "item",
-            "text": "糖 = 份数 * 5 g"
+            "text": "糖 = 份数 * 5 g",
+            "optional": true
           },
           {
             "kind": "item",
-            "text": "醋 = 份数 * 10 ml"
+            "text": "醋 = 份数 * 10 ml",
+            "optional": true
           },
           {
             "kind": "paragraph",
@@ -68962,8 +69222,7 @@
       "黑胡椒",
       "盐",
       "食用油",
-      "冰水",
-      "辣椒粉"
+      "冰水"
     ],
     "main": [
       "黄洋葱",
@@ -69072,7 +69331,8 @@
           },
           {
             "kind": "item",
-            "text": "辣椒粉 2g"
+            "text": "辣椒粉 2g",
+            "optional": true
           },
           {
             "kind": "item",
@@ -69443,7 +69703,10 @@
       "url": "https://github.com/Anduin2017/HowToCook/blob/d9766cbec47531dd500a3b4585a2d89115606c2e/dishes/vegetable_dish/%E7%83%A4%E8%8C%84%E5%AD%90/%E7%83%A4%E8%8C%84%E5%AD%90.jpg",
       "title": "烤茄子-预览图-1",
       "changes": "按上游仓库 Unlicense 声明转载，等比例缩放、转换为 JPEG；未裁剪"
-    }
+    },
+    "unquantified": [
+      "辣椒"
+    ]
   },
   {
     "id": "htc:芹菜拌茶树菇",
@@ -69640,8 +69903,7 @@
     "main": [
       "莴笋叶",
       "鸡蛋",
-      "淀粉",
-      "鸡精"
+      "淀粉"
     ],
     "sections": [
       {
@@ -69915,7 +70177,10 @@
       "url": "https://github.com/Anduin2017/HowToCook/blob/d9766cbec47531dd500a3b4585a2d89115606c2e/dishes/vegetable_dish/%E8%92%9C%E8%93%89%E7%82%92%E8%8A%B9%E8%8F%9C/%E8%92%9C%E8%93%89%E7%82%92%E8%8A%B9%E8%8F%9C.jpg",
       "title": "蒜蓉炒芹菜",
       "changes": "按上游仓库 Unlicense 声明转载，等比例缩放、转换为 JPEG；未裁剪"
-    }
+    },
+    "unquantified": [
+      "芹菜"
+    ]
   },
   {
     "id": "htc:蒲烧茄子",
@@ -70152,7 +70417,6 @@
       "小米椒",
       "菜椒",
       "淀粉",
-      "鸡精",
       "西蓝花"
     ],
     "sections": [
@@ -70498,14 +70762,12 @@
       "食用油",
       "生抽",
       "蚝油",
-      "白糖",
-      "玉米淀粉"
+      "白糖"
     ],
     "main": [
       "鸡蛋",
       "线椒",
-      "小米椒",
-      "玉米淀粉"
+      "小米椒"
     ],
     "sections": [
       {
@@ -70591,7 +70853,8 @@
           },
           {
             "kind": "item",
-            "text": "玉米淀粉 40 g"
+            "text": "玉米淀粉 40 g",
+            "optional": true
           },
           {
             "kind": "item",
@@ -70959,14 +71222,12 @@
       "陈醋",
       "白糖",
       "香油",
-      "青椒",
-      "小米椒"
+      "青椒"
     ],
     "main": [
       "皮蛋",
       "长条青椒",
-      "青椒",
-      "小米椒"
+      "青椒"
     ],
     "sections": [
       {
@@ -71080,7 +71341,8 @@
           },
           {
             "kind": "item",
-            "text": "小米辣 3-4 颗"
+            "text": "小米辣 3-4 颗",
+            "optional": true
           }
         ]
       },
@@ -71159,7 +71421,10 @@
       "description": "焦香青椒与深色皮蛋块捣拌，非鸡蛋；根据本站原文程序绘制，非实拍照片。",
       "changes": "原创 SVG 矢量绘制，不使用或描摹第三方照片；示意，不用于判断份量、营养或熟透程度",
       "searchNote": "已检索公开图源和许可缓存，未取得经画面与许可核验的可用图片；不代表全网不存在授权照片。"
-    }
+    },
+    "unquantified": [
+      "长条青椒"
+    ]
   },
   {
     "id": "htc:鸡蛋火腿炒黄瓜",
@@ -71668,7 +71933,10 @@
       "license": "CC BY 2.0",
       "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
       "changes": "沿用站内同菜的蒸锅版本照片，仅缩放、压缩；不是本次设备或做法的实拍，实际操作以各道原文为准"
-    }
+    },
+    "unquantified": [
+      "蒸箱"
+    ]
   },
   {
     "id": "htc:鸡蛋花",
@@ -71679,9 +71947,7 @@
     "type": "蔬菜蛋豆",
     "weather": "neutral",
     "ingredients": [
-      "鸡蛋",
-      "白糖",
-      "盐"
+      "鸡蛋"
     ],
     "main": [
       "鸡蛋"
@@ -71746,11 +72012,13 @@
           },
           {
             "kind": "item",
-            "text": "白糖 5 - 10 g （如制作甜口）"
+            "text": "白糖 5 - 10 g （如制作甜口）",
+            "optional": true
           },
           {
             "kind": "item",
-            "text": "食盐 1 - 2 g （如制作咸口）"
+            "text": "食盐 1 - 2 g （如制作咸口）",
+            "optional": true
           }
         ]
       },

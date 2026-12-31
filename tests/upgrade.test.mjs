@@ -42,9 +42,30 @@ test('购物单跨菜去重，已买自动从缺料列表移除，不修改库�
   assert.deepEqual(missingIngredients([a,b],stock).map(r=>r.name),['番茄','生抽']);
   assert.deepEqual(missingIngredients([],stock),[]);
 });
+
+test('购物单和推荐主料采用规范食材，排除清单标题、工具和明确可选的配料', () => {
+  const avocado = records.find(r => r.name === '牛油果拉西');
+  const missing = stock => missingIngredients([avocado], stock).map(r => r.name);
+  assert.deepEqual(new Set(missing(new Set())), new Set(['牛油果', '原味酸奶', '蜂蜜', '冷牛奶']));
+  assert.ok(avocado.main.includes('牛油果'));
+  assert.ok(!missing(new Set(['牛油果'])).includes('牛油果'));
+  for (const r of records) {
+    assert.ok(r.main.every(n => r.ingredients.includes(n)), r.name);
+    assert.ok(!r.ingredients.some(n => /^(原料|材料|食材|工具|配料|直径|微波炉|厨房用夹|密封袋|炭火)$/.test(n)), r.name);
+  }
+  const noodles = records.find(r => r.name === '麻辣减脂荞麦面');
+  assert.ok(noodles.ingredients.some(n => n.includes('荞麦面')));
+  assert.ok(noodles.ingredients.includes('火锅底料'));
+});
 test('步骤进度恢复过滤损坏数据、越界与重复索引', () => {
   assert.deepEqual([...checkedSteps(3,[0,0,2,3,-1,'1',null,1.5])],[0,2]);
   assert.deepEqual([...checkedSteps(3,{done:[0]})],[]); assert.deepEqual([...checkedSteps(0,[0])],[]);
+});
+
+test('清蒸鳜鱼原第9步对应当前第7步，勾选过的分组标题不计入完成数', () => {
+  const sourceIndices = [1, 2, 3, 4, 5, 6, 8, 9, 10, 11];
+  assert.deepEqual([...checkedSteps(10, [0, 7, 8], sourceIndices)], [6]);
+  assert.equal(sourceIndices[6], 8);
 });
 test('时间筛选包括上界，排除未知及非正耗时，不限时间保留全部', () => {
   for(const minutes of [null,undefined,NaN,0,-5,'']) assert.equal(withinTime({minutes},20),false);

@@ -52,33 +52,22 @@ function save(key, value) {
     }
 }
 
-const nativeIngredients = {
-    'tomato-eggs': ['番茄', '鸡蛋', '葱', '食用油', '盐'],
-    'smashed-cucumber': ['黄瓜', '蒜', '盐', '白糖', '米醋', '生抽', '香油'],
-    'cola-wings': ['鸡翅', '可乐', '姜', '生抽', '食用油'],
-    'three-delights': ['茄子', '土豆', '青椒', '蒜', '食用油', '生抽', '白糖', '玉米淀粉'],
-    'egg-fried-rice': ['米饭', '鸡蛋', '葱', '食用油', '生抽', '白胡椒'],
-    'braised-pork': ['五花肉', '姜', '葱', '冰糖', '生抽', '老抽', '料酒', '八角'],
-    'steamed-eggs': ['鸡蛋', '盐', '生抽', '香油'],
-    'braised-eggplant': ['茄子', '青椒', '番茄', '蒜', '葱', '食用油', '生抽', '白糖', '玉米淀粉'],
-    'sweet-sour-ribs': ['排骨', '姜', '料酒', '生抽', '老抽', '白糖', '香醋', '食用油'],
-    'mapo-tofu': ['豆腐', '猪肉末', '豆瓣酱', '姜', '蒜', '葱', '食用油', '花椒粉', '玉米淀粉'],
-    'kung-pao-chicken': ['鸡胸肉', '花生', '大葱', '姜', '干辣椒', '花椒', '生抽', '香醋', '白糖', '料酒', '淀粉', '食用油'],
-    'scallion-noodles': ['面条', '葱', '食用油', '生抽', '老抽', '白糖']
-};
-const recipes = Array.from(document.querySelectorAll('.recipe'), detail => ({
-    id: detail.id,
-    detail,
-    name: detail.querySelector('.recipe-name').textContent.trim(),
-    image: detail.querySelector('summary img'),
-    main: detail.dataset.main.split(',').map(s => s.trim()),
-    ingredients: nativeIngredients[detail.id],
-    weather: detail.dataset.weather,
-    minutes: Number(detail.dataset.minutes),
-    type: detail.dataset.type,
-    aliases: (detail.dataset.aliases || '').split(',').filter(Boolean),
-    sourceId: detail.dataset.sourceId
-}));
+const recipes = Array.from(document.querySelectorAll('.recipe'), detail => {
+    const ingredients = Array.from(detail.querySelectorAll('.ingredient-list [data-ingredient]'), li => li.dataset.ingredient);
+    return {
+        id: detail.id,
+        detail,
+        name: detail.querySelector('.recipe-name').textContent.trim(),
+        image: detail.querySelector('summary img'),
+        main: detail.dataset.main.split(',').map(s => s.trim()).filter(n => ingredients.includes(n)),
+        ingredients,
+        weather: detail.dataset.weather,
+        minutes: Number(detail.dataset.minutes),
+        type: detail.dataset.type,
+        aliases: (detail.dataset.aliases || '').split(',').filter(Boolean),
+        sourceId: detail.dataset.sourceId
+    };
+});
 try {
     const response = await fetch(new URL('./recipes.json', import.meta.url));
     if (!response.ok) throw Error();
@@ -124,18 +113,24 @@ function persistIds(key, ids) {
 }
 
 const eligible = () => recipes.filter(r => r.image && !disliked.has(r.id) && !added.has(r.id) && withinTime(r, timeLimit));
-let batch = eligible().slice(0, 6);
+let batch = eligible().slice(0, 6), preview = null;
 
 function renderBatch() {
     const available = eligible(), visible = new Set(batch);
     const additions = recipes.filter(r => added.has(r.id) && withinTime(r, timeLimit));
     for (const r of recipes) {
-        r.detail.hidden = !visible.has(r) && !additions.includes(r);
+        r.detail.hidden = r !== preview && !visible.has(r) && !additions.includes(r);
         if (r.detail.hidden) r.detail.open = false;
-        r.detail.dataset.displayGroup = added.has(r.id) ? 'added' : 'batch';
+        r.detail.dataset.displayGroup = r === preview ? 'preview' : added.has(r.id) ? 'added' : 'batch';
+        r.previewAdd.hidden = r !== preview || added.has(r.id) || visible.has(r);
     }
-    $('recipes').append(...batch.map(r => r.detail));
-    $('added-recipes').append(...additions.map(r => r.detail));
+    $('recipes').append(...batch.filter(r => r !== preview).map(r => r.detail));
+    $('added-recipes').append(...additions.filter(r => r !== preview).map(r => r.detail));
+    const holder = $('recipe-preview');
+    holder.hidden = !preview;
+    if (holder.firstElementChild !== (preview?.detail ?? null)) {
+        holder.replaceChildren(...(preview ? [preview.detail] : []));
+    }
     $('added-count').textContent = `（展示 ${additions.length} / 已添加 ${added.size}）`;
     $('change-batch').disabled = available.length <= 6;
     for (const r of recipes) r.removeAddedButton.hidden = !added.has(r.id);
@@ -146,6 +141,7 @@ function addRecipe(r) {
     if (batch.includes(r) || added.has(r.id)) return;
     added.add(r.id);
     persistIds('added:v1', added);
+    preview = withinTime(r, timeLimit) ? null : r;
     search.value = '';
     renderBatch();
     featureNotice(`已添加「${r.name}」，原来六道不变。`);
@@ -154,32 +150,29 @@ function addRecipe(r) {
 }
 
 function revealRecipe(r) {
-    if (!withinTime(r, timeLimit)) {
-        timeLimit = 0;
-        $('time-limit').value = '0';
-        batch = eligible().slice(0, 6);
-        render();
-        renderChoices();
-    }
-    if (!batch.includes(r) && !added.has(r.id)) addRecipe(r);
-    else {
-        search.value = '';
-        renderBatch();
-    }
+    const inList = withinTime(r, timeLimit) && (batch.includes(r) || added.has(r.id));
+    preview = inList && !search.value.trim() ? null : r;
+    renderBatch();
+    r.detail.open = true;
+    r.detail.scrollIntoView({block: 'start'});
+    r.detail.querySelector('summary').focus({preventScroll: true});
+}
+
+function dismissPreview() {
+    if (preview && location.hash.slice(1) === preview.detail.id) history.replaceState(null, '', '#book');
+    preview = null;
 }
 
 $('change-batch').onclick = () => {
+    dismissPreview();
     search.value = '';
     batch = nextBatch(eligible(), batch);
     renderBatch();
     if (recipes.some(r => `#${r.detail.id}` === location.hash && r.detail.hidden)) history.replaceState(null, '', '#book');
 };
 const jump = r => {
+    if (location.hash.slice(1) !== r.detail.id) history.pushState(null, '', '#' + r.detail.id);
     revealRecipe(r);
-    r.detail.open = true;
-    location.hash = r.detail.id;
-    r.detail.scrollIntoView({block: 'start'});
-    r.detail.querySelector('summary').focus({preventScroll: true});
 };
 
 function recipeLink(r, label) {
@@ -225,16 +218,20 @@ function renderSearch() {
     if ($('all-more').open) listDishes($('more-dishes'), pool);
 }
 
-search.oninput = renderSearch;
+search.oninput = () => {
+    if (preview) { dismissPreview(); renderBatch(); }
+    else renderSearch();
+};
 $('clear-search').onclick = () => {
     search.value = '';
-    renderSearch();
+    search.oninput();
     search.focus();
 };
 $('all-more').ontoggle = () => {
     if ($('all-more').open) listDishes($('more-dishes'), dishes.filter(r => withinTime(r, timeLimit)));
 };
 $('time-limit').onchange = () => {
+    dismissPreview();
     timeLimit = Number($('time-limit').value);
     batch = nextBatch(eligible(), batch);
     renderBatch();
@@ -285,8 +282,11 @@ function toggleShopping(r) {
 }
 
 for (const r of recipes) {
-    initCooking(r, read, save);
+    const jumpToSteps = initCooking(r, read, save);
     const actions = el('div', 'recipe-actions');
+    r.previewAdd = button('添加', '', () => addRecipe(r));
+    r.previewAdd.hidden = true;
+    r.previewAdd.setAttribute('aria-label', '添加' + r.name + '到菜谱本');
     r.shoppingButton = button('加入购物单', '', () => toggleShopping(r));
     const seeShopping = el('a', 'text-button', '查看购物单');
     seeShopping.href = '#shopping';
@@ -299,7 +299,8 @@ for (const r of recipes) {
     });
     r.removeAddedButton.setAttribute('aria-label', `移除添加的${r.name}`);
     r.removeAddedButton.hidden = !added.has(r.id);
-    actions.append(r.shoppingButton, seeShopping, r.removeAddedButton);
+    if (jumpToSteps) actions.append(jumpToSteps);
+    actions.append(r.previewAdd, r.shoppingButton, seeShopping, r.removeAddedButton);
     r.detail.querySelector('summary').after(actions);
 }
 const resetReel = setupReel($('reel-track'), $('spin'), $('result'), recipeLink, hideButton);
@@ -444,8 +445,8 @@ function openHash() {
     const hash = location.hash.slice(1), recipe = recipes.find(r => r.detail.id === hash);
     if (recipe) {
         revealRecipe(recipe);
-        recipe.detail.open = true;
     } else {
+        if (preview) { dismissPreview(); renderBatch(); }
         const target = document.getElementById(hash);
         if (target instanceof HTMLDetailsElement) target.open = true;
     }

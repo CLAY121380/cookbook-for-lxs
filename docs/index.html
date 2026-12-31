@@ -131,6 +131,7 @@
             <ul id="dish-matches" class="dish-list" hidden></ul>
             <button id="clear-search" class="text-button" type="button" hidden>清空搜索</button>
         </div>
+        <div id="recipe-preview" hidden></div>
         <div class="recipes" id="recipes">
             <details class="recipe" id="tomato-eggs" data-aliases="番茄炒鸡蛋,西红柿炒蛋,鸡蛋炒番茄,鸡蛋炒西红柿"
                      data-main="番茄,鸡蛋" data-weather="neutral" data-minutes="15"
@@ -141,8 +142,15 @@
                     <span class="recipe-copy"><span class="recipe-name">番茄炒蛋</span><span class="recipe-meta">15 分钟 · 蛋类 · 2 人份</span></span>
                 </summary>
                 <div><h3>用料 · 2 人份</h3>
-                    <p>熟番茄 2 个（约 350 克），鸡蛋 3 个，葱 1 根，食用油 12 毫升，盐 2 克，清水 30 毫升。番茄偏酸时另备白糖 2
-                        克。</p>
+                    <ul class="ingredient-list">
+                        <li data-ingredient="番茄">熟番茄 2 个（约 350 克）</li>
+                        <li data-ingredient="鸡蛋">鸡蛋 3 个</li>
+                        <li data-ingredient="葱">葱 1 根</li>
+                        <li data-ingredient="食用油">食用油 12 毫升</li>
+                        <li data-ingredient="盐">盐 2 克</li>
+                        <li>清水 30 毫升</li>
+                    </ul>
+                    <p>番茄偏酸时另备白糖 2 克。</p>
                     <h3>做法</h3>
                     <ol>
                         <li>番茄去蒂，一个切小丁，另一个切成一口大的块。葱白切碎，葱绿切圈。鸡蛋用 1
@@ -237,8 +245,16 @@
                     <span class="recipe-copy"><span class="recipe-name">凉拌拍黄瓜</span><span class="recipe-meta">15 分钟 · 素菜 · 2 人份</span></span>
                 </summary>
                 <div><h3>用料 · 2 人份</h3>
-                    <p>黄瓜 2 根（约 350 克），蒜 3 瓣，盐 1 克，白糖 2 克，米醋 12 毫升，生抽 8 毫升，香油 3 毫升。喜欢辣味可加辣椒油
-                        3 毫升。</p>
+                    <ul class="ingredient-list">
+                        <li data-ingredient="黄瓜">黄瓜 2 根（约 350 克）</li>
+                        <li data-ingredient="蒜">蒜 3 瓣</li>
+                        <li data-ingredient="盐">盐 1 克</li>
+                        <li data-ingredient="白糖">白糖 2 克</li>
+                        <li data-ingredient="米醋">米醋 12 毫升</li>
+                        <li data-ingredient="生抽">生抽 8 毫升</li>
+                        <li data-ingredient="香油">香油 3 毫升</li>
+                    </ul>
+                    <p>喜欢辣味可加辣椒油 3 毫升。</p>
                     <h3>做法</h3>
                     <ol>
                         <li>
@@ -267,8 +283,14 @@
                     <span class="recipe-copy"><span class="recipe-name">可乐鸡翅</span><span class="recipe-meta">35 分钟 · 荤菜 · 2 人份</span></span>
                 </summary>
                 <div><h3>用料 · 2 人份</h3>
-                    <p>鸡翅中 8 个（约 400 克），含糖可乐 250 毫升，姜 3 片，生抽 15 毫升，食用油 5 毫升。喜欢洋葱可加半个（约
-                        70 克），切成小瓣。</p>
+                    <ul class="ingredient-list">
+                        <li data-ingredient="鸡翅">鸡翅中 8 个（约 400 克）</li>
+                        <li data-ingredient="可乐">含糖可乐 250 毫升</li>
+                        <li data-ingredient="姜">姜 3 片</li>
+                        <li data-ingredient="生抽">生抽 15 毫升</li>
+                        <li data-ingredient="食用油">食用油 5 毫升</li>
+                    </ul>
+                    <p>喜欢洋葱可加半个（约 70 克），切成小瓣。</p>
                     <h3>做法</h3>
                     <ol>
                         <li>鸡翅若冷冻，先在冰箱冷藏解冻（不计入 35 分钟）。用厨房纸吸干表面水分。锅里放油，中火将翅皮朝下摆好，先别移动，约
@@ -298,8 +320,17 @@
                     <span class="recipe-copy"><span class="recipe-name">地三鲜</span><span class="recipe-meta">35 分钟 · 素菜 · 2 人份</span></span>
                 </summary>
                 <div><h3>用料 · 2 人份</h3>
-                    <p>长茄子 1 根（约 200 克），土豆 1 个（约 180 克），青椒 1 个（约 80 克），蒜 3 瓣，食用油 25 毫升，生抽 12
-                        毫升，糖 3 克，玉米淀粉 4 克，清水 80 毫升。</p>
+                    <ul class="ingredient-list">
+                        <li data-ingredient="茄子">长茄子 1 根（约 200 克）</li>
+                        <li data-ingredient="土豆">土豆 1 个（约 180 克）</li>
+                        <li data-ingredient="青椒">青椒 1 个（约 80 克）</li>
+                        <li data-ingredient="蒜">蒜 3 瓣</li>
+                        <li data-ingredient="食用油">食用油 25 毫升</li>
+                        <li data-ingredient="生抽">生抽 12 毫升</li>
+                        <li data-ingredient="白糖">糖 3 克</li>
+                        <li data-ingredient="玉米淀粉">玉米淀粉 4 克</li>
+                        <li>清水 80 毫升</li>
+                    </ul>
                     <h3>做法</h3>
                     <ol>
                         <li>土豆削皮切成 1 厘米厚的小块；茄子切成略大的滚刀块；青椒去蒂去籽，掰成方片。蒜切末。把生抽、糖、淀粉和
@@ -330,8 +361,15 @@
                     <span class="recipe-copy"><span class="recipe-name">蛋炒饭</span><span class="recipe-meta">12 分钟 · 主食 · 1 人份</span></span>
                 </summary>
                 <div><h3>用料 · 1 人份</h3>
-                    <p>熟米饭 1 大碗（约 220 克），鸡蛋 1 个，葱 1 根，食用油 10 毫升，生抽 5 毫升，白胡椒粉 1 小撮（约 0.2
-                        克）。用剩米饭时，选煮好后及时冷藏的一份，不用在室温下放了一夜的饭。</p>
+                    <ul class="ingredient-list">
+                        <li data-ingredient="米饭">熟米饭 1 大碗（约 220 克）</li>
+                        <li data-ingredient="鸡蛋">鸡蛋 1 个</li>
+                        <li data-ingredient="葱">葱 1 根</li>
+                        <li data-ingredient="食用油">食用油 10 毫升</li>
+                        <li data-ingredient="生抽">生抽 5 毫升</li>
+                        <li data-ingredient="白胡椒">白胡椒粉 1 小撮（约 0.2 克）</li>
+                    </ul>
+                    <p>用剩米饭时，选煮好后及时冷藏的一份，不用在室温下放了一夜的饭。</p>
                     <h3>做法</h3>
                     <ol>
                         <li>用勺背轻压大饭团，先在碗里把米饭拨散。鸡蛋打匀；葱白和葱绿分别切成小圈。</li>
@@ -357,8 +395,18 @@
                     <span class="recipe-copy"><span class="recipe-name">家常红烧肉</span><span class="recipe-meta">80 分钟 · 荤菜 · 2 人份</span></span>
                 </summary>
                 <div><h3>用料 · 2 人份</h3>
-                    <p>五花肉 400 克，姜 4 片，葱 1 根，冰糖 10 克，生抽 15 毫升，老抽 3 毫升，料酒 10 毫升，八角 1 颗，热水约
-                        450 毫升，另备焯肉用冷水约 700 毫升。</p>
+                    <ul class="ingredient-list">
+                        <li data-ingredient="五花肉">五花肉 400 克</li>
+                        <li data-ingredient="姜">姜 4 片</li>
+                        <li data-ingredient="葱">葱 1 根</li>
+                        <li data-ingredient="冰糖">冰糖 10 克</li>
+                        <li data-ingredient="生抽">生抽 15 毫升</li>
+                        <li data-ingredient="老抽">老抽 3 毫升</li>
+                        <li data-ingredient="料酒">料酒 10 毫升</li>
+                        <li data-ingredient="八角">八角 1 颗</li>
+                        <li>热水约 450 毫升</li>
+                        <li>另备焯肉用冷水约 700 毫升</li>
+                    </ul>
                     <h3>做法</h3>
                     <ol>
                         <li>五花肉切成约 3 厘米的方块，连同 2 片姜、料酒放进冷水里。水开后再煮 2
@@ -392,7 +440,14 @@
                     <span class="recipe-copy"><span class="recipe-name">鸡蛋羹</span><span class="recipe-meta">20 分钟 · 蛋类 · 2 人份</span></span>
                 </summary>
                 <div><h3>用料 · 2 人份</h3>
-                    <p>鸡蛋 3 个，温水约 220 毫升（蛋液体积的 1.5 倍），盐 1 克，生抽 5 毫升，香油 2 毫升。另备蒸锅用水。</p>
+                    <ul class="ingredient-list">
+                        <li data-ingredient="鸡蛋">鸡蛋 3 个</li>
+                        <li>温水约 220 毫升（蛋液体积的 1.5 倍）</li>
+                        <li data-ingredient="盐">盐 1 克</li>
+                        <li data-ingredient="生抽">生抽 5 毫升</li>
+                        <li data-ingredient="香油">香油 2 毫升</li>
+                    </ul>
+                    <p>另备蒸锅用水。</p>
                     <h3>做法</h3>
                     <ol>
                         <li>
@@ -423,8 +478,18 @@
                     <span class="recipe-copy"><span class="recipe-name">红烧茄子</span><span class="recipe-meta">30 分钟 · 素菜 · 2 人份</span></span>
                 </summary>
                 <div><h3>用料 · 2 人份</h3>
-                    <p>茄子 2 根（约 350 克），青椒半个（约 50 克），番茄 1 个（约 150 克），蒜 3 瓣，葱 1 根，油 20 毫升，生抽 12
-                        毫升，糖 3 克，玉米淀粉 4 克，清水 100 毫升。</p>
+                    <ul class="ingredient-list">
+                        <li data-ingredient="茄子">茄子 2 根（约 350 克）</li>
+                        <li data-ingredient="青椒">青椒半个（约 50 克）</li>
+                        <li data-ingredient="番茄">番茄 1 个（约 150 克）</li>
+                        <li data-ingredient="蒜">蒜 3 瓣</li>
+                        <li data-ingredient="葱">葱 1 根</li>
+                        <li data-ingredient="食用油">油 20 毫升</li>
+                        <li data-ingredient="生抽">生抽 12 毫升</li>
+                        <li data-ingredient="白糖">糖 3 克</li>
+                        <li data-ingredient="玉米淀粉">玉米淀粉 4 克</li>
+                        <li>清水 100 毫升</li>
+                    </ul>
                     <h3>做法</h3>
                     <ol>
                         <li>茄子去蒂切滚刀块；青椒去籽切块，番茄切丁，葱蒜切碎。生抽、糖、淀粉和清水先搅成碗汁。</li>
@@ -452,8 +517,18 @@
                     <span class="recipe-copy"><span class="recipe-name">糖醋排骨</span><span class="recipe-meta">60 分钟 · 荤菜 · 2 人份</span></span>
                 </summary>
                 <div><h3>用料 · 2 人份</h3>
-                    <p>猪排骨 450 克，姜 4 片，料酒 10 毫升，生抽 15 毫升，老抽 3 毫升，糖 20 克，香醋 25 毫升，油 8 毫升，热水约
-                        500 毫升。另备焯水用冷水。</p>
+                    <ul class="ingredient-list">
+                        <li data-ingredient="排骨">猪排骨 450 克</li>
+                        <li data-ingredient="姜">姜 4 片</li>
+                        <li data-ingredient="料酒">料酒 10 毫升</li>
+                        <li data-ingredient="生抽">生抽 15 毫升</li>
+                        <li data-ingredient="老抽">老抽 3 毫升</li>
+                        <li data-ingredient="白糖">糖 20 克</li>
+                        <li data-ingredient="香醋">香醋 25 毫升</li>
+                        <li data-ingredient="食用油">油 8 毫升</li>
+                        <li>热水约 500 毫升</li>
+                    </ul>
+                    <p>另备焯水用冷水。</p>
                     <h3>做法</h3>
                     <ol>
                         <li>排骨切成约 4 厘米的段，放进冷水，加入两片姜和料酒。煮开后继续焯 3
@@ -483,8 +558,19 @@
                     <span class="recipe-copy"><span class="recipe-name">麻婆豆腐</span><span class="recipe-meta">25 分钟 · 荤菜 · 2 人份</span></span>
                 </summary>
                 <div><h3>用料 · 2 人份</h3>
-                    <p>豆腐 350 克，猪肉末 100 克，豆瓣酱 12 克，姜 5 克，蒜 2 瓣，葱 1 根，油 15 毫升，花椒粉 0.5 克，玉米淀粉
-                        4 克，清水 180 毫升。喜欢辣味可另备辣椒油 5 毫升。</p>
+                    <ul class="ingredient-list">
+                        <li data-ingredient="豆腐">豆腐 350 克</li>
+                        <li data-ingredient="猪肉末">猪肉末 100 克</li>
+                        <li data-ingredient="豆瓣酱">豆瓣酱 12 克</li>
+                        <li data-ingredient="姜">姜 5 克</li>
+                        <li data-ingredient="蒜">蒜 2 瓣</li>
+                        <li data-ingredient="葱">葱 1 根</li>
+                        <li data-ingredient="食用油">油 15 毫升</li>
+                        <li data-ingredient="花椒粉">花椒粉 0.5 克</li>
+                        <li data-ingredient="玉米淀粉">玉米淀粉 4 克</li>
+                        <li>清水 180 毫升</li>
+                    </ul>
+                    <p>喜欢辣味可另备辣椒油 5 毫升。</p>
                     <h3>做法</h3>
                     <ol>
                         <li>豆腐切成约 2 厘米的块，姜蒜切末，葱切圈。淀粉用 30 毫升清水调开，剩余清水留作烧豆腐。</li>
@@ -576,8 +662,21 @@
                     <span class="recipe-copy"><span class="recipe-name">宫保鸡丁</span><span class="recipe-meta">30 分钟 · 荤菜 · 2 人份</span></span>
                 </summary>
                 <div><h3>用料 · 2 人份</h3>
-                    <p>鸡胸肉 300 克，熟花生 50 克，大葱半根（约 50 克），姜 5 克，干辣椒 3 个，花椒 10 粒，生抽 15 毫升，香醋 10
-                        毫升，糖 5 克，料酒 10 毫升，淀粉 8 克，油 15 毫升，清水 40 毫升。</p>
+                    <ul class="ingredient-list">
+                        <li data-ingredient="鸡胸肉">鸡胸肉 300 克</li>
+                        <li data-ingredient="花生">熟花生 50 克</li>
+                        <li data-ingredient="大葱">大葱半根（约 50 克）</li>
+                        <li data-ingredient="姜">姜 5 克</li>
+                        <li data-ingredient="干辣椒">干辣椒 3 个</li>
+                        <li data-ingredient="花椒">花椒 10 粒</li>
+                        <li data-ingredient="生抽">生抽 15 毫升</li>
+                        <li data-ingredient="香醋">香醋 10 毫升</li>
+                        <li data-ingredient="白糖">糖 5 克</li>
+                        <li data-ingredient="料酒">料酒 10 毫升</li>
+                        <li data-ingredient="淀粉">淀粉 8 克</li>
+                        <li data-ingredient="食用油">油 15 毫升</li>
+                        <li>清水 40 毫升</li>
+                    </ul>
                     <h3>做法</h3>
                     <ol>
                         <li>鸡胸肉切成约 1.5 厘米的丁，拌入料酒、5 毫升生抽和 4 克淀粉，冷藏腌 10
@@ -609,8 +708,15 @@
                     <span class="recipe-copy"><span class="recipe-name">葱油拌面</span><span class="recipe-meta">25 分钟 · 主食 · 2 人份</span></span>
                 </summary>
                 <div><h3>用料 · 2 人份</h3>
-                    <p>干面条 160 克，小葱 50 克，食用油 30 毫升，生抽 20 毫升，老抽 5 毫升，糖 5 克。另备煮面用水约 1.5
-                        升。</p>
+                    <ul class="ingredient-list">
+                        <li data-ingredient="面条">干面条 160 克</li>
+                        <li data-ingredient="葱">小葱 50 克</li>
+                        <li data-ingredient="食用油">食用油 30 毫升</li>
+                        <li data-ingredient="生抽">生抽 20 毫升</li>
+                        <li data-ingredient="老抽">老抽 5 毫升</li>
+                        <li data-ingredient="白糖">糖 5 克</li>
+                    </ul>
+                    <p>另备煮面用水约 1.5 升。</p>
                     <h3>做法</h3>
                     <ol>
                         <li>小葱洗净并擦干，切成约 5 厘米的长段，葱白和葱绿分开。锅中加油，小火先煎葱白约 3 分钟，再放葱绿。

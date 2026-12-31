@@ -6,6 +6,27 @@ import {readFile} from 'node:fs/promises';
 import {extraDishes} from '../docs/dishes.mjs';
 
 const load = async name => JSON.parse(await readFile(new URL(`../docs/${name}`, import.meta.url), 'utf8'));
+
+test('362 道已发布菜谱能从保留的原文区块重复生成购物食材和用量标记', () => {
+  const importer = fileURLToPath(new URL('../.claude/import-catalog.py', import.meta.url));
+  const code = `
+import copy, importlib.util, json, sys
+spec = importlib.util.spec_from_file_location('catalog', sys.argv[1])
+m = importlib.util.module_from_spec(spec)
+spec.loader.exec_module(m)
+catalog = json.loads((m.ROOT / 'docs/ingredients.json').read_text())
+words = [(word, row[0]) for rows in catalog.values() for row in rows for word in row]
+words.sort(key=lambda entry: -len(entry[0]))
+condiments = {row[0] for group, rows in catalog.items() if '调味' in group for row in rows}
+records = json.loads((m.ROOT / 'docs/recipes.json').read_text())
+assert len(records) == 362
+for record in records:
+    rebuilt = copy.deepcopy(record)
+    m.refresh_foods(rebuilt, words, condiments)
+    assert rebuilt == record, record['name']
+`;
+  execFileSync('python3', ['-I', '-B', '-c', code, importer], {encoding: 'utf8'});
+});
 test('导入器处理括号图片、空行标题、工具过滤及无明确总耗时，不执行原文HTML', () => {
   const code = `
 import importlib.util, tempfile
@@ -16,6 +37,8 @@ assert m.image_links('![冰粉](./石凉粉(冰粉)成品1.jpg)')[0][3]=='./石�
 assert m.plain('搅拌![图](./配料(1).png)完成')=='搅拌完成'
 assert m.foods('- 鸡蛋\\n- 筷子\\n- 烤箱\\n- 食用盐', [('鸡蛋','鸡蛋'),('盐','盐')])==['鸡蛋','盐']
 assert m.foods('- 125ml 淡奶油\\n- 1 袋半成品薯条\\n- 1 个空气炸锅', [])==['淡奶油','半成品薯条']
+assert m.foods('- 工具\\n- 微波炉\\n- 原料：\\n- 熟透的牛油果\\n- 小豆蔻粉（可选）', [('牛油果','牛油果')])==['牛油果']
+assert m.foods('- 调味料：火锅底料、花生酱\\n- 原料：荞麦面、生菜', [])==['火锅底料','花生酱','荞麦面','生菜']
 assert m.foods('- 青蟹\\n- 肉蟹 1 只\\n- 圆碟子\\n- 蒸架', [('螃蟹','螃蟹')])==['螃蟹']
 assert m.foods('- 食盐 2g，参考估算值。\\n- 糖 3g', [('食盐','盐')])==['盐','白糖']
 assert m.foods('- 奇亚籽 24g\\n- 葡萄柚 1 个\\n- 每平匙约能盛装 2g 食盐\\n- 油的质量 = 3g', [('葡萄','葡萄')], quantities=True)==['奇亚籽','葡萄柚']

@@ -1,11 +1,18 @@
-export function checkedSteps(count, saved) {
-    return new Set(Array.isArray(saved) ? saved.filter(n => Number.isInteger(n) && n >= 0 && n < count) : []);
+export function checkedSteps(count, saved, sourceIndices) {
+    const stored = new Set(Array.isArray(saved) ? saved : []);
+    const checked = new Set();
+    for (let i = 0; i < count; i++) {
+        if (stored.has(sourceIndices?.[i] ?? i)) checked.add(i);
+    }
+    return checked;
 }
 
 export function initCooking(recipe, read, save) {
     const steps = [...recipe.detail.querySelectorAll('ol > li')].filter(step => !step.closest('.source-version'));
     if (!steps.length) return;
-    const key = `steps:${recipe.id}`, checked = checkedSteps(steps.length, read(key));
+    // 存档始终使用原文序号，分组标题不占展示序号。
+    const sourceIndices = steps.map((step, i) => Number(step.dataset.stepIndex ?? i));
+    const key = `steps:${recipe.id}`, checked = checkedSteps(steps.length, read(key), sourceIndices);
     const panel = document.createElement('div');
     panel.className = 'cooking-progress';
     const status = document.createElement('p');
@@ -32,7 +39,7 @@ export function initCooking(recipe, read, save) {
     }
 
     function persist() {
-        warning.hidden = save(key, [...checked]);
+        warning.hidden = save(key, [...checked].map(i => sourceIndices[i]));
         warning.textContent = warning.hidden ? '' : '步骤进度暂时无法保存，刷新后可能丢失。';
         render();
     }
@@ -56,4 +63,14 @@ export function initCooking(recipe, read, save) {
         persist();
     };
     render();
+    const jump = document.createElement('button');
+    jump.type = 'button';
+    jump.className = 'jump-to-steps';
+    jump.textContent = '跳到做法';
+    jump.onclick = () => {
+        const step = steps.find((_, i) => !checked.has(i)) || steps[0];
+        step.scrollIntoView({block: 'start'});
+        step.querySelector('input').focus({preventScroll: true});
+    };
+    return jump;
 }
