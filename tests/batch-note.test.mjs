@@ -14,7 +14,7 @@ function message({query='',count=374,batchCount=6,addedCount=1,eligibleCount=20,
   runInNewContext(render+'\nrenderSearch();',{
     $:get,search:{value:query},dishes:recipes,recipes,
     batch:recipes.slice(0,batchCount),added:new Set(recipes.slice(0,addedCount).map(r=>r.id)),
-    timeLimit:0,withinTime:()=>true,searchDishes:()=>matches,
+    fitsFilters:()=>true,searchDishes:()=>matches,
     eligible:()=>recipes.slice(0,eligibleCount),listDishes:()=>{}
   });
   return get('dish-count').textContent;
@@ -28,7 +28,7 @@ test('换批提示并入数量行，不再渲染独立提示行',()=>{
 
 test('候选不足和无候选提示仍在数量行，搜索结果不加换批提示',()=>{
   assert.equal(message({eligibleCount:6}),'可搜 374 道菜，本批 6 道，另加 1 道。候选不足，按实际数量展示。');
-  assert.equal(message({batchCount:0,eligibleCount:0}),'可搜 374 道菜，本批 0 道，另加 1 道。本批没有符合条件的菜，可取消时间筛选或恢复不喜欢的菜。');
+  assert.equal(message({batchCount:0,eligibleCount:0}),'可搜 374 道菜，本批 0 道，另加 1 道。本批没有符合条件的菜，可放宽筛选或恢复不喜欢的菜。');
   assert.equal(message({query:'番茄',matches:[{}]}),'找到 1 道菜，点「添加」另行追加。');
-  assert.equal(message({query:'不存在'}),'当前条件下没找到这道菜，试试其他关键词或取消时间筛选。');
+  assert.equal(message({query:'不存在'}),'当前条件下没找到这道菜，试试其他关键词或放宽筛选。');
 });

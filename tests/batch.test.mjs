@@ -32,13 +32,13 @@ test('批外查看不保存，明确添加只写一次，已有记录和做饭�
   const context = createContext({
     batch: Array.from({length: 6}, (_, i) => card(i)), added: saved,
     first: card('first'), second: card('second'), search: {value: '菜名'},
-    timeLimit: 20, preview: null, withinTime: () => true,
+    filters: {minutes: 20}, preview: null, fitsFilters: () => true,
     persistIds: (key, ids) => writes.push([key, [...ids]]), renderBatch() {}, featureNotice() {}
   });
   runInContext(functions.join('\n') + '\nrevealRecipe(first); revealRecipe(second);', context);
   assert.equal(context.preview, context.second);
   assert.equal(context.search.value, '菜名');
-  assert.equal(context.timeLimit, 20);
+  assert.equal(context.filters.minutes, 20);
   assert.deepEqual([...saved], ['existing']);
   assert.deepEqual(writes, []);
   runInContext('addRecipe(second); addRecipe(second);', context);
@@ -66,4 +66,58 @@ test('候选不足优先换新菜，不重复凑数；支持空列表和过滤�
   assert.deepEqual(new Set(nextBatch(pool.slice(0,2),previous)),new Set(pool.slice(0,2)));
   const eligible = pool.filter(r => r.id !== 'dish-7');
   assert.ok(nextBatch(eligible,previous).every(r => r.id !== 'dish-7'));
+});
+
+test('换批按当前食材选菜，先看缺几种主料，再看能用上几种', () => {
+  const dishes = [
+    {id: '萝卜汤', main: ['萝卜']},
+    {id: '鸡蛋饼', main: ['鸡蛋', '面粉', '葱']},
+    {id: '蛋炒饭', main: ['鸡蛋', '米饭']},
+    {id: '番茄蛋面', main: ['番茄', '鸡蛋', '面条']},
+    {id: '蒸蛋', main: ['鸡蛋']},
+    {id: '番茄炒蛋', main: ['番茄', '鸡蛋']},
+  ];
+  const stock = new Set(['鸡蛋', '番茄']);
+  for (const random of [() => 0, () => 1 - Number.EPSILON]) {
+    const next = nextBatch(dishes, [], 4, random, stock);
+    assert.deepEqual(next.map(dish => dish.id), ['番茄炒蛋', '蒸蛋', '番茄蛋面', '蛋炒饭']);
+  }
+  stock.clear();
+  stock.add('萝卜');
+  assert.deepEqual(nextBatch(dishes, [], 1, () => 0, stock), [dishes[0]]);
+  stock.clear();
+  stock.add('海葡萄');
+  assert.deepEqual(nextBatch(dishes, [], 4, () => 0, stock), nextBatch(dishes, [], 4, () => 0));
+});
+
+test('够换时只选新菜，不够时用最匹配的旧菜补齐，并把更匹配的菜排在前面', () => {
+  const previous = [
+    {id: '蒸蛋', main: ['鸡蛋']},
+    {id: '红烧肉', main: ['五花肉']},
+    {id: '番茄炒蛋', main: ['番茄', '鸡蛋']},
+  ];
+  const fresh = [{id: '蛋炒饭', main: ['鸡蛋', '米饭']}, {id: '土豆丝', main: ['土豆']}];
+  const dishes = [...previous, ...fresh], stock = new Set(['番茄', '鸡蛋']);
+  const draw = size => nextBatch(dishes, previous, size, () => 0, stock);
+  assert.deepEqual(draw(2), fresh);
+  assert.deepEqual(draw(3), [previous[2], ...fresh]);
+});
+
+test('页面恢复库存时从整个目录选首批，包括原本就在默认六道中的匹配菜', async () => {
+  const source = await readFile(new URL('../docs/app.mjs', import.meta.url), 'utf8');
+  const choose = source.match(/^function changeBatch\([\s\S]*?^\}/m)[0];
+  const restore = source.match(/^pantryApi = await initPantry\([\s\S]*?^\}\);/m)[0];
+  const eggs = pool.slice(0, 6).map(dish => ({...dish, main: ['鸡蛋']}));
+  const other = pool.slice(6).map(dish => ({...dish, main: ['土豆']}));
+  const defaults = [eggs[0], ...other.slice(0, 5)];
+  let update;
+  const context = createContext({
+    batch: defaults, eligible: () => [...eggs, ...other], nextBatch, stock: new Set(), pantryApi: null,
+    $: () => ({}), initPantry: async (_, onChange) => { update = onChange; onChange(['鸡蛋']); },
+    renderBatch() {}, refreshDailyPicks() {}, renderShopping() {},
+  });
+  await runInContext(`(async () => { ${choose}\n${restore} })()`, context);
+  assert.deepEqual(new Set(context.batch), new Set(eggs));
+  update(['土豆']);
+  assert.deepEqual(new Set(context.batch), new Set(other));
 });

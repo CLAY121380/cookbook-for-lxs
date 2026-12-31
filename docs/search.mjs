@@ -6,6 +6,18 @@ export function withinTime(recipe, limit = 0) {
     return Number.isFinite(minutes) && minutes > 0 && minutes <= limit;
 }
 
+export function syncRecipeFilters({time, course, diet}, changed) {
+    if (course.value && diet.value) {
+        if (changed === diet) course.value = '';
+        else diet.value = '';
+    }
+    return {minutes: Number(time.value), category: course.value || diet.value};
+}
+
+export function matchesRecipeFilters(recipe, {minutes, category}) {
+    return withinTime(recipe, minutes) && (!category || recipe.course === category || recipe.diet === category);
+}
+
 export function searchDishes(dishes, query) {
     const words = normalize(query).split(/\s+/u), joined = words.join('');
     if (!joined) return [];

@@ -1,11 +1,24 @@
-.time-filter {
+html:not(.book-loading) .book-loading-note,
+.book-loading .book-fallback-note,
+.book-loading #interactive-help:not([hidden]) ~ #recipes {
+    display: none;
+}
+
+.recipe-filters {
     display: flex;
+    flex-wrap: wrap;
     align-items: center;
-    gap: 12px;
+    gap: 8px 20px;
     margin-top: 12px;
 }
 
-.time-filter select {
+.recipe-filters label {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.recipe-filters select {
     min-height: 44px;
     padding: 6px 12px;
     border: 1px solid var(--line);

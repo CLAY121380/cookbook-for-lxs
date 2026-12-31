@@ -9,6 +9,46 @@ const recipes = Array.from({length: 6}, (_, i) => ({id: `dish-${i}`, main: ['鸡
 const ranked = rankRecipes(recipes,new Set(),new Set(),null,null);
 const ids = picks => picks.map(item => item.recipe.id);
 
+test('同日增删食材会更新三张推荐卡，日期轮换不能挤掉更匹配的菜', () => {
+  const dishes = [
+    {id: '煎蛋', type: '蛋类', main: ['鸡蛋']},
+    {id: '番茄炒蛋', type: '蛋类', main: ['番茄', '鸡蛋']},
+    {id: '蛋炒饭', type: '主食', main: ['鸡蛋', '米饭']},
+    {id: '红烧肉', type: '肉类', main: ['五花肉']},
+  ];
+  const stock = new Set(['鸡蛋']);
+  const picks = day => ids(dailyPicks(rankRecipes(dishes, stock, new Set(), null, null), new Date(2026, 0, day)));
+
+  assert.equal(picks(1)[0], '煎蛋');
+  stock.add('番茄');
+  for (const day of [1, 2, 3, 4]) assert.deepEqual(picks(day), ['番茄炒蛋', '煎蛋', '蛋炒饭']);
+  stock.delete('鸡蛋');
+  assert.deepEqual(picks(1), ['番茄炒蛋']);
+  stock.clear();
+  const daily = picks(1);
+  assert.equal(daily.length, 3);
+  stock.add('香茅');
+  assert.deepEqual(picks(1), daily);
+});
+
+test('部分匹配按缺料数、已用食材数分档，只有同档正餐轮换主推', () => {
+  const dishes = [
+    {id: '番茄蛋面', type: '主食', main: ['番茄', '鸡蛋', '面条']},
+    {id: '番茄蛋饭', type: '主食', main: ['番茄', '鸡蛋', '米饭']},
+    {id: '番茄蛋糕', type: '甜品', main: ['番茄', '鸡蛋', '面粉']},
+    {id: '蒸蛋', type: '蛋类', main: ['鸡蛋', '牛奶']},
+    {id: '蛋饼', type: '主食', main: ['番茄', '鸡蛋', '面粉', '葱']},
+  ];
+  const ranked = rankRecipes(dishes, new Set(['番茄', '鸡蛋']), new Set(), null, null);
+  const heroes = new Set();
+  for (const day of [1, 2]) {
+    const picks = ids(dailyPicks(ranked, new Date(2026, 0, day)));
+    assert.deepEqual(new Set(picks), new Set(['番茄蛋面', '番茄蛋饭', '番茄蛋糕']));
+    heroes.add(picks[0]);
+  }
+  assert.deepEqual(heroes, new Set(['番茄蛋面', '番茄蛋饭']));
+});
+
 test('正餐在合格候选内逐日轮换，副推保留饮品；仅有饮品甜品也可主推', () => {
   const entries = ['饮品', '肉类', '甜品', '蛋类', '酱料'].map((type, id) => ({recipe: {id, type}}));
   const expected = new Set([1, 3]);

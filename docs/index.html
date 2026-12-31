@@ -8,7 +8,11 @@
     <title>张罗儿点啥 · 你的家常菜谱</title>
     <link rel="icon" href="./bowl.svg" type="image/svg+xml">
     <link rel="stylesheet" href="./style.css">
-    <script type="module" src="./app.mjs"></script>
+    <script>if (location.protocol === 'http:' || location.protocol === 'https:') document.documentElement.classList.add('book-loading')</script>
+    <script type="module">
+        try { await import('./app.mjs'); }
+        finally { document.documentElement.classList.remove('book-loading'); }
+    </script>
     <noscript>
         <style>nav a:not([href="#book"]), .brand {
             display: none
@@ -84,7 +88,7 @@
     <section id="today" hidden>
         <div class="section-head intro">
             <div><h1>今天整点啥呢<span class="question">？</span></h1>
-                <p>每日 00:00 更新主推，按当前设备的本地时间轮换。</p></div>
+                <p><span id="pick-note"></span> <a href="#pantry">管理食材</a></p></div>
             <div class="weather">
                 <svg aria-hidden="true">
                     <use href="#i-sun"/>
@@ -102,12 +106,12 @@
     <section id="book">
         <div class="section-head">
             <div><h2>家常菜谱本</h2>
-                <p>有想吃的就搜菜名，还没想好就翻翻菜谱。</p></div>
+                <p>按已有食材选菜，也可以搜菜名或换一批。</p></div>
             <button id="change-batch" class="primary batch-button" type="button" aria-controls="recipes" disabled>
                 换一批
             </button>
         </div>
-        <p id="interactive-help" class="search-note">通过网站地址打开才能换批；直接预览 HTML 文件只显示默认六道。</p>
+        <p id="interactive-help" class="search-note"><span class="book-loading-note">正在读取食材和菜谱…</span><span class="book-fallback-note">通过网站地址打开可按食材选菜，直接预览文件可阅读默认六道。</span></p>
         <div id="dish-search-ui" hidden>
             <label class="dish-search">
                 <svg aria-hidden="true">
@@ -117,13 +121,19 @@
                        placeholder="今天想吃什么？搜菜名，如番茄、排骨" autocomplete="off" maxlength="80"
                        enterkeyhint="search">
             </label>
-            <div class="time-filter"><label for="time-limit">做饭时间</label><select id="time-limit">
-                <option value="0">不限时间</option>
-                <option value="20">20 分钟内</option>
-                <option value="30">30 分钟内</option>
-                <option value="60">60 分钟内</option>
-            </select></div>
-            <p id="time-help" class="search-note">筛选同时用于推荐、换批、搜索和随机抽菜；总耗时未知的菜不进入限时结果。</p>
+            <div class="recipe-filters">
+                <label>做饭时间<select id="time-limit">
+                    <option value="0">不限时间</option><option value="20">20 分钟内</option>
+                    <option value="30">30 分钟内</option><option value="60">60 分钟内</option>
+                </select></label>
+                <label>餐食类型<select id="course-filter">
+                    <option value="">不限类型</option><option>主食</option><option>菜品</option>
+                </select></label>
+                <label>荤素<select id="diet-filter">
+                    <option value="">不限荤素</option><option>荤菜</option><option>素菜</option>
+                </select></label>
+            </div>
+            <p id="time-help" class="search-note">餐食类型和荤素二选一，可搭配做饭时间。筛选用于推荐、换批、搜索和随机抽菜。含肉或鱼虾算荤，蛋奶算素。<span id="time-note">总耗时未知的菜不进入限时结果。</span></p>
             <p id="catalog-warning" class="feature-warning" role="status" hidden></p>
             <p id="feature-warning" class="feature-warning" role="status" hidden></p>
             <p id="feature-notice" class="search-note" role="status" hidden></p>
@@ -135,7 +145,7 @@
         <div class="recipes" id="recipes">
             <details class="recipe" id="tomato-eggs" data-aliases="番茄炒鸡蛋,西红柿炒蛋,鸡蛋炒番茄,鸡蛋炒西红柿"
                      data-main="番茄,鸡蛋" data-weather="neutral" data-minutes="15"
-                     data-type="蛋类">
+                     data-type="蛋类" data-course="菜品" data-diet="素菜">
                 <summary>
                     <img src="images/tomato-eggs.jpg" width="1040" height="780"
                          alt="白盘里盛着红色番茄块、金黄炒蛋和一汪番茄汁">
@@ -238,7 +248,7 @@
 
             <details class="recipe" id="smashed-cucumber" data-aliases="凉拌黄瓜,拍黄瓜,蒜泥黄瓜" data-main="黄瓜,蒜"
                      data-weather="hot" data-minutes="15"
-                     data-type="素菜">
+                     data-type="素菜" data-course="菜品" data-diet="素菜">
                 <summary>
                     <img src="images/smashed-cucumber.jpg" width="780" height="586" loading="lazy"
                          alt="带皮黄瓜拍成不规则的小块，拌有蒜和红油">
@@ -276,7 +286,7 @@
             </details>
 
             <details class="recipe" id="cola-wings" data-main="鸡翅,可乐" data-weather="cold" data-minutes="35"
-                     data-type="荤菜">
+                     data-type="荤菜" data-course="菜品" data-diet="荤菜">
                 <summary>
                     <img src="images/cola-wings.jpg" width="780" height="585" loading="lazy"
                          alt="一盘煮至金棕色的鸡翅，翅间夹着软洋葱">
@@ -313,7 +323,7 @@
             </details>
 
             <details class="recipe" id="three-delights" data-main="茄子,土豆,青椒" data-weather="neutral"
-                     data-minutes="35" data-type="素菜">
+                     data-minutes="35" data-type="素菜" data-course="菜品" data-diet="素菜">
                 <summary>
                     <img src="images/three-delights.jpg" width="780" height="585" loading="lazy"
                          alt="两碗地三鲜，酱色茄块、金黄土豆和青椒拌在一起">
@@ -354,7 +364,7 @@
 
             <details class="recipe" id="egg-fried-rice" data-aliases="鸡蛋炒饭" data-main="米饭,鸡蛋"
                      data-weather="neutral" data-minutes="12"
-                     data-type="主食">
+                     data-type="主食" data-course="主食" data-diet="素菜">
                 <summary>
                     <img src="images/egg-fried-rice.jpg" width="675" height="900" loading="lazy"
                          alt="炒散的米饭里可以看见细小金黄蛋块">
@@ -388,7 +398,7 @@
 
             <details class="recipe" id="braised-pork" data-aliases="红烧肉,红烧五花肉" data-main="五花肉"
                      data-weather="cold" data-minutes="80"
-                     data-type="荤菜">
+                     data-type="荤菜" data-course="菜品" data-diet="荤菜">
                 <summary>
                     <img src="images/braised-pork.jpg" width="780" height="585" loading="lazy"
                          alt="砂锅中摆着切成方块、外层裹有浓酱的红烧五花肉">
@@ -433,7 +443,7 @@
 
             <details class="recipe" id="steamed-eggs" hidden data-source-id="htc:鸡蛋羹"
                      data-aliases="蒸蛋羹,蒸水蛋,水蒸蛋,蒸鸡蛋" data-main="鸡蛋" data-weather="neutral"
-                     data-minutes="20" data-type="蛋类">
+                     data-minutes="20" data-type="蛋类" data-course="菜品" data-diet="素菜">
                 <summary>
                     <img src="images/steamed-eggs.jpg" width="960" height="608" loading="lazy"
                          alt="浅碗里盛着嫩黄色蒸蛋羹，表面淋有酱汁">
@@ -471,7 +481,7 @@
             </details>
 
             <details class="recipe" id="braised-eggplant" hidden data-source-id="htc:红烧茄子"
-                     data-main="茄子,青椒,番茄" data-weather="neutral" data-minutes="30" data-type="素菜">
+                     data-main="茄子,青椒,番茄" data-weather="neutral" data-minutes="30" data-type="素菜" data-course="菜品" data-diet="素菜">
                 <summary>
                     <img src="images/braised-eggplant.jpg" width="960" height="720" loading="lazy"
                          alt="白盘里的红烧茄块裹着亮色酱汁，配有青椒">
@@ -510,7 +520,7 @@
             </details>
 
             <details class="recipe" id="sweet-sour-ribs" hidden data-source-id="htc:糖醋排骨" data-main="排骨"
-                     data-weather="cold" data-minutes="60" data-type="荤菜">
+                     data-weather="cold" data-minutes="60" data-type="荤菜" data-course="菜品" data-diet="荤菜">
                 <summary>
                     <img src="images/sweet-sour-ribs.jpg" width="960" height="717" loading="lazy"
                          alt="盘中排骨表面裹着红棕色糖醋汁">
@@ -551,7 +561,7 @@
             </details>
 
             <details class="recipe" id="mapo-tofu" hidden data-source-id="htc:麻婆豆腐" data-main="豆腐,猪肉末"
-                     data-weather="cold" data-minutes="25" data-type="荤菜">
+                     data-weather="cold" data-minutes="25" data-type="荤菜" data-course="菜品" data-diet="荤菜">
                 <summary>
                     <img src="images/mapo-tofu.jpg" width="960" height="640" loading="lazy"
                          alt="豆腐块浸在红油肉末酱汁里，表面撒着葱花">
@@ -655,7 +665,7 @@
             </details>
 
             <details class="recipe" id="kung-pao-chicken" hidden data-source-id="htc:宫保鸡丁" data-aliases="宫爆鸡丁"
-                     data-main="鸡胸肉,花生" data-weather="neutral" data-minutes="30" data-type="荤菜">
+                     data-main="鸡胸肉,花生" data-weather="neutral" data-minutes="30" data-type="荤菜" data-course="菜品" data-diet="荤菜">
                 <summary>
                     <img src="images/kung-pao-chicken.jpg" width="960" height="640" loading="lazy"
                          alt="鸡丁与熟花生、葱段和干辣椒拌炒在一起">
@@ -701,7 +711,7 @@
             </details>
 
             <details class="recipe" id="scallion-noodles" hidden data-source-id="htc:葱油拌面" data-main="面条,葱"
-                     data-weather="neutral" data-minutes="25" data-type="主食">
+                     data-weather="neutral" data-minutes="25" data-type="主食" data-course="主食" data-diet="素菜">
                 <summary>
                     <img src="images/scallion-noodles.jpg" width="960" height="720" loading="lazy"
                          alt="盘里的面条拌上深色葱油酱汁，配着煎香的葱段">
@@ -747,7 +757,7 @@
     <section id="pantry" class="kitchen-panel" hidden>
         <div class="section-head">
             <div><h2>我的食材</h2>
-                <p>买回来的记在这里，用完点一下移除。</p></div>
+                <p>买回来的记在这里，用完点一下移除。<a href="#today">查看今日推荐</a></p></div>
             <svg class="section-icon" aria-hidden="true">
                 <use href="#i-basket"/>
             </svg>
